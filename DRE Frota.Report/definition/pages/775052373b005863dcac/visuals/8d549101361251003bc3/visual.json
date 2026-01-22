@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "8d549101361251003bc3",
   "position": {
-    "x": 23.123425692695214,
-    "y": 172.14105793450881,
+    "x": 126.34191176470588,
+    "y": 641.875,
     "z": 0,
-    "height": 278.76574307304787,
-    "width": 915.94458438287154,
+    "height": 309.31985294117646,
+    "width": 1407.1875,
     "tabOrder": 0
   },
   "visual": {
@@ -335,6 +335,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "levelSubtotalLabel": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Total Mensal'"
                 }
               }
             }

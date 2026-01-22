@@ -76,6 +76,20 @@ table dCalendario
 
 		annotation SummarizationSetBy = Automatic
 
+	column 'Mes Abreviado' =
+			
+			FORMAT(
+			    dCalendario[Data],
+			    "mmm"
+			)
+		lineageTag: a565ff4c-e652-4034-bbf2-74db8ced253b
+		summarizeBy: none
+		sortByColumn: 'Mês Número'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
 	partition dCalendario = m
 		mode: import
 		queryGroup: Dimensões
