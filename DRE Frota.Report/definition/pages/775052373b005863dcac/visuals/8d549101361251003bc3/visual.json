@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dCalendario.Ano",
-              "nativeQueryRef": "Ano",
-              "active": true
+              "nativeQueryRef": " Ano",
+              "active": true,
+              "displayName": " Ano"
             },
             {
               "field": {
@@ -42,8 +43,24 @@
                 }
               },
               "queryRef": "dCalendario.Mês Nome",
-              "nativeQueryRef": "Mês Nome",
-              "active": true
+              "nativeQueryRef": " Mês",
+              "active": true,
+              "displayName": " Mês"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dVeiculos"
+                    }
+                  },
+                  "Property": "placa"
+                }
+              },
+              "queryRef": "dVeiculos.placa",
+              "nativeQueryRef": "placa",
+              "active": false
             }
           ]
         },
@@ -61,8 +78,9 @@
                 }
               },
               "queryRef": "dGrupos.Grupo",
-              "nativeQueryRef": "Grupo",
-              "active": true
+              "nativeQueryRef": " ",
+              "active": true,
+              "displayName": " "
             },
             {
               "field": {
@@ -124,9 +142,8 @@
                   "Property": "VariaçãoMesAnterior (%)"
                 }
               },
-              "queryRef": "dMedidas.Variação H (%)",
-              "nativeQueryRef": "% Mês Anterior",
-              "displayName": "% Mês Anterior"
+              "queryRef": "dMedidas.VariaçãoMesAnterior (%)",
+              "nativeQueryRef": "VariaçãoMesAnterior (%)"
             }
           ]
         }
@@ -160,6 +177,18 @@
               "dGrupos.Grupo"
             ],
             "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dGrupos"
+                    }
+                  },
+                  "Property": "Grupo"
+                }
+              }
+            ],
             "isPinned": true
           },
           {
@@ -184,6 +213,90 @@
       "values": [
         {
           "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "valuesOnRow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontColorPrimary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontColorSecondary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backColorPrimary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F4BA'"
+                    }
+                  }
+                }
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F4BA'"
+                    }
+                  }
+                }
+              }
+            },
+            "bandedRowHeaders": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {},
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "dMedidas.DRE Realizado"
+          }
+        },
+        {
+          "properties": {
             "icon": {
               "kind": "Icon",
               "layout": {
@@ -196,7 +309,7 @@
               "verticalAlignment": {
                 "expr": {
                   "Literal": {
-                    "Value": "'Top'"
+                    "Value": "'Middle'"
                   }
                 }
               },
@@ -299,7 +412,7 @@
                 }
               }
             ],
-            "metadata": "dMedidas.Variação H (%)"
+            "metadata": "dMedidas.VariaçãoMesAnterior (%)"
           }
         }
       ],
@@ -353,8 +466,131 @@
       ],
       "rowTotal": [
         {
+          "properties": {}
+        }
+      ],
+      "columnHeaders": [
+        {
           "properties": {
-            "applyToHeaders": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'fitToContent'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 8,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rowHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            },
+            "steppedLayoutIndentation": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 4,
+                      "Percent": 0.2
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -364,45 +600,16 @@
           }
         }
       ],
-      "columnFormatting": [
+      "stylePreset": [
         {
           "properties": {
-            "styleSubtotals": {
+            "name": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "styleTotal": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "'None'"
                 }
               }
             }
-          },
-          "selector": {
-            "metadata": "dMedidas.Variação H (%)"
           }
         }
       ]
@@ -463,20 +670,6 @@
               }
             },
             "Property": "DRE Realizado"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "adf9ca756020964158e9",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "VariaçãoMesAnterior (%)"
           }
         },
         "type": "Advanced"

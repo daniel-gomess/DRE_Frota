@@ -447,6 +447,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.609
 			          }
+			        },
+			        {
+			          "Tipo Veiculo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4860,6 +4870,16 @@ cultureInfo pt-BR
 			            "State": "Generated",
 			            "Weight": 0.78
 			          }
+			        },
+			        {
+			          "Mês": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5000,6 +5020,16 @@ cultureInfo pt-BR
 			            },
 			            "Weight": 0.9
 			          }
+			        },
+			        {
+			          "Valor": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5075,6 +5105,52 @@ cultureInfo pt-BR
 			      "Units": [
 			        "percentage",
 			        "%"
+			      ]
+			    },
+			    "d_calendario.mes_abreviado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCalendario",
+			          "ConceptualProperty": "Mes Abreviado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mes abreviado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "me abreviado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.valor_viagens_realizado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ValorViagensRealizado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor viagens realizado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ValorViagensRealizado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
 			      ]
 			    }
 			  },
@@ -7716,6 +7792,72 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "d_calendarios_have_f_realizados"
+			        }
+			      ]
+			    },
+			    "f_viagens_realizado_has_d_medida_valor_viagens_realizado": {
+			      "Binding": {
+			        "ConceptualEntity": "fViagensRealizado"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_viagens_realizado": {
+			          "Target": {
+			            "Entity": "f_viagens_realizado"
+			          }
+			        },
+			        "d_medida.valor_viagens_realizado": {
+			          "Target": {
+			            "Entity": "d_medida.valor_viagens_realizado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_viagens_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.valor_viagens_realizado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_viagens_realizados_have_valor_viagens_realizado"
+			        }
+			      ]
+			    },
+			    "d_calendario_has_mes_abreviado": {
+			      "Binding": {
+			        "ConceptualEntity": "dCalendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendario": {
+			          "Target": {
+			            "Entity": "d_calendario"
+			          }
+			        },
+			        "d_calendario.mes_abreviado": {
+			          "Target": {
+			            "Entity": "d_calendario.mes_abreviado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendario"
+			            },
+			            "Object": {
+			              "Role": "d_calendario.mes_abreviado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_calendarios_have_mes_abreviados"
 			        }
 			      ]
 			    },

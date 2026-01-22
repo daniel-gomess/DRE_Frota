@@ -14,16 +14,18 @@ table dMedidas
 
 	measure 'DRE Realizado' = ```
 			
-			var __Padrao = [ValorTotalRealizado]
+			VAR _Padrao = [ValorTotalRealizado]
 			
-			var __Acumulado = 
+			VAR _Alteracao = 2.3
+			
+			VAR _Acumulado = 
 			    CALCULATE(
 			        [ValorTotalRealizado],
 			        dGrupos[CodGrupo] <= MAX(dGrupos[CodGrupo]),
 			        REMOVEFILTERS(dContas)
 			    )
 			
-			var __Resultado = 
+			VAR _Resultado = 
 			    SWITCH(
 			        TRUE(),
 			        ISINSCOPE(dContas[COD_CONTA_ANALITICA]) && 
@@ -34,16 +36,17 @@ table dMedidas
 			            BLANK(),
 			        SELECTEDVALUE(dGrupos[Subtotal]) = 1 && 
 			        NOT ISINSCOPE(dContas[NOM_CONTA_SINTETICA]),
-			            __Acumulado,
-			            __Padrao
+			            _Acumulado,
+			            _Padrao
 			    )
 			
 			RETURN
-			    __Resultado
+			    _Resultado * _Alteracao
 			```
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
 		lineageTag: f31259d1-1c96-4915-ba88-d01342168abf
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 
 	measure 'VariaçãoMesAnterior (%)' = ```
 			
@@ -80,6 +83,12 @@ table dMedidas
 			```
 		formatString: 0.0%;-0.0%;0.0%
 		lineageTag: 2f1b3cff-565e-463c-962b-f2990e63fe0f
+
+	measure ValorViagensRealizado = SUM(fViagensRealizado[VALOR_RECEBIDO])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 68b7e98a-ea85-4c27-963f-bc47b5219675
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 
 	partition dMedidas = m
 		mode: import
