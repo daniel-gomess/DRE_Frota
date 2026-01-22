@@ -27,15 +27,6 @@ table dContas
 
 		annotation SummarizationSetBy = Automatic
 
-	column COD_CONTA_SINTETICA2
-		dataType: int64
-		formatString: 0
-		lineageTag: 81fda2ca-1972-403c-be70-1315426d383c
-		summarizeBy: sum
-		sourceColumn: COD_CONTA_SINTETICA2
-
-		annotation SummarizationSetBy = Automatic
-
 	column COD_CONTA_ANALITICA
 		dataType: int64
 		formatString: 0
@@ -50,15 +41,6 @@ table dContas
 		lineageTag: 5c982802-e294-42f0-af32-ce6fd1be264a
 		summarizeBy: none
 		sourceColumn: NOM_CONTA_ANALITICA
-
-		annotation SummarizationSetBy = Automatic
-
-	column COD_ANALÍTICA
-		dataType: int64
-		formatString: 0
-		lineageTag: 02601c1f-e1ad-4ac0-850b-4de1307dcf51
-		summarizeBy: sum
-		sourceColumn: COD_ANALÍTICA
 
 		annotation SummarizationSetBy = Automatic
 
@@ -87,12 +69,30 @@ table dContas
 
 		annotation SummarizationSetBy = Automatic
 
-	column ID
+	column COD_CC_CONTA_SINTETICA
 		dataType: int64
 		formatString: 0
-		lineageTag: cde995bd-d93d-45a9-ad72-031f3f9323f7
+		lineageTag: 2cf29852-50c4-4dd5-9add-cf67dcc65845
+		summarizeBy: sum
+		sourceColumn: COD_CC_CONTA_SINTETICA
+
+		annotation SummarizationSetBy = Automatic
+
+	column COD_CC_ANALÍTICA
+		dataType: int64
+		formatString: 0
+		lineageTag: a4569cb1-edc2-47c9-b0bb-bf357db42ba1
+		summarizeBy: sum
+		sourceColumn: COD_CC_ANALÍTICA
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_SM
+		dataType: int64
+		formatString: 0
+		lineageTag: d7e10270-d34f-40e5-9655-f1e2419778fe
 		summarizeBy: none
-		sourceColumn: ID
+		sourceColumn: ID_SM
 
 		annotation SummarizationSetBy = Automatic
 
@@ -101,12 +101,13 @@ table dContas
 		queryGroup: Dimensões
 		source =
 				let
-				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\Base de Dados.xlsx"), null, true),
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\DRE_Frota\Base de Dados.xlsx"), null, true),
 				    Contas_Sheet = Fonte{[Item="Contas",Kind="Sheet"]}[Data],
 				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Contas_Sheet, [PromoteAllScalars=true]),
-				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"GRUPO", Int64.Type}, {"COD_CONTA_SINTETICA", Int64.Type}, {"NOM_CONTA_SINTETICA", type text}, {"COD_CONTA_SINTETICA2", Int64.Type}, {"COD_CONTA_ANALITICA", Int64.Type}, {"NOM_CONTA_ANALITICA", type text}, {"COD_ANALÍTICA", Int64.Type}, {"TIPO_CONTA", Int64.Type}, {"ANALITICO", type text}, {"Estrutura Cod Nivel 2", type text}, {"ID", Int64.Type}})
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"GRUPO", Int64.Type}, {"COD_CONTA_SINTETICA", Int64.Type}, {"NOM_CONTA_SINTETICA", type text}, {"COD_CONTA_ANALITICA", Int64.Type}, {"NOM_CONTA_ANALITICA", type text}, {"TIPO_CONTA", Int64.Type}, {"ANALITICO", type text}, {"Estrutura Cod Nivel 2", type text}, {"ID_TP_ITEM_RDV", Int64.Type}, {"COD_TABCC_ANALÍTICA", Int64.Type}, {"COD_TABCC_CONTA_SINTETICA", Int64.Type}}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Tipo Alterado",{{"COD_TABCC_CONTA_SINTETICA", "COD_CC_CONTA_SINTETICA"}, {"COD_TABCC_ANALÍTICA", "COD_CC_ANALÍTICA"}, {"ID_TP_ITEM_RDV", "ID_SM"}})
 				in
-				    #"Tipo Alterado"
+				    #"Colunas Renomeadas"
 
 	annotation PBI_NavigationStepName = Navegação
 

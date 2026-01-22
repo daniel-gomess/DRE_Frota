@@ -43,15 +43,6 @@ table fViagensRealizado
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	column ID_AE
-		dataType: int64
-		formatString: 0
-		lineageTag: 2da368a4-bc7f-4c86-a904-1bc2c0983d14
-		summarizeBy: sum
-		sourceColumn: ID_AE
-
-		annotation SummarizationSetBy = Automatic
-
 	column ROTA
 		dataType: string
 		lineageTag: 4eea42ec-f615-4eb6-b465-34814cdf6ad6
@@ -73,15 +64,6 @@ table fViagensRealizado
 		lineageTag: 9f10ed44-13ca-4b44-8942-0f96dd66ea7c
 		summarizeBy: none
 		sourceColumn: CONDUTOR
-
-		annotation SummarizationSetBy = Automatic
-
-	column NRO_AE
-		dataType: int64
-		formatString: 0
-		lineageTag: 30d602a4-f4ff-4c1e-97af-bd48c9dea137
-		summarizeBy: sum
-		sourceColumn: NRO_AE
 
 		annotation SummarizationSetBy = Automatic
 
@@ -616,18 +598,35 @@ table fViagensRealizado
 
 		annotation SummarizationSetBy = Automatic
 
+	column ID_AE
+		dataType: string
+		lineageTag: cf9a7b02-01d9-4539-b952-fdb04c905a6b
+		summarizeBy: none
+		sourceColumn: ID_AE
+
+		annotation SummarizationSetBy = Automatic
+
+	column NRO_SM
+		dataType: string
+		lineageTag: 9844c23a-e3a0-4990-93b9-159d8d66fe98
+		summarizeBy: none
+		sourceColumn: NRO_SM
+
+		annotation SummarizationSetBy = Automatic
+
 	partition fViagensRealizado = m
 		mode: import
 		queryGroup: Fatos
 		source =
 				let
-				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\Base de Dados.xlsx"), null, true),
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\DRE_Frota\Base de Dados.xlsx"), null, true),
 				    ViagensRealizado_Sheet = Fonte{[Item="ViagensRealizado",Kind="Sheet"]}[Data],
 				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(ViagensRealizado_Sheet, [PromoteAllScalars=true]),
-				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"DT_ATUALIZA", type datetime}, {"VLR_RECEITA_META_MENSAL", Int64.Type}, {"QTD_VIAGENS_META_MENSAL", Int64.Type}, {"metadia", type number}, {"ID_AE", Int64.Type}, {"ROTA", type text}, {"PLACA", type text}, {"CONDUTOR", type text}, {"NRO_AE", Int64.Type}, {"EMISSAO", type date}, {"KM_VIAGEM", Int64.Type}, {"T_CTE", type number}, {"VLR_FIXO_KM", Int64.Type}, {"T_ICM", type number}, {"QTD_DIARIA", Int64.Type}, {"COMBUSTIVEL", type number}, {"OLEO", Int64.Type}, {"DIARIA", type number}, {"ARLA", type number}, {"CHAPA", type number}, {"COMISSAO", Int64.Type}, {"PEDAGIO", Int64.Type}, {"OUTROS", type number}, {"MOTOTAXI", Int64.Type}, {"ESTACIONAMENTO", Int64.Type}, {"LAVACAO", Int64.Type}, {"ENGRAXAR", Int64.Type}, {"BALSA", Int64.Type}, {"TRANSBORDO", Int64.Type}, {"TAXI", Int64.Type}, {"CALIBRAGEM", Int64.Type}, {"DESP_TOTAL", type number}, {"FRETE_A_PAGAR_VISTA", Int64.Type}, {"COMBUSTIVEL_LT", type number}, {"ARLA_LT", type number}, {"RESULTADO", type number}, {"CONSUMO", type number}, {"MEDIA", type number}, {"CONSUMO_KM", type any}, {"DESC_TP_VEICULO", type text}, {"id_tp_veiculo", Int64.Type}, {"KM_FIM", Int64.Type}, {"KM_INICIO", Int64.Type}, {"CUSTO_FIXO_KM", Int64.Type}, {"T_VLR_MERC", type number}, {"T_CUBAGEM", type number}, {"T_PESO", type number}, {"CARGA_DESCARGA", Int64.Type}, {"TABELA_NOME", type text}, {"CT_ENTREGA", Int64.Type}, {"dt_saida", type date}, {"dt_chegada", type date}, {"MEDIA_KM_PREVISTA", type number}, {"VLR_CHAPA_PREVISTA", type number}, {"total_despesa_prazo", type number}, {"total_despesa_avista", type number}, {"PRECO_MEDIO_DIESEL", type number}, {"PLACA_Articulado1", type any}, {"PLACA_Articulado2", type any}, {"MEDIA_DIESEL_ESTIPULADA", type number}, {"HORA_SAIDA", type datetime}, {"HORA_CHEGADA", type datetime}, {"ADIANTAMENTO", Int64.Type}, {"VALOR_RECEBIDO", Int64.Type}, {"PLACA_ARTICULADO", type any}, {"texto_manifesto", type any}, {"pos", type text}}),
-				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"TABELA_NOME", "HORA_SAIDA", "HORA_CHEGADA"})
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"DT_ATUALIZA", type datetime}, {"VLR_RECEITA_META_MENSAL", Int64.Type}, {"QTD_VIAGENS_META_MENSAL", Int64.Type}, {"metadia", type number}, {"ROTA", type text}, {"PLACA", type text}, {"CONDUTOR", type text}, {"EMISSAO", type date}, {"KM_VIAGEM", Int64.Type}, {"T_CTE", type number}, {"VLR_FIXO_KM", Int64.Type}, {"T_ICM", type number}, {"QTD_DIARIA", Int64.Type}, {"COMBUSTIVEL", type number}, {"OLEO", Int64.Type}, {"DIARIA", type number}, {"ARLA", type number}, {"CHAPA", type number}, {"COMISSAO", Int64.Type}, {"PEDAGIO", Int64.Type}, {"OUTROS", type number}, {"MOTOTAXI", Int64.Type}, {"ESTACIONAMENTO", Int64.Type}, {"LAVACAO", Int64.Type}, {"ENGRAXAR", Int64.Type}, {"BALSA", Int64.Type}, {"TRANSBORDO", Int64.Type}, {"TAXI", Int64.Type}, {"CALIBRAGEM", Int64.Type}, {"DESP_TOTAL", type number}, {"FRETE_A_PAGAR_VISTA", Int64.Type}, {"COMBUSTIVEL_LT", type number}, {"ARLA_LT", type number}, {"RESULTADO", type number}, {"CONSUMO", type number}, {"MEDIA", type number}, {"CONSUMO_KM", type any}, {"DESC_TP_VEICULO", type text}, {"id_tp_veiculo", Int64.Type}, {"KM_FIM", Int64.Type}, {"KM_INICIO", Int64.Type}, {"CUSTO_FIXO_KM", Int64.Type}, {"T_VLR_MERC", type number}, {"T_CUBAGEM", type number}, {"T_PESO", type number}, {"CARGA_DESCARGA", Int64.Type}, {"TABELA_NOME", type text}, {"CT_ENTREGA", Int64.Type}, {"dt_saida", type date}, {"dt_chegada", type date}, {"MEDIA_KM_PREVISTA", type number}, {"VLR_CHAPA_PREVISTA", type number}, {"total_despesa_prazo", type number}, {"total_despesa_avista", type number}, {"PRECO_MEDIO_DIESEL", type number}, {"PLACA_Articulado1", type any}, {"PLACA_Articulado2", type any}, {"MEDIA_DIESEL_ESTIPULADA", type number}, {"HORA_SAIDA", type datetime}, {"HORA_CHEGADA", type datetime}, {"ADIANTAMENTO", Int64.Type}, {"VALOR_RECEBIDO", Int64.Type}, {"PLACA_ARTICULADO", type any}, {"texto_manifesto", type any}, {"pos", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"TABELA_NOME", "HORA_SAIDA", "HORA_CHEGADA"}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Colunas Removidas",{{"ID_RDV", "ID_AE"}, {"NRO_RDV", "NRO_SM"}})
 				in
-				    #"Colunas Removidas"
+				    #"Colunas Renomeadas"
 
 	annotation PBI_NavigationStepName = Navegação
 

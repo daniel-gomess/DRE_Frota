@@ -1,11 +1,85 @@
 table dMedidas
 	lineageTag: f5b6f34e-3823-4290-8838-ede308e10794
 
-	measure ValorTotalRealizado = SUM(fRealizados[valor_rateio])
+	measure ValorTotalRealizado =
+			
+			SUMX(
+			    fRealizados,
+			    fRealizados[valor_rateio] * RELATED(dContas[TIPO_CONTA])
+			)
 		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
 		lineageTag: bf973fa5-103e-4cd5-8048-5acd80e896e2
 
 		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'DRE Realizado' = ```
+			
+			var __Padrao = [ValorTotalRealizado]
+			
+			var __Acumulado = 
+			    CALCULATE(
+			        [ValorTotalRealizado],
+			        dGrupos[CodGrupo] <= MAX(dGrupos[CodGrupo]),
+			        REMOVEFILTERS(dContas)
+			    )
+			
+			var __Resultado = 
+			    SWITCH(
+			        TRUE(),
+			        ISINSCOPE(dContas[COD_CONTA_ANALITICA]) && 
+			        SELECTEDVALUE (dContas[NOM_CONTA_ANALITICA]) = SELECTEDVALUE (dContas[NOM_CONTA_SINTETICA]),
+			            BLANK(),
+			        ISINSCOPE(dContas[COD_CONTA_SINTETICA])  && 
+			        SELECTEDVALUE (dContas[NOM_CONTA_ANALITICA]) = SELECTEDVALUE (dGrupos[Grupo]),
+			            BLANK(),
+			        SELECTEDVALUE(dGrupos[Subtotal]) = 1 && 
+			        NOT ISINSCOPE(dContas[NOM_CONTA_SINTETICA]),
+			            __Acumulado,
+			            __Padrao
+			    )
+			
+			RETURN
+			    __Resultado
+			```
+		lineageTag: f31259d1-1c96-4915-ba88-d01342168abf
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'VariaçãoMesAnterior (%)' = ```
+			
+			var __mesanterior = 
+			    CALCULATE(
+			        [DRE Realizado], 
+			        PREVIOUSMONTH(dCalendario[Data])
+			    )
+			
+			RETURN
+			    DIVIDE(
+			        [DRE Realizado] - __mesanterior,
+			        ABS(__mesanterior)
+			    )
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: 300ce207-e129-454d-9295-4c5294703608
+
+	measure 'VariaçãoAnoAnterior (%)' = ```
+			
+			var __mesanterior = 
+			    CALCULATE(
+			        [DRE Realizado], 
+			        PREVIOUSYEAR(dCalendario[Data])
+			    )
+			
+			RETURN
+			    DIVIDE(
+			        [DRE Realizado] - __mesanterior,
+			        ABS(__mesanterior)
+			    )
+			
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 2f1b3cff-565e-463c-962b-f2990e63fe0f
 
 	partition dMedidas = m
 		mode: import

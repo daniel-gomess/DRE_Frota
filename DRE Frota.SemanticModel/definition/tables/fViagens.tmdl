@@ -101,7 +101,7 @@ table fViagens
 		queryGroup: Fatos
 		source =
 				let
-				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\Base de Dados.xlsx"), null, true),
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\DRE_Frota\Base de Dados.xlsx"), null, true),
 				    Viagens_Sheet = Fonte{[Item="Viagens",Kind="Sheet"]}[Data],
 				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Viagens_Sheet, [PromoteAllScalars=true]),
 				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"tip_lancamento", type text}, {"valor", type number}, {"ano", Int64.Type}, {"mes", Int64.Type}, {"DESC_TP_VEICULO", type text}, {"Placa", type text}, {"Mes Ano", type date}, {"registro", Int64.Type}, {"TIPO VEICULO", type text}, {"media_valor", type number}})
