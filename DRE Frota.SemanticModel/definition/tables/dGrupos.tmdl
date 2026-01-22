@@ -1,0 +1,54 @@
+table dGrupos
+	lineageTag: ba79175e-f47d-4aa7-a487-b8266bc422a8
+
+	column Grupo
+		dataType: string
+		lineageTag: c5dc12d4-760a-4edf-bca3-9b7e412f3e14
+		summarizeBy: none
+		sourceColumn: Grupo
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodGrupo2
+		dataType: int64
+		formatString: 0
+		lineageTag: bd91d7ea-f64c-4a43-8ea6-7a06dc70fa70
+		summarizeBy: none
+		sourceColumn: CodGrupo2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Subtotal
+		dataType: int64
+		formatString: 0
+		lineageTag: bcf1b743-da86-4fb1-9cbf-c6933d255e89
+		summarizeBy: none
+		sourceColumn: Subtotal
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodGrupo
+		dataType: int64
+		formatString: 0
+		lineageTag: 68a0e60a-31fa-4854-843a-5487e535acfd
+		summarizeBy: none
+		sourceColumn: CodGrupo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dGrupos = m
+		mode: import
+		queryGroup: Dimensões
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\Base de Dados.xlsx"), null, true),
+				    Grupo_Sheet = Fonte{[Item="Grupo",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Grupo_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"Grupo", type text}, {"CodGrupo2", Int64.Type}, {"Subtotal", Int64.Type}, {"CodGrupo", Int64.Type}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,114 @@
+table fViagens
+	lineageTag: ffd69292-ebe9-45b8-83ae-502b4c16e8fa
+
+	column tip_lancamento
+		dataType: string
+		lineageTag: 8a80bace-6ce9-4a88-bb5a-b7d0504f5f7d
+		summarizeBy: none
+		sourceColumn: tip_lancamento
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor
+		dataType: double
+		lineageTag: e85a0e2c-88b6-4d38-ac21-c52ef67bb06b
+		summarizeBy: sum
+		sourceColumn: valor
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f593f61-4947-4ab4-900e-7590e0636640
+		summarizeBy: sum
+		sourceColumn: ano
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 18a7ee9b-f005-44dd-a14a-d48a7988fed1
+		summarizeBy: sum
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column DESC_TP_VEICULO
+		dataType: string
+		lineageTag: 7f63a0a0-e2ce-4477-9a48-a286084e3aed
+		summarizeBy: none
+		sourceColumn: DESC_TP_VEICULO
+
+		annotation SummarizationSetBy = Automatic
+
+	column Placa
+		dataType: string
+		lineageTag: 12a9e6ed-2653-4476-90f9-6bf1b5809da4
+		summarizeBy: none
+		sourceColumn: Placa
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mes Ano'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 121bb23d-c5ac-4f58-b82d-401c86a51f5c
+		summarizeBy: none
+		sourceColumn: Mes Ano
+
+		variation Variation
+			isDefault
+			relationship: 539330d7-dc26-46c2-8f1a-4fd68d3add07
+			defaultHierarchy: LocalDateTable_daab6e73-b95a-401a-b673-fc395b49e507.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column registro
+		dataType: int64
+		formatString: 0
+		lineageTag: 78612b4f-ddae-4ed5-b1cf-97f5fabcc95c
+		summarizeBy: sum
+		sourceColumn: registro
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'TIPO VEICULO'
+		dataType: string
+		lineageTag: 4a968101-4195-4d21-be53-1330d330c0ea
+		summarizeBy: none
+		sourceColumn: TIPO VEICULO
+
+		annotation SummarizationSetBy = Automatic
+
+	column media_valor
+		dataType: double
+		lineageTag: 98a84bdb-0448-4b52-9675-2543653ceff9
+		summarizeBy: sum
+		sourceColumn: media_valor
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fViagens = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\Base de Dados.xlsx"), null, true),
+				    Viagens_Sheet = Fonte{[Item="Viagens",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Viagens_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"tip_lancamento", type text}, {"valor", type number}, {"ano", Int64.Type}, {"mes", Int64.Type}, {"DESC_TP_VEICULO", type text}, {"Placa", type text}, {"Mes Ano", type date}, {"registro", Int64.Type}, {"TIPO VEICULO", type text}, {"media_valor", type number}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

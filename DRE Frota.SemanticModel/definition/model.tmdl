@@ -1,0 +1,41 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+queryGroup Fatos
+
+	annotation PBI_QueryGroupOrder = 0
+
+queryGroup Dimensões
+
+	annotation PBI_QueryGroupOrder = 1
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+annotation PBI_QueryOrder = ["fRealizados","dVeiculos","dGrupos","dContas","fViagens","fViagensRealizado","dCalendario","dMedidas"]
+
+ref table fRealizados
+ref table DateTableTemplate_b183a269-eac2-4ff3-8664-49a1f8d19d2d
+ref table dVeiculos
+ref table dGrupos
+ref table dContas
+ref table fViagens
+ref table LocalDateTable_daab6e73-b95a-401a-b673-fc395b49e507
+ref table fViagensRealizado
+ref table LocalDateTable_0d78d83e-214f-494d-afc8-6305a9db10af
+ref table LocalDateTable_f6ee6826-0d74-4c84-832f-1323917db80c
+ref table LocalDateTable_a7c5882a-9ed7-4607-9213-94c1c5dd6022
+ref table LocalDateTable_b9624500-a3e1-42ff-980c-ce2d720bb74d
+ref table dCalendario
+ref table LocalDateTable_84445d01-337c-411b-b2d4-f475efb3831c
+ref table LocalDateTable_774d5063-1eb3-407c-af54-390ea126112b
+ref table dMedidas
+
+ref cultureInfo pt-BR
+

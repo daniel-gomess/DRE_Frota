@@ -1,0 +1,635 @@
+table fViagensRealizado
+	lineageTag: 69938c2a-4c5c-44e4-be9a-72a84704b33e
+
+	column DT_ATUALIZA
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: ff123430-8741-4e3b-98c5-e41eeb864494
+		summarizeBy: none
+		sourceColumn: DT_ATUALIZA
+
+		variation Variation
+			isDefault
+			relationship: 724cc792-58cc-480c-8c57-c0ab7f4738ac
+			defaultHierarchy: LocalDateTable_0d78d83e-214f-494d-afc8-6305a9db10af.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column VLR_RECEITA_META_MENSAL
+		dataType: int64
+		formatString: 0
+		lineageTag: 42f43d55-00e6-4fa0-ae60-5c252d79d496
+		summarizeBy: sum
+		sourceColumn: VLR_RECEITA_META_MENSAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column QTD_VIAGENS_META_MENSAL
+		dataType: int64
+		formatString: 0
+		lineageTag: bcfda4cf-e8db-46dc-9900-6db74327da42
+		summarizeBy: sum
+		sourceColumn: QTD_VIAGENS_META_MENSAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column metadia
+		dataType: double
+		lineageTag: 38c5fad6-f558-486a-9ede-32aa3ff08708
+		summarizeBy: sum
+		sourceColumn: metadia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ID_AE
+		dataType: int64
+		formatString: 0
+		lineageTag: 2da368a4-bc7f-4c86-a904-1bc2c0983d14
+		summarizeBy: sum
+		sourceColumn: ID_AE
+
+		annotation SummarizationSetBy = Automatic
+
+	column ROTA
+		dataType: string
+		lineageTag: 4eea42ec-f615-4eb6-b465-34814cdf6ad6
+		summarizeBy: none
+		sourceColumn: ROTA
+
+		annotation SummarizationSetBy = Automatic
+
+	column PLACA
+		dataType: string
+		lineageTag: fc6bc60f-c910-4a97-b551-d9e4cad67d17
+		summarizeBy: none
+		sourceColumn: PLACA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CONDUTOR
+		dataType: string
+		lineageTag: 9f10ed44-13ca-4b44-8942-0f96dd66ea7c
+		summarizeBy: none
+		sourceColumn: CONDUTOR
+
+		annotation SummarizationSetBy = Automatic
+
+	column NRO_AE
+		dataType: int64
+		formatString: 0
+		lineageTag: 30d602a4-f4ff-4c1e-97af-bd48c9dea137
+		summarizeBy: sum
+		sourceColumn: NRO_AE
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMISSAO
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 371b446a-61a5-49c0-adbd-7fec2f7d4a8c
+		summarizeBy: none
+		sourceColumn: EMISSAO
+
+		variation Variation
+			isDefault
+			relationship: 607fb257-333e-4507-94b5-e63ea4b1c706
+			defaultHierarchy: LocalDateTable_f6ee6826-0d74-4c84-832f-1323917db80c.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column KM_VIAGEM
+		dataType: int64
+		formatString: 0
+		lineageTag: d617d871-8698-4021-b007-02a79c76c4e3
+		summarizeBy: sum
+		sourceColumn: KM_VIAGEM
+
+		annotation SummarizationSetBy = Automatic
+
+	column T_CTE
+		dataType: double
+		lineageTag: b71c185a-0d80-485a-aad9-eafbac30ab4e
+		summarizeBy: sum
+		sourceColumn: T_CTE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column VLR_FIXO_KM
+		dataType: int64
+		formatString: 0
+		lineageTag: b168d575-8e6d-440d-b2a6-837b80887905
+		summarizeBy: sum
+		sourceColumn: VLR_FIXO_KM
+
+		annotation SummarizationSetBy = Automatic
+
+	column T_ICM
+		dataType: double
+		lineageTag: 73d66095-563f-44b5-a7b7-e3a3e3becc4e
+		summarizeBy: sum
+		sourceColumn: T_ICM
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column QTD_DIARIA
+		dataType: int64
+		formatString: 0
+		lineageTag: 98bf8c9e-cae4-45b7-884f-24c8a4a1dd9a
+		summarizeBy: sum
+		sourceColumn: QTD_DIARIA
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMBUSTIVEL
+		dataType: double
+		lineageTag: becc2680-f59e-444d-a2ea-746f14ed50b6
+		summarizeBy: sum
+		sourceColumn: COMBUSTIVEL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column OLEO
+		dataType: int64
+		formatString: 0
+		lineageTag: 2393ac4d-a8cc-4bc7-83ca-81a7dcef3cee
+		summarizeBy: sum
+		sourceColumn: OLEO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIARIA
+		dataType: double
+		lineageTag: df89eb83-fe4b-4f8b-b961-366dd42f5dfe
+		summarizeBy: sum
+		sourceColumn: DIARIA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ARLA
+		dataType: double
+		lineageTag: 8650ab8f-0470-422b-bfe6-5486c32c2186
+		summarizeBy: sum
+		sourceColumn: ARLA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CHAPA
+		dataType: double
+		lineageTag: 014abd03-3de1-4808-b380-26d3ad9b0ebc
+		summarizeBy: sum
+		sourceColumn: CHAPA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COMISSAO
+		dataType: int64
+		formatString: 0
+		lineageTag: c2ea7759-8c37-418a-b082-34e78d04a55d
+		summarizeBy: sum
+		sourceColumn: COMISSAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column PEDAGIO
+		dataType: int64
+		formatString: 0
+		lineageTag: 402eabbf-580b-46e8-8ac4-7d39a50d5b60
+		summarizeBy: sum
+		sourceColumn: PEDAGIO
+
+		annotation SummarizationSetBy = Automatic
+
+	column OUTROS
+		dataType: double
+		lineageTag: e7878633-74c0-41ac-89d8-ca17b1fd8b75
+		summarizeBy: sum
+		sourceColumn: OUTROS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MOTOTAXI
+		dataType: int64
+		formatString: 0
+		lineageTag: 045f0239-d5e1-4169-8e3b-cbf2d0f03e8f
+		summarizeBy: sum
+		sourceColumn: MOTOTAXI
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTACIONAMENTO
+		dataType: int64
+		formatString: 0
+		lineageTag: 5e7135ff-c6cc-4157-a232-46da6b486416
+		summarizeBy: sum
+		sourceColumn: ESTACIONAMENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column LAVACAO
+		dataType: int64
+		formatString: 0
+		lineageTag: 624186ff-747c-412c-8686-df87b30afe42
+		summarizeBy: sum
+		sourceColumn: LAVACAO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ENGRAXAR
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ec9cfa6-52eb-4107-a653-b19275d0d4ca
+		summarizeBy: sum
+		sourceColumn: ENGRAXAR
+
+		annotation SummarizationSetBy = Automatic
+
+	column BALSA
+		dataType: int64
+		formatString: 0
+		lineageTag: a6413a8b-bfb8-4573-949c-3b96f10a0c7b
+		summarizeBy: sum
+		sourceColumn: BALSA
+
+		annotation SummarizationSetBy = Automatic
+
+	column TRANSBORDO
+		dataType: int64
+		formatString: 0
+		lineageTag: c6c48c1c-f49e-4a12-b89c-5e9c19c1eb41
+		summarizeBy: sum
+		sourceColumn: TRANSBORDO
+
+		annotation SummarizationSetBy = Automatic
+
+	column TAXI
+		dataType: int64
+		formatString: 0
+		lineageTag: f913e386-f9e8-4ea5-ba21-1dd123ad75a4
+		summarizeBy: sum
+		sourceColumn: TAXI
+
+		annotation SummarizationSetBy = Automatic
+
+	column CALIBRAGEM
+		dataType: int64
+		formatString: 0
+		lineageTag: e84c6aeb-9431-4cfb-be41-0da2853affe4
+		summarizeBy: sum
+		sourceColumn: CALIBRAGEM
+
+		annotation SummarizationSetBy = Automatic
+
+	column DESP_TOTAL
+		dataType: double
+		lineageTag: b848c743-8d64-40fd-b84f-5beec497b656
+		summarizeBy: sum
+		sourceColumn: DESP_TOTAL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column FRETE_A_PAGAR_VISTA
+		dataType: int64
+		formatString: 0
+		lineageTag: c48a7fd2-e934-4c4a-be39-afa9f0e9d87d
+		summarizeBy: sum
+		sourceColumn: FRETE_A_PAGAR_VISTA
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMBUSTIVEL_LT
+		dataType: double
+		lineageTag: 1ef57a67-84d4-45fd-a78c-69172ef38a7a
+		summarizeBy: sum
+		sourceColumn: COMBUSTIVEL_LT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ARLA_LT
+		dataType: double
+		lineageTag: 177573ea-3cd5-4a50-b784-34a8be0f264b
+		summarizeBy: sum
+		sourceColumn: ARLA_LT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RESULTADO
+		dataType: double
+		lineageTag: 28eda724-5418-4cc5-8502-f10b3a6dac8b
+		summarizeBy: sum
+		sourceColumn: RESULTADO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CONSUMO
+		dataType: double
+		lineageTag: 420f7cd1-ef97-4f6b-ba90-1c2b769c2e37
+		summarizeBy: sum
+		sourceColumn: CONSUMO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MEDIA
+		dataType: double
+		lineageTag: d9fa8075-dba8-409f-8a1f-023d48081cce
+		summarizeBy: sum
+		sourceColumn: MEDIA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CONSUMO_KM
+		dataType: string
+		lineageTag: bc69e467-b092-4c36-8eb1-c9a5f2121859
+		summarizeBy: none
+		sourceColumn: CONSUMO_KM
+
+		annotation SummarizationSetBy = Automatic
+
+	column DESC_TP_VEICULO
+		dataType: string
+		lineageTag: a28a5402-cf3a-48d8-a14b-de83db197add
+		summarizeBy: none
+		sourceColumn: DESC_TP_VEICULO
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_tp_veiculo
+		dataType: int64
+		formatString: 0
+		lineageTag: bc0df66a-763f-4a45-81d8-d187f1494123
+		summarizeBy: sum
+		sourceColumn: id_tp_veiculo
+
+		annotation SummarizationSetBy = Automatic
+
+	column KM_FIM
+		dataType: int64
+		formatString: 0
+		lineageTag: e87ab84c-d39e-41e5-be35-b62de8f9f805
+		summarizeBy: sum
+		sourceColumn: KM_FIM
+
+		annotation SummarizationSetBy = Automatic
+
+	column KM_INICIO
+		dataType: int64
+		formatString: 0
+		lineageTag: cae2a6e8-527c-48f0-a226-60bc9619aeca
+		summarizeBy: sum
+		sourceColumn: KM_INICIO
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUSTO_FIXO_KM
+		dataType: int64
+		formatString: 0
+		lineageTag: edd288dd-6a58-40ba-bd8e-aa878742458d
+		summarizeBy: sum
+		sourceColumn: CUSTO_FIXO_KM
+
+		annotation SummarizationSetBy = Automatic
+
+	column T_VLR_MERC
+		dataType: double
+		lineageTag: 4cdd5881-6028-4254-92e7-271a347cc282
+		summarizeBy: sum
+		sourceColumn: T_VLR_MERC
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column T_CUBAGEM
+		dataType: double
+		lineageTag: 23cdfab1-3cfd-4f20-b3cc-b2a54e42b2e1
+		summarizeBy: sum
+		sourceColumn: T_CUBAGEM
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column T_PESO
+		dataType: double
+		lineageTag: 58f91b98-a740-4029-ad33-8e66281f4dd5
+		summarizeBy: sum
+		sourceColumn: T_PESO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CARGA_DESCARGA
+		dataType: int64
+		formatString: 0
+		lineageTag: 4277b0c3-1e69-4181-b62f-212512028bdf
+		summarizeBy: sum
+		sourceColumn: CARGA_DESCARGA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CT_ENTREGA
+		dataType: int64
+		formatString: 0
+		lineageTag: 120dde5c-4027-4570-a32b-dedf0bef7e2d
+		summarizeBy: sum
+		sourceColumn: CT_ENTREGA
+
+		annotation SummarizationSetBy = Automatic
+
+	column dt_saida
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 52093d77-8106-4667-ab90-034b977e387f
+		summarizeBy: none
+		sourceColumn: dt_saida
+
+		variation Variation
+			isDefault
+			relationship: 1df884a4-1bf2-411c-97c4-67a9a68bb8d4
+			defaultHierarchy: LocalDateTable_a7c5882a-9ed7-4607-9213-94c1c5dd6022.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column dt_chegada
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: f905997c-3b3e-4ac0-8132-aab90129e0b9
+		summarizeBy: none
+		sourceColumn: dt_chegada
+
+		variation Variation
+			isDefault
+			relationship: b9ad85ee-1e6d-46d0-8b80-f852da9c4270
+			defaultHierarchy: LocalDateTable_b9624500-a3e1-42ff-980c-ce2d720bb74d.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column MEDIA_KM_PREVISTA
+		dataType: double
+		lineageTag: d69aabe4-b16b-414a-a6e4-f7d55eeecde4
+		summarizeBy: sum
+		sourceColumn: MEDIA_KM_PREVISTA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column VLR_CHAPA_PREVISTA
+		dataType: double
+		lineageTag: 7f4b98f0-ff3b-43bc-bd12-056059e48c3a
+		summarizeBy: sum
+		sourceColumn: VLR_CHAPA_PREVISTA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_despesa_prazo
+		dataType: double
+		lineageTag: 1f416e0a-43ba-445c-a016-b9e8e3769058
+		summarizeBy: sum
+		sourceColumn: total_despesa_prazo
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column total_despesa_avista
+		dataType: double
+		lineageTag: 78534d81-3f76-42e4-83e3-4a548dbe18f0
+		summarizeBy: sum
+		sourceColumn: total_despesa_avista
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PRECO_MEDIO_DIESEL
+		dataType: double
+		lineageTag: 5cbd6b48-030b-4536-a07d-20dee73fce7d
+		summarizeBy: sum
+		sourceColumn: PRECO_MEDIO_DIESEL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PLACA_Articulado1
+		dataType: string
+		lineageTag: 2c17bf42-1e0c-49ca-8228-ec24d4f9c8eb
+		summarizeBy: none
+		sourceColumn: PLACA_Articulado1
+
+		annotation SummarizationSetBy = Automatic
+
+	column PLACA_Articulado2
+		dataType: string
+		lineageTag: 2cf84cd1-7302-40ee-858d-b167fff5b8bc
+		summarizeBy: none
+		sourceColumn: PLACA_Articulado2
+
+		annotation SummarizationSetBy = Automatic
+
+	column MEDIA_DIESEL_ESTIPULADA
+		dataType: double
+		lineageTag: 103b3735-4dba-47ea-9910-48277201b125
+		summarizeBy: sum
+		sourceColumn: MEDIA_DIESEL_ESTIPULADA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ADIANTAMENTO
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b2bf3e2-ce1a-46cd-8e1a-648fcb13a39b
+		summarizeBy: sum
+		sourceColumn: ADIANTAMENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column VALOR_RECEBIDO
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c42d19d-eee6-4496-b314-074fad43e73e
+		summarizeBy: sum
+		sourceColumn: VALOR_RECEBIDO
+
+		annotation SummarizationSetBy = Automatic
+
+	column PLACA_ARTICULADO
+		dataType: string
+		lineageTag: aa50dcfb-7554-4f82-9079-f1b068f71109
+		summarizeBy: none
+		sourceColumn: PLACA_ARTICULADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column texto_manifesto
+		dataType: string
+		lineageTag: 80be905b-0525-41e6-a130-2bac298b2af9
+		summarizeBy: none
+		sourceColumn: texto_manifesto
+
+		annotation SummarizationSetBy = Automatic
+
+	column pos
+		dataType: string
+		lineageTag: 0d7d4082-a4f5-4c91-adea-f2d976463969
+		summarizeBy: none
+		sourceColumn: pos
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fViagensRealizado = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\Base de Dados.xlsx"), null, true),
+				    ViagensRealizado_Sheet = Fonte{[Item="ViagensRealizado",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(ViagensRealizado_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"DT_ATUALIZA", type datetime}, {"VLR_RECEITA_META_MENSAL", Int64.Type}, {"QTD_VIAGENS_META_MENSAL", Int64.Type}, {"metadia", type number}, {"ID_AE", Int64.Type}, {"ROTA", type text}, {"PLACA", type text}, {"CONDUTOR", type text}, {"NRO_AE", Int64.Type}, {"EMISSAO", type date}, {"KM_VIAGEM", Int64.Type}, {"T_CTE", type number}, {"VLR_FIXO_KM", Int64.Type}, {"T_ICM", type number}, {"QTD_DIARIA", Int64.Type}, {"COMBUSTIVEL", type number}, {"OLEO", Int64.Type}, {"DIARIA", type number}, {"ARLA", type number}, {"CHAPA", type number}, {"COMISSAO", Int64.Type}, {"PEDAGIO", Int64.Type}, {"OUTROS", type number}, {"MOTOTAXI", Int64.Type}, {"ESTACIONAMENTO", Int64.Type}, {"LAVACAO", Int64.Type}, {"ENGRAXAR", Int64.Type}, {"BALSA", Int64.Type}, {"TRANSBORDO", Int64.Type}, {"TAXI", Int64.Type}, {"CALIBRAGEM", Int64.Type}, {"DESP_TOTAL", type number}, {"FRETE_A_PAGAR_VISTA", Int64.Type}, {"COMBUSTIVEL_LT", type number}, {"ARLA_LT", type number}, {"RESULTADO", type number}, {"CONSUMO", type number}, {"MEDIA", type number}, {"CONSUMO_KM", type any}, {"DESC_TP_VEICULO", type text}, {"id_tp_veiculo", Int64.Type}, {"KM_FIM", Int64.Type}, {"KM_INICIO", Int64.Type}, {"CUSTO_FIXO_KM", Int64.Type}, {"T_VLR_MERC", type number}, {"T_CUBAGEM", type number}, {"T_PESO", type number}, {"CARGA_DESCARGA", Int64.Type}, {"TABELA_NOME", type text}, {"CT_ENTREGA", Int64.Type}, {"dt_saida", type date}, {"dt_chegada", type date}, {"MEDIA_KM_PREVISTA", type number}, {"VLR_CHAPA_PREVISTA", type number}, {"total_despesa_prazo", type number}, {"total_despesa_avista", type number}, {"PRECO_MEDIO_DIESEL", type number}, {"PLACA_Articulado1", type any}, {"PLACA_Articulado2", type any}, {"MEDIA_DIESEL_ESTIPULADA", type number}, {"HORA_SAIDA", type datetime}, {"HORA_CHEGADA", type datetime}, {"ADIANTAMENTO", Int64.Type}, {"VALOR_RECEBIDO", Int64.Type}, {"PLACA_ARTICULADO", type any}, {"texto_manifesto", type any}, {"pos", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"TABELA_NOME", "HORA_SAIDA", "HORA_CHEGADA"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

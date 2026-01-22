@@ -1,0 +1,118 @@
+table dCalendario
+	lineageTag: a658cf64-cbce-4f55-a9e0-3ae07bf66032
+
+	column Data
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: b4e0b327-8d9f-4051-8995-b75b818ec960
+		summarizeBy: none
+		sourceColumn: Data
+
+		variation Variation
+			isDefault
+			relationship: 95b60ecd-d829-4456-8b9e-d1733e486ad3
+			defaultHierarchy: LocalDateTable_84445d01-337c-411b-b2d4-f475efb3831c.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 7bf9a110-2582-4563-a90a-9e95cb004c90
+		summarizeBy: sum
+		sourceColumn: Ano
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		dataType: string
+		lineageTag: 8a1e7578-2584-44fa-9082-d32395e89979
+		summarizeBy: none
+		sourceColumn: Mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column MesInicio
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: a4ba4bf5-14ba-48a8-a121-13fa9ad9d8ec
+		summarizeBy: none
+		sourceColumn: MesInicio
+
+		variation Variation
+			isDefault
+			relationship: 121d2304-aed0-4bac-982a-1519c8489dd2
+			defaultHierarchy: LocalDateTable_774d5063-1eb3-407c-af54-390ea126112b.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Mês Nome'
+		dataType: string
+		lineageTag: e9978069-964c-47cd-95c3-1c238bbeab74
+		summarizeBy: none
+		sourceColumn: Mês Nome
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês Número'
+		dataType: int64
+		formatString: 0
+		lineageTag: b3ef3e38-1b4f-4e98-b8ab-c79f20278054
+		summarizeBy: sum
+		sourceColumn: Mês Número
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mes Ano' = dCalendario[Mês Número] & "/" & dCalendario[Ano]
+		lineageTag: d5f8de47-6f14-4fef-af9e-9628e6cd4beb
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dCalendario = m
+		mode: import
+		queryGroup: Dimensões
+		source = ```
+				let
+				    dataInicial = Date.From(List.Min(fViagensRealizado[EMISSAO])),
+				    dataFinal   = Date.From(List.Max(fViagensRealizado[EMISSAO])),
+				    dias = List.Dates(
+				        dataInicial, 
+				        Duration.Days(dataFinal - dataInicial) + 1, 
+				        #duration(1, 0, 0, 0)
+				    ),
+				    tabela = #table(
+				        type table[
+				            Data = date,
+				            Ano = Int64.Type,
+				            Mes = text,
+				            MesInicio = date
+				        ], 
+				        List.Transform(
+				            dias, 
+				            each {
+				                _,
+				                Date.Year(_),
+				                Text.Proper(Date.ToText(_, "MMM-yy")),
+				                Date.StartOfMonth(_)
+				            }
+				        )      
+				    ),
+				    #"Coluna Duplicada" = Table.DuplicateColumn(tabela, "Data", "Data - Copiar"),
+				    #"Nome do Mês Extraído" = Table.TransformColumns(#"Coluna Duplicada", {{"Data - Copiar", each Date.MonthName(_), type text}}),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Nome do Mês Extraído",{{"Data - Copiar", "Mês Nome"}}),
+				    #"Coluna Duplicada1" = Table.DuplicateColumn(#"Colunas Renomeadas", "Data", "Data - Copiar"),
+				    #"Mês Extraído" = Table.TransformColumns(#"Coluna Duplicada1",{{"Data - Copiar", Date.Month, Int64.Type}}),
+				    #"Colunas Renomeadas1" = Table.RenameColumns(#"Mês Extraído",{{"Data - Copiar", "Mês Número"}})
+				in
+				    #"Colunas Renomeadas1"
+				```
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

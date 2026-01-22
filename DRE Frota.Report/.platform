@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "DRE Frota"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "733ed78c-9c3c-46cf-801e-a22dfc133164"
+  }
+}

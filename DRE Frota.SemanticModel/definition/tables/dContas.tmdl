@@ -1,0 +1,114 @@
+table dContas
+	lineageTag: f3b5ba2c-2a39-4a5a-93fb-d46e7c3448e2
+
+	column GRUPO
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a6469a5-0962-4de7-91f1-46cb91037271
+		summarizeBy: none
+		sourceColumn: GRUPO
+
+		annotation SummarizationSetBy = Automatic
+
+	column COD_CONTA_SINTETICA
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cf95ecc-b0d7-443d-a381-5dbd7d6dca40
+		summarizeBy: sum
+		sourceColumn: COD_CONTA_SINTETICA
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOM_CONTA_SINTETICA
+		dataType: string
+		lineageTag: f38e7338-9be1-4b8c-93d5-a7308f023d77
+		summarizeBy: none
+		sourceColumn: NOM_CONTA_SINTETICA
+
+		annotation SummarizationSetBy = Automatic
+
+	column COD_CONTA_SINTETICA2
+		dataType: int64
+		formatString: 0
+		lineageTag: 81fda2ca-1972-403c-be70-1315426d383c
+		summarizeBy: sum
+		sourceColumn: COD_CONTA_SINTETICA2
+
+		annotation SummarizationSetBy = Automatic
+
+	column COD_CONTA_ANALITICA
+		dataType: int64
+		formatString: 0
+		lineageTag: a0f8266d-809b-4537-88d6-98cd81b5931f
+		summarizeBy: sum
+		sourceColumn: COD_CONTA_ANALITICA
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOM_CONTA_ANALITICA
+		dataType: string
+		lineageTag: 5c982802-e294-42f0-af32-ce6fd1be264a
+		summarizeBy: none
+		sourceColumn: NOM_CONTA_ANALITICA
+
+		annotation SummarizationSetBy = Automatic
+
+	column COD_ANALÍTICA
+		dataType: int64
+		formatString: 0
+		lineageTag: 02601c1f-e1ad-4ac0-850b-4de1307dcf51
+		summarizeBy: sum
+		sourceColumn: COD_ANALÍTICA
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIPO_CONTA
+		dataType: int64
+		formatString: 0
+		lineageTag: 0cf2970c-aa09-40fa-9a6b-e38227d38328
+		summarizeBy: sum
+		sourceColumn: TIPO_CONTA
+
+		annotation SummarizationSetBy = Automatic
+
+	column ANALITICO
+		dataType: string
+		lineageTag: 40bd3b3b-1f03-4fab-a5e9-14eb88810a7a
+		summarizeBy: none
+		sourceColumn: ANALITICO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Estrutura Cod Nivel 2'
+		dataType: string
+		lineageTag: 5809fd29-2985-4b0d-a34f-83f9174638f1
+		summarizeBy: none
+		sourceColumn: Estrutura Cod Nivel 2
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: cde995bd-d93d-45a9-ad72-031f3f9323f7
+		summarizeBy: none
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dContas = m
+		mode: import
+		queryGroup: Dimensões
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\Base de Dados.xlsx"), null, true),
+				    Contas_Sheet = Fonte{[Item="Contas",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Contas_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"GRUPO", Int64.Type}, {"COD_CONTA_SINTETICA", Int64.Type}, {"NOM_CONTA_SINTETICA", type text}, {"COD_CONTA_SINTETICA2", Int64.Type}, {"COD_CONTA_ANALITICA", Int64.Type}, {"NOM_CONTA_ANALITICA", type text}, {"COD_ANALÍTICA", Int64.Type}, {"TIPO_CONTA", Int64.Type}, {"ANALITICO", type text}, {"Estrutura Cod Nivel 2", type text}, {"ID", Int64.Type}})
+				in
+				    #"Tipo Alterado"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

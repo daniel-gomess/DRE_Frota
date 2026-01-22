@@ -1,0 +1,65 @@
+relationship 539330d7-dc26-46c2-8f1a-4fd68d3add07
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fViagens.'Mes Ano'
+	toColumn: LocalDateTable_daab6e73-b95a-401a-b673-fc395b49e507.Date
+
+relationship 724cc792-58cc-480c-8c57-c0ab7f4738ac
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fViagensRealizado.DT_ATUALIZA
+	toColumn: LocalDateTable_0d78d83e-214f-494d-afc8-6305a9db10af.Date
+
+relationship 607fb257-333e-4507-94b5-e63ea4b1c706
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fViagensRealizado.EMISSAO
+	toColumn: LocalDateTable_f6ee6826-0d74-4c84-832f-1323917db80c.Date
+
+relationship 1df884a4-1bf2-411c-97c4-67a9a68bb8d4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fViagensRealizado.dt_saida
+	toColumn: LocalDateTable_a7c5882a-9ed7-4607-9213-94c1c5dd6022.Date
+
+relationship b9ad85ee-1e6d-46d0-8b80-f852da9c4270
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fViagensRealizado.dt_chegada
+	toColumn: LocalDateTable_b9624500-a3e1-42ff-980c-ce2d720bb74d.Date
+
+relationship AutoDetected_1af5e556-a77f-4fa4-af32-faec7ee903ff
+	fromColumn: fRealizados.Placa
+	toColumn: dVeiculos.placa
+
+relationship AutoDetected_06ff0347-78a1-4fd6-98aa-b28a89f05853
+	fromColumn: fViagens.Placa
+	toColumn: dVeiculos.placa
+
+relationship AutoDetected_ce546c53-b21b-498f-b006-c602d5e9130b
+	fromColumn: fViagensRealizado.PLACA
+	toColumn: dVeiculos.placa
+
+relationship 9822c1c3-7b96-281d-ab8c-ea778f992a67
+	fromColumn: dContas.GRUPO
+	toColumn: dGrupos.CodGrupo
+
+relationship 0c6fab46-58cf-29be-275b-6a0602d8fbce
+	fromColumn: fRealizados.id_cc
+	toColumn: dContas.ID
+
+relationship 95b60ecd-d829-4456-8b9e-d1733e486ad3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dCalendario.Data
+	toColumn: LocalDateTable_84445d01-337c-411b-b2d4-f475efb3831c.Date
+
+relationship 121d2304-aed0-4bac-982a-1519c8489dd2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dCalendario.MesInicio
+	toColumn: LocalDateTable_774d5063-1eb3-407c-af54-390ea126112b.Date
+
+relationship a7db4e7b-e551-a521-5229-4cfc165353c5
+	fromColumn: fRealizados.data
+	toColumn: dCalendario.Data
+
+relationship b163d94b-bc98-d9e0-99e0-8942879ec56d
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: dCalendario.'Mes Ano'
+	toColumn: fViagens.'Mes Ano'
+

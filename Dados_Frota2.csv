@@ -1,0 +1,1001 @@
+Data Início,Previsão Término,Data Término,Motorista,Veículo,Tipo Transporte,Placa Veículo,Cidade Origem,Latitude Origem,Longitude Origem,Cidade Destino,Latitude Destino,Longitude Destino,Distância (KM),Litros,Combustível,Valor do Litro (R$),Valor Mercadoria (R$)
+2025-04-12,2025-04-15,2025-04-13,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Sorocaba,-23.5015,-47.4526,Porto Alegre,-30.0346,-51.2177,815,269.91,Óleo Diesel S10,6.56,37387.42
+2025-12-06,2025-12-13,2025-12-14,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Caxias do Sul,-29.1678,-51.1794,Curitiba,-25.4284,-49.2733,455,162.54,Óleo Diesel S10,6.55,23946.81
+2025-05-18,2025-05-19,2025-05-19,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Uberlândia,-18.9186,-48.2772,Curitiba,-25.4284,-49.2733,728,239.6,Óleo Diesel S10,6.66,44345.0
+2025-05-11,2025-05-20,2025-05-18,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Brasília,-15.7939,-47.8828,Campinas,-22.9099,-47.0626,792,305.09,Óleo Diesel S10,6.2,28002.36
+2025-03-11,2025-03-15,2025-03-15,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Campinas,-22.9099,-47.0626,Fortaleza,-3.7319,-38.5267,2313,654.0,Óleo Diesel S10,6.35,20347.58
+2026-01-06,2026-01-15,2026-01-17,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Fortaleza,-3.7319,-38.5267,Cuiabá,-15.6014,-56.0979,2330,785.28,Óleo Diesel S10,6.35,26674.41
+2025-12-31,2026-01-07,2026-01-01,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Recife,-8.0476,-34.877,Natal,-5.7945,-35.211,252,91.85,Óleo Diesel S10,6.8,23572.17
+2025-04-15,2025-04-18,2025-04-18,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Fortaleza,-3.7319,-38.5267,São Paulo,-23.5505,-46.6333,2360,702.66,Óleo Diesel S10,6.74,24706.23
+2025-12-16,2025-12-18,2025-12-18,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Curitiba,-25.4284,-49.2733,Salvador,-12.9714,-38.5014,1783,508.41,Óleo Diesel S10,6.23,47730.68
+2025-11-15,2025-11-17,2025-11-17,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Belo Horizonte,-19.9167,-43.9345,Manaus,-3.119,-60.0217,2551,784.42,Óleo Diesel S10,6.47,33282.85
+2025-05-19,2025-05-20,2025-05-24,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Sorocaba,-23.5015,-47.4526,Porto Alegre,-30.0346,-51.2177,815,276.25,Óleo Diesel S10,6.63,28273.65
+2025-06-30,2025-07-07,2025-07-04,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Caxias do Sul,-29.1678,-51.1794,Brasília,-15.7939,-47.8828,1519,434.14,Óleo Diesel S10,6.67,44929.47
+2026-01-04,2026-01-06,2026-01-10,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Curitiba,-25.4284,-49.2733,Recife,-8.0476,-34.877,2456,853.8,Óleo Diesel S10,6.7,28862.27
+2025-12-31,2026-01-01,2026-01-06,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Blumenau,-26.9194,-49.0661,Joinville,-26.3045,-48.8487,71,25.57,Óleo Diesel S10,6.43,7140.22
+2025-07-16,2025-07-25,2025-07-26,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Fortaleza,-3.7319,-38.5267,Joinville,-26.3045,-48.8487,2730,898.84,Óleo Diesel S10,6.6,42319.64
+2025-12-11,2025-12-20,2025-12-24,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Santos,-23.9618,-46.3322,São Paulo,-23.5505,-46.6333,55,22.05,Óleo Diesel S10,6.45,25776.27
+2025-07-28,2025-08-01,2025-08-05,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,São Paulo,-23.5505,-46.6333,Cuiabá,-15.6014,-56.0979,1326,391.46,Óleo Diesel S10,6.39,21814.8
+2025-07-10,2025-07-11,2025-07-13,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Belém,-1.4558,-48.5039,Blumenau,-26.9194,-49.0661,2818,818.33,Óleo Diesel S10,6.5,46454.31
+2025-12-14,2025-12-15,2025-12-15,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Joinville,-26.3045,-48.8487,Florianópolis,-27.5954,-48.548,146,58.91,Óleo Diesel S500,6.41,29179.55
+2026-01-19,2026-01-22,2026-01-20,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Rio de Janeiro,-22.9068,-43.1729,Cuiabá,-15.6014,-56.0979,1580,478.0,Óleo Diesel S10,6.34,42840.13
+2025-08-16,2025-08-19,2025-08-18,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Porto Alegre,-30.0346,-51.2177,Fortaleza,-3.7319,-38.5267,3203,870.27,Óleo Diesel S10,6.77,12505.01
+2025-08-15,2025-08-24,2025-08-23,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Fortaleza,-3.7319,-38.5267,Vitória,-20.3155,-40.3128,1845,621.99,Óleo Diesel S10,6.54,49748.28
+2025-03-29,2025-04-03,2025-03-30,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Fortaleza,-3.7319,-38.5267,Belém,-1.4558,-48.5039,1138,358.27,Óleo Diesel S10,6.67,45641.8
+2025-04-07,2025-04-13,2025-04-10,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Sorocaba,-23.5015,-47.4526,Belém,-1.4558,-48.5039,2442,739.5,Óleo Diesel S10,6.74,17874.17
+2025-06-15,2025-06-25,2025-06-26,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Rio de Janeiro,-22.9068,-43.1729,Caxias do Sul,-29.1678,-51.1794,1059,282.52,Óleo Diesel S10,6.66,3957.53
+2025-11-09,2025-11-16,2025-11-14,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Uberlândia,-18.9186,-48.2772,Campinas,-22.9099,-47.0626,460,162.4,Óleo Diesel S10,6.63,49376.56
+2025-05-17,2025-05-22,2025-05-21,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,São Paulo,-23.5505,-46.6333,Florianópolis,-27.5954,-48.548,488,207.11,Óleo Diesel S10,6.39,3715.48
+2025-11-21,2025-11-26,2025-11-28,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Manaus,-3.119,-60.0217,Recife,-8.0476,-34.877,2838,898.8,Óleo Diesel S10,6.37,14499.49
+2025-12-08,2025-12-11,2025-12-09,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Cuiabá,-15.6014,-56.0979,Belo Horizonte,-19.9167,-43.9345,1375,428.41,Óleo Diesel S10,6.64,41255.69
+2025-12-24,2026-01-01,2026-01-01,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Manaus,-3.119,-60.0217,Fortaleza,-3.7319,-38.5267,2389,844.27,Óleo Diesel S10,6.37,11087.11
+2025-05-26,2025-06-02,2025-05-30,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Blumenau,-26.9194,-49.0661,Joinville,-26.3045,-48.8487,71,29.93,Óleo Diesel S10,6.77,1485.8
+2025-11-12,2025-11-22,2025-11-21,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Uberlândia,-18.9186,-48.2772,Goiânia,-16.6869,-49.2648,268,104.87,Óleo Diesel S10,6.47,29569.66
+2025-11-19,2025-11-21,2025-11-24,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Goiânia,-16.6869,-49.2648,Cuiabá,-15.6014,-56.0979,741,291.4,Óleo Diesel S10,6.79,6117.5
+2025-07-11,2025-07-19,2025-07-16,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Salvador,-12.9714,-38.5014,Cuiabá,-15.6014,-56.0979,1920,554.88,Óleo Diesel S10,6.48,30691.69
+2025-03-07,2025-03-14,2025-03-10,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Recife,-8.0476,-34.877,Manaus,-3.119,-60.0217,2838,829.66,Óleo Diesel S10,6.78,5741.2
+2025-06-06,2025-06-09,2025-06-11,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Ribeirão Preto,-21.1704,-47.8103,Salvador,-12.9714,-38.5014,1343,403.4,Óleo Diesel S10,6.4,43035.45
+2026-01-13,2026-01-14,2026-01-14,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Ribeirão Preto,-21.1704,-47.8103,Natal,-5.7945,-35.211,2177,599.63,Óleo Diesel S10,6.25,42863.58
+2025-09-18,2025-09-21,2025-09-21,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Rio de Janeiro,-22.9068,-43.1729,Joinville,-26.3045,-48.8487,687,247.39,Óleo Diesel S10,6.5,12169.24
+2026-01-02,2026-01-09,2026-01-04,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Curitiba,-25.4284,-49.2733,Salvador,-12.9714,-38.5014,1783,474.88,Óleo Diesel S10,6.39,38885.71
+2025-07-12,2025-07-16,2025-07-18,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Curitiba,-25.4284,-49.2733,Caxias do Sul,-29.1678,-51.1794,455,173.37,Óleo Diesel S10,6.71,41559.49
+2025-10-19,2025-10-21,2025-10-20,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Manaus,-3.119,-60.0217,Cuiabá,-15.6014,-56.0979,1446,475.91,Óleo Diesel S10,6.42,33122.89
+2025-09-10,2025-09-19,2025-09-13,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Uberlândia,-18.9186,-48.2772,Porto Alegre,-30.0346,-51.2177,1267,373.44,Óleo Diesel S10,6.58,20393.52
+2025-11-04,2025-11-14,2025-11-13,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,João Pessoa,-7.1195,-34.845,Rio de Janeiro,-22.9068,-43.1729,1962,635.6,Óleo Diesel S10,6.39,25375.1
+2025-08-06,2025-08-13,2025-08-08,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Vitória,-20.3155,-40.3128,Rio de Janeiro,-22.9068,-43.1729,412,171.99,Óleo Diesel S10,6.72,45654.77
+2025-05-15,2025-05-21,2025-05-16,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Rio de Janeiro,-22.9068,-43.1729,Curitiba,-25.4284,-49.2733,680,220.74,Óleo Diesel S10,6.57,41776.68
+2025-05-25,2025-05-26,2025-05-26,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Fortaleza,-3.7319,-38.5267,Recife,-8.0476,-34.877,625,218.14,Óleo Diesel S10,6.79,28880.16
+2025-09-25,2025-09-29,2025-09-26,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Vitória,-20.3155,-40.3128,Brasília,-15.7939,-47.8828,945,336.01,Óleo Diesel S10,6.38,12580.22
+2025-07-12,2025-07-16,2025-07-13,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Natal,-5.7945,-35.211,Sorocaba,-23.5015,-47.4526,2358,701.15,Óleo Diesel S10,6.72,41676.67
+2025-06-25,2025-06-28,2025-06-27,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Ribeirão Preto,-21.1704,-47.8103,Brasília,-15.7939,-47.8828,595,215.21,Óleo Diesel S10,6.43,43900.95
+2025-07-26,2025-07-29,2025-07-28,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Vitória,-20.3155,-40.3128,Manaus,-3.119,-60.0217,2863,807.63,Óleo Diesel S10,6.42,32831.88
+2025-05-09,2025-05-11,2025-05-11,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Ribeirão Preto,-21.1704,-47.8103,Salvador,-12.9714,-38.5014,1343,370.54,Óleo Diesel S10,6.21,1644.9
+2025-05-14,2025-05-22,2025-05-18,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Blumenau,-26.9194,-49.0661,Campinas,-22.9099,-47.0626,488,188.58,Óleo Diesel S10,6.5,4318.49
+2025-06-25,2025-07-04,2025-06-28,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Campinas,-22.9099,-47.0626,Rio de Janeiro,-22.9068,-43.1729,399,141.49,Óleo Diesel S10,6.51,30799.79
+2025-07-16,2025-07-21,2025-07-26,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,São Paulo,-23.5505,-46.6333,Goiânia,-16.6869,-49.2648,808,281.28,Óleo Diesel S10,6.58,48943.56
+2025-09-13,2025-09-16,2025-09-20,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,São Paulo,-23.5505,-46.6333,Natal,-5.7945,-35.211,2315,761.4,Óleo Diesel S10,6.22,35833.6
+2025-06-05,2025-06-13,2025-06-13,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Curitiba,-25.4284,-49.2733,Fortaleza,-3.7319,-38.5267,2662,779.05,Óleo Diesel S10,6.3,25171.8
+2025-07-18,2025-07-22,2025-07-19,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Vitória,-20.3155,-40.3128,Joinville,-26.3045,-48.8487,1096,345.61,Óleo Diesel S10,6.79,10211.51
+2025-12-22,2025-12-24,2025-12-26,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Vitória,-20.3155,-40.3128,Brasília,-15.7939,-47.8828,945,352.3,Óleo Diesel S10,6.6,47759.85
+2025-08-12,2025-08-13,2025-08-13,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Recife,-8.0476,-34.877,Belém,-1.4558,-48.5039,1678,468.1,Óleo Diesel S10,6.75,8535.9
+2025-04-20,2025-04-22,2025-04-21,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Salvador,-12.9714,-38.5014,Blumenau,-26.9194,-49.0661,1897,542.78,Óleo Diesel S10,6.43,18360.06
+2025-11-28,2025-12-04,2025-12-01,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Belo Horizonte,-19.9167,-43.9345,Sorocaba,-23.5015,-47.4526,539,167.05,Óleo Diesel S10,6.28,6521.23
+2025-10-10,2025-10-19,2025-10-19,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Brasília,-15.7939,-47.8828,Vitória,-20.3155,-40.3128,945,329.81,Óleo Diesel S500,6.48,12392.3
+2025-10-24,2025-10-27,2025-10-25,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Fortaleza,-3.7319,-38.5267,João Pessoa,-7.1195,-34.845,554,197.72,Óleo Diesel S10,6.74,26155.62
+2025-07-29,2025-08-07,2025-08-01,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Natal,-5.7945,-35.211,João Pessoa,-7.1195,-34.845,152,59.04,Óleo Diesel S10,6.41,25489.21
+2025-08-04,2025-08-07,2025-08-09,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Blumenau,-26.9194,-49.0661,São Paulo,-23.5505,-46.6333,446,182.43,Óleo Diesel S10,6.76,13163.35
+2025-12-29,2026-01-01,2025-12-31,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,São Paulo,-23.5505,-46.6333,Uberlândia,-18.9186,-48.2772,540,175.24,Óleo Diesel S10,6.22,35388.12
+2025-04-06,2025-04-16,2025-04-09,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Rio de Janeiro,-22.9068,-43.1729,Caxias do Sul,-29.1678,-51.1794,1059,325.31,Óleo Diesel S10,6.56,28535.29
+2025-10-04,2025-10-10,2025-10-06,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Rio de Janeiro,-22.9068,-43.1729,Manaus,-3.119,-60.0217,2845,972.48,Óleo Diesel S10,6.68,16051.95
+2026-01-18,2026-01-28,,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Belo Horizonte,-19.9167,-43.9345,Rio de Janeiro,-22.9068,-43.1729,340,119.41,Óleo Diesel S10,6.66,46361.29
+2025-06-22,2025-06-29,2025-07-04,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Porto Alegre,-30.0346,-51.2177,Campinas,-22.9099,-47.0626,891,304.1,Óleo Diesel S10,6.69,14429.65
+2025-10-28,2025-11-04,2025-11-05,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,João Pessoa,-7.1195,-34.845,Recife,-8.0476,-34.877,103,39.69,Óleo Diesel S10,6.5,41156.8
+2025-03-01,2025-03-02,2025-03-06,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Goiânia,-16.6869,-49.2648,Joinville,-26.3045,-48.8487,1066,302.41,Óleo Diesel S10,6.78,37870.07
+2025-04-20,2025-04-30,2025-04-28,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,João Pessoa,-7.1195,-34.845,Uberlândia,-18.9186,-48.2772,1954,566.58,Óleo Diesel S500,6.34,34120.94
+2025-04-10,2025-04-12,2025-04-11,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Brasília,-15.7939,-47.8828,Rio de Janeiro,-22.9068,-43.1729,930,285.14,Óleo Diesel S10,6.68,28885.43
+2025-09-29,2025-10-03,2025-10-08,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Fortaleza,-3.7319,-38.5267,Santos,-23.9618,-46.3322,2390,779.71,Óleo Diesel S10,6.32,8044.31
+2025-09-21,2025-09-24,2025-09-23,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Curitiba,-25.4284,-49.2733,Sorocaba,-23.5015,-47.4526,282,119.58,Óleo Diesel S10,6.71,27599.79
+2026-01-05,2026-01-13,2026-01-11,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Florianópolis,-27.5954,-48.548,Manaus,-3.119,-60.0217,2971,959.18,Óleo Diesel S10,6.7,7467.5
+2025-07-31,2025-08-03,2025-08-03,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Caxias do Sul,-29.1678,-51.1794,João Pessoa,-7.1195,-34.845,2982,924.67,Óleo Diesel S10,6.23,29422.08
+2025-11-05,2025-11-12,2025-11-10,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Belém,-1.4558,-48.5039,Uberlândia,-18.9186,-48.2772,1932,548.35,Óleo Diesel S10,6.79,19020.4
+2025-07-17,2025-07-24,2025-07-20,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Cuiabá,-15.6014,-56.0979,João Pessoa,-7.1195,-34.845,2500,746.55,Óleo Diesel S10,6.57,11407.84
+2025-04-28,2025-05-04,2025-05-07,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Recife,-8.0476,-34.877,Porto Alegre,-30.0346,-51.2177,2972,803.75,Óleo Diesel S500,6.38,1026.57
+2025-11-15,2025-11-22,2025-11-17,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Uberlândia,-18.9186,-48.2772,Campinas,-22.9099,-47.0626,460,174.91,Óleo Diesel S10,6.72,49214.0
+2025-08-11,2025-08-12,2025-08-12,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Belo Horizonte,-19.9167,-43.9345,Sorocaba,-23.5015,-47.4526,539,207.09,Óleo Diesel S10,6.43,33560.7
+2026-01-05,2026-01-06,2026-01-06,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Manaus,-3.119,-60.0217,Belo Horizonte,-19.9167,-43.9345,2551,723.18,Óleo Diesel S10,6.5,30658.32
+2025-12-15,2025-12-16,2025-12-16,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Porto Alegre,-30.0346,-51.2177,Vitória,-20.3155,-40.3128,1537,517.42,Óleo Diesel S10,6.27,42611.14
+2025-06-20,2025-06-27,2025-06-26,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Uberlândia,-18.9186,-48.2772,Salvador,-12.9714,-38.5014,1236,382.2,Óleo Diesel S10,6.25,33470.37
+2025-11-04,2025-11-09,2025-11-08,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Vitória,-20.3155,-40.3128,Campinas,-22.9099,-47.0626,755,231.64,Óleo Diesel S10,6.74,11640.68
+2025-08-14,2025-08-24,2025-08-19,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Campinas,-22.9099,-47.0626,Belo Horizonte,-19.9167,-43.9345,464,163.32,Óleo Diesel S500,6.39,28730.88
+2025-10-31,2025-11-04,2025-11-07,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Uberlândia,-18.9186,-48.2772,Brasília,-15.7939,-47.8828,348,122.31,Óleo Diesel S10,6.57,34446.99
+2025-05-20,2025-05-29,2025-06-03,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Belo Horizonte,-19.9167,-43.9345,Brasília,-15.7939,-47.8828,619,222.05,Óleo Diesel S10,6.73,46716.94
+2025-07-17,2025-07-18,2025-07-18,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Natal,-5.7945,-35.211,Salvador,-12.9714,-38.5014,872,298.11,Óleo Diesel S10,6.42,30702.88
+2025-12-07,2025-12-08,2025-12-08,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Santos,-23.9618,-46.3322,Vitória,-20.3155,-40.3128,741,248.71,Óleo Diesel S10,6.74,42942.25
+2025-04-01,2025-04-04,2025-04-09,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Blumenau,-26.9194,-49.0661,Sorocaba,-23.5015,-47.4526,412,151.8,Óleo Diesel S10,6.74,12550.26
+2025-06-20,2025-06-29,2025-06-23,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Belém,-1.4558,-48.5039,Belo Horizonte,-19.9167,-43.9345,2102,719.58,Óleo Diesel S10,6.28,33108.33
+2025-07-19,2025-07-29,2025-07-20,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Salvador,-12.9714,-38.5014,Joinville,-26.3045,-48.8487,1830,510.6,Óleo Diesel S10,6.76,35990.03
+2025-07-10,2025-07-20,2025-07-12,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Recife,-8.0476,-34.877,Uberlândia,-18.9186,-48.2772,1882,629.72,Óleo Diesel S10,6.33,32110.38
+2025-05-19,2025-05-22,2025-05-21,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Goiânia,-16.6869,-49.2648,Belo Horizonte,-19.9167,-43.9345,667,227.78,Óleo Diesel S10,6.31,21668.77
+2025-07-02,2025-07-04,2025-07-04,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Recife,-8.0476,-34.877,Belém,-1.4558,-48.5039,1678,542.89,Óleo Diesel S10,6.38,39607.21
+2025-06-25,2025-06-30,2025-07-05,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,João Pessoa,-7.1195,-34.845,Florianópolis,-27.5954,-48.548,2688,769.89,Óleo Diesel S10,6.65,17687.54
+2025-06-08,2025-06-16,2025-06-12,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Florianópolis,-27.5954,-48.548,Rio de Janeiro,-22.9068,-43.1729,750,285.87,Óleo Diesel S10,6.5,40223.34
+2025-09-21,2025-09-26,2025-09-25,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,João Pessoa,-7.1195,-34.845,Ribeirão Preto,-21.1704,-47.8103,2089,594.46,Óleo Diesel S10,6.62,21607.3
+2025-04-26,2025-05-04,2025-05-01,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Joinville,-26.3045,-48.8487,Sorocaba,-23.5015,-47.4526,341,135.8,Óleo Diesel S10,6.42,31331.41
+2025-10-06,2025-10-12,2025-10-17,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Ribeirão Preto,-21.1704,-47.8103,Natal,-5.7945,-35.211,2177,662.73,Óleo Diesel S10,6.34,25922.83
+2025-03-29,2025-04-07,2025-03-30,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Natal,-5.7945,-35.211,Goiânia,-16.6869,-49.2648,1949,547.45,Óleo Diesel S500,6.34,44732.55
+2025-06-10,2025-06-18,2025-06-20,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Porto Alegre,-30.0346,-51.2177,Belo Horizonte,-19.9167,-43.9345,1340,466.94,Óleo Diesel S10,6.46,15067.97
+2025-07-25,2025-08-02,2025-08-01,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,São Paulo,-23.5505,-46.6333,Blumenau,-26.9194,-49.0661,446,152.07,Óleo Diesel S10,6.44,6775.54
+2025-04-11,2025-04-15,2025-04-16,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,João Pessoa,-7.1195,-34.845,Porto Alegre,-30.0346,-51.2177,3060,1007.34,Óleo Diesel S10,6.21,22446.13
+2025-08-12,2025-08-20,2025-08-20,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Recife,-8.0476,-34.877,Natal,-5.7945,-35.211,252,109.9,Óleo Diesel S10,6.21,5453.26
+2025-04-17,2025-04-25,2025-04-20,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Belo Horizonte,-19.9167,-43.9345,Sorocaba,-23.5015,-47.4526,539,189.93,Óleo Diesel S10,6.77,8631.24
+2025-09-01,2025-09-05,2025-09-02,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Natal,-5.7945,-35.211,Manaus,-3.119,-60.0217,2769,822.18,Óleo Diesel S10,6.45,29784.46
+2025-04-10,2025-04-17,2025-04-17,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Santos,-23.9618,-46.3322,Manaus,-3.119,-60.0217,2736,901.63,Óleo Diesel S10,6.44,20256.58
+2025-07-12,2025-07-14,2025-07-13,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Joinville,-26.3045,-48.8487,Blumenau,-26.9194,-49.0661,71,25.95,Óleo Diesel S10,6.49,1120.7
+2025-07-10,2025-07-16,2025-07-12,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Fortaleza,-3.7319,-38.5267,Caxias do Sul,-29.1678,-51.1794,3117,937.95,Óleo Diesel S10,6.53,44765.44
+2025-05-22,2025-05-31,2025-06-04,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Campinas,-22.9099,-47.0626,Salvador,-12.9714,-38.5014,1425,431.06,Óleo Diesel S10,6.4,25976.17
+2025-12-03,2025-12-07,2025-12-07,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Goiânia,-16.6869,-49.2648,João Pessoa,-7.1195,-34.845,1892,553.9,Óleo Diesel S10,6.72,30838.43
+2025-06-29,2025-07-09,2025-07-09,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Fortaleza,-3.7319,-38.5267,Vitória,-20.3155,-40.3128,1845,611.46,Óleo Diesel S10,6.38,1498.82
+2025-07-25,2025-07-28,2025-07-31,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Joinville,-26.3045,-48.8487,Manaus,-3.119,-60.0217,2830,849.43,Óleo Diesel S500,6.59,29148.86
+2025-04-11,2025-04-12,2025-04-12,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Curitiba,-25.4284,-49.2733,Manaus,-3.119,-60.0217,2724,807.17,Óleo Diesel S10,6.78,13003.25
+2025-10-06,2025-10-11,2025-10-07,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,João Pessoa,-7.1195,-34.845,Cuiabá,-15.6014,-56.0979,2500,844.38,Óleo Diesel S10,6.76,11121.38
+2025-11-13,2025-11-23,2025-11-14,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Rio de Janeiro,-22.9068,-43.1729,Manaus,-3.119,-60.0217,2845,939.66,Óleo Diesel S10,6.4,5569.47
+2025-11-17,2025-11-24,2025-11-26,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Florianópolis,-27.5954,-48.548,Natal,-5.7945,-35.211,2795,899.25,Óleo Diesel S10,6.57,35830.87
+2025-03-23,2025-03-27,2025-03-29,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Caxias do Sul,-29.1678,-51.1794,Florianópolis,-27.5954,-48.548,311,112.49,Óleo Diesel S10,6.31,20499.72
+2025-10-11,2025-10-13,2025-10-12,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Blumenau,-26.9194,-49.0661,Salvador,-12.9714,-38.5014,1897,582.16,Óleo Diesel S10,6.6,31584.26
+2025-03-02,2025-03-03,2025-03-06,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Vitória,-20.3155,-40.3128,Cuiabá,-15.6014,-56.0979,1751,547.28,Óleo Diesel S10,6.49,25899.17
+2025-10-16,2025-10-25,2025-10-21,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Vitória,-20.3155,-40.3128,Sorocaba,-23.5015,-47.4526,818,311.2,Óleo Diesel S10,6.77,15177.27
+2025-11-02,2025-11-11,2025-11-05,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Manaus,-3.119,-60.0217,Curitiba,-25.4284,-49.2733,2724,864.67,Óleo Diesel S10,6.41,12723.78
+2025-04-06,2025-04-12,2025-04-17,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Fortaleza,-3.7319,-38.5267,João Pessoa,-7.1195,-34.845,554,177.37,Óleo Diesel S10,6.72,9004.66
+2025-11-04,2025-11-07,2025-11-12,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Belém,-1.4558,-48.5039,Blumenau,-26.9194,-49.0661,2818,813.3,Óleo Diesel S500,6.05,21424.6
+2025-03-06,2025-03-09,2025-03-13,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Brasília,-15.7939,-47.8828,Blumenau,-26.9194,-49.0661,1238,331.31,Óleo Diesel S10,6.38,19718.41
+2025-10-25,2025-10-29,2025-10-27,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Rio de Janeiro,-22.9068,-43.1729,Cuiabá,-15.6014,-56.0979,1580,479.79,Óleo Diesel S10,6.63,35841.82
+2025-10-06,2025-10-16,2025-10-17,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Curitiba,-25.4284,-49.2733,Salvador,-12.9714,-38.5014,1783,564.09,Óleo Diesel S10,6.36,46785.46
+2025-08-25,2025-08-30,2025-08-27,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Blumenau,-26.9194,-49.0661,Cuiabá,-15.6014,-56.0979,1449,464.31,Óleo Diesel S10,6.72,4188.04
+2025-10-06,2025-10-13,2025-10-18,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Florianópolis,-27.5954,-48.548,Caxias do Sul,-29.1678,-51.1794,311,121.21,Óleo Diesel S10,6.52,30056.48
+2025-05-18,2025-05-26,2025-05-21,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Cuiabá,-15.6014,-56.0979,Natal,-5.7945,-35.211,2526,742.25,Óleo Diesel S10,6.5,18802.41
+2025-05-20,2025-05-24,2025-05-23,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Blumenau,-26.9194,-49.0661,João Pessoa,-7.1195,-34.845,2658,763.37,Óleo Diesel S10,6.21,12837.58
+2025-05-17,2025-05-18,2025-05-23,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Salvador,-12.9714,-38.5014,Belém,-1.4558,-48.5039,1685,500.11,Óleo Diesel S10,6.35,35523.45
+2025-10-21,2025-10-31,2025-11-02,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Natal,-5.7945,-35.211,Ribeirão Preto,-21.1704,-47.8103,2177,710.16,Óleo Diesel S10,6.36,38876.8
+2025-08-24,2025-08-31,2025-08-29,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Santos,-23.9618,-46.3322,Vitória,-20.3155,-40.3128,741,247.06,Óleo Diesel S10,6.32,12334.56
+2025-03-10,2025-03-12,2025-03-15,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Brasília,-15.7939,-47.8828,Porto Alegre,-30.0346,-51.2177,1614,473.87,Óleo Diesel S10,6.38,4736.34
+2025-09-14,2025-09-21,2025-09-24,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Cuiabá,-15.6014,-56.0979,Manaus,-3.119,-60.0217,1446,387.25,Óleo Diesel S10,6.62,36953.29
+2025-03-23,2025-03-26,2025-03-24,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Porto Alegre,-30.0346,-51.2177,Curitiba,-25.4284,-49.2733,545,212.47,Óleo Diesel S10,6.3,17774.1
+2025-08-17,2025-08-25,2025-08-25,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Caxias do Sul,-29.1678,-51.1794,Blumenau,-26.9194,-49.0661,324,111.86,Óleo Diesel S10,6.77,30094.58
+2025-03-21,2025-03-25,2025-03-22,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Rio de Janeiro,-22.9068,-43.1729,Goiânia,-16.6869,-49.2648,939,366.31,Óleo Diesel S10,6.66,23070.7
+2025-09-01,2025-09-10,2025-09-07,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,São Paulo,-23.5505,-46.6333,Cuiabá,-15.6014,-56.0979,1326,446.89,Óleo Diesel S10,6.38,2946.72
+2025-07-08,2025-07-12,2025-07-11,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Recife,-8.0476,-34.877,João Pessoa,-7.1195,-34.845,103,41.46,Óleo Diesel S10,6.21,2918.84
+2025-06-13,2025-06-22,2025-06-21,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,João Pessoa,-7.1195,-34.845,Blumenau,-26.9194,-49.0661,2658,861.65,Óleo Diesel S500,6.12,45115.68
+2025-09-15,2025-09-17,2025-09-17,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Brasília,-15.7939,-47.8828,Uberlândia,-18.9186,-48.2772,348,127.38,Óleo Diesel S10,6.7,38386.45
+2025-12-26,2026-01-05,2026-01-10,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Joinville,-26.3045,-48.8487,Fortaleza,-3.7319,-38.5267,2730,864.19,Óleo Diesel S10,6.53,19480.91
+2025-08-16,2025-08-23,2025-08-23,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Uberlândia,-18.9186,-48.2772,Goiânia,-16.6869,-49.2648,268,97.44,Óleo Diesel S10,6.64,16328.17
+2025-06-05,2025-06-15,2025-06-14,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Brasília,-15.7939,-47.8828,João Pessoa,-7.1195,-34.845,1715,515.42,Óleo Diesel S10,6.78,49772.99
+2025-11-27,2025-12-07,2025-11-29,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Manaus,-3.119,-60.0217,Goiânia,-16.6869,-49.2648,1907,592.73,Óleo Diesel S10,6.26,42442.39
+2025-05-31,2025-06-05,2025-06-01,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Vitória,-20.3155,-40.3128,São Paulo,-23.5505,-46.6333,745,274.88,Óleo Diesel S10,6.29,4648.14
+2025-09-01,2025-09-11,2025-09-02,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Rio de Janeiro,-22.9068,-43.1729,Campinas,-22.9099,-47.0626,399,173.8,Óleo Diesel S10,6.52,41288.4
+2025-11-28,2025-11-29,2025-11-29,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Cuiabá,-15.6014,-56.0979,Brasília,-15.7939,-47.8828,881,305.43,Óleo Diesel S10,6.64,23716.59
+2025-07-15,2025-07-16,2025-07-16,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Uberlândia,-18.9186,-48.2772,São Paulo,-23.5505,-46.6333,540,179.22,Óleo Diesel S10,6.39,17524.47
+2025-10-08,2025-10-13,2025-10-17,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Recife,-8.0476,-34.877,Joinville,-26.3045,-48.8487,2503,712.62,Óleo Diesel S10,6.36,3255.46
+2025-09-19,2025-09-27,2025-10-02,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Florianópolis,-27.5954,-48.548,Cuiabá,-15.6014,-56.0979,1540,464.92,Óleo Diesel S10,6.69,5539.94
+2025-10-06,2025-10-16,2025-10-16,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Natal,-5.7945,-35.211,Sorocaba,-23.5015,-47.4526,2358,778.79,Óleo Diesel S10,6.73,42100.14
+2025-08-04,2025-08-09,2025-08-06,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Blumenau,-26.9194,-49.0661,Manaus,-3.119,-60.0217,2881,863.18,Óleo Diesel S10,6.36,48336.46
+2025-07-10,2025-07-19,2025-07-19,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Goiânia,-16.6869,-49.2648,Uberlândia,-18.9186,-48.2772,268,103.46,Óleo Diesel S10,6.75,2084.68
+2025-06-29,2025-07-06,2025-07-03,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,João Pessoa,-7.1195,-34.845,Natal,-5.7945,-35.211,152,57.29,Óleo Diesel S10,6.51,20348.07
+2025-12-03,2025-12-04,2025-12-04,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Ribeirão Preto,-21.1704,-47.8103,Recife,-8.0476,-34.877,2010,669.06,Óleo Diesel S10,6.25,44680.94
+2025-11-06,2025-11-15,2025-11-10,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Campinas,-22.9099,-47.0626,Sorocaba,-23.5015,-47.4526,77,31.92,Óleo Diesel S10,6.22,41224.09
+2025-06-16,2025-06-20,2025-06-23,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,João Pessoa,-7.1195,-34.845,Vitória,-20.3155,-40.3128,1575,434.53,Óleo Diesel S10,6.43,2995.53
+2025-03-22,2025-03-26,2025-03-23,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Salvador,-12.9714,-38.5014,Ribeirão Preto,-21.1704,-47.8103,1343,460.1,Óleo Diesel S10,6.42,20870.77
+2025-09-05,2025-09-06,2025-09-06,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Blumenau,-26.9194,-49.0661,Natal,-5.7945,-35.211,2761,962.2,Óleo Diesel S10,6.77,5439.14
+2025-11-14,2025-11-16,2025-11-16,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Vitória,-20.3155,-40.3128,Manaus,-3.119,-60.0217,2863,941.39,Óleo Diesel S10,6.78,48970.78
+2025-12-09,2025-12-10,2025-12-15,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Brasília,-15.7939,-47.8828,Goiânia,-16.6869,-49.2648,178,72.31,Óleo Diesel S10,6.51,15701.46
+2025-10-07,2025-10-12,2025-10-10,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Salvador,-12.9714,-38.5014,Florianópolis,-27.5954,-48.548,1927,598.16,Óleo Diesel S10,6.35,49442.71
+2025-10-03,2025-10-05,2025-10-04,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Belo Horizonte,-19.9167,-43.9345,Rio de Janeiro,-22.9068,-43.1729,340,149.29,Óleo Diesel S10,6.4,48215.6
+2025-09-10,2025-09-16,2025-09-14,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Uberlândia,-18.9186,-48.2772,Recife,-8.0476,-34.877,1882,573.84,Óleo Diesel S10,6.37,32444.35
+2025-10-25,2025-10-31,2025-10-31,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Belém,-1.4558,-48.5039,Porto Alegre,-30.0346,-51.2177,3176,905.99,Óleo Diesel S10,6.29,1520.17
+2025-03-12,2025-03-21,2025-03-17,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Manaus,-3.119,-60.0217,Curitiba,-25.4284,-49.2733,2724,779.03,Óleo Diesel S10,6.32,38065.36
+2025-10-02,2025-10-10,2025-10-07,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Campinas,-22.9099,-47.0626,Brasília,-15.7939,-47.8828,792,275.28,Óleo Diesel S10,6.66,23380.96
+2025-09-06,2025-09-09,2025-09-08,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Salvador,-12.9714,-38.5014,Cuiabá,-15.6014,-56.0979,1920,507.23,Óleo Diesel S10,6.68,42114.1
+2026-01-04,2026-01-11,2026-01-09,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Porto Alegre,-30.0346,-51.2177,Fortaleza,-3.7319,-38.5267,3203,1053.79,Óleo Diesel S10,6.21,42074.42
+2025-03-22,2025-03-23,2025-03-23,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Belém,-1.4558,-48.5039,Curitiba,-25.4284,-49.2733,2654,863.41,Óleo Diesel S10,6.31,26242.91
+2025-07-12,2025-07-17,2025-07-21,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Ribeirão Preto,-21.1704,-47.8103,Recife,-8.0476,-34.877,2010,618.59,Óleo Diesel S10,6.39,38474.09
+2025-04-12,2025-04-15,2025-04-13,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,São Paulo,-23.5505,-46.6333,Caxias do Sul,-29.1678,-51.1794,770,305.29,Óleo Diesel S10,6.5,37779.85
+2025-10-03,2025-10-10,2025-10-04,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Florianópolis,-27.5954,-48.548,Cuiabá,-15.6014,-56.0979,1540,463.44,Óleo Diesel S10,6.44,9069.15
+2025-05-03,2025-05-08,2025-05-05,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Fortaleza,-3.7319,-38.5267,Cuiabá,-15.6014,-56.0979,2330,768.28,Óleo Diesel S10,6.27,8903.97
+2025-09-20,2025-09-27,2025-09-28,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Curitiba,-25.4284,-49.2733,Rio de Janeiro,-22.9068,-43.1729,680,240.45,Óleo Diesel S10,6.58,34161.4
+2025-09-24,2025-09-28,2025-09-27,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,São Paulo,-23.5505,-46.6333,Uberlândia,-18.9186,-48.2772,540,206.37,Óleo Diesel S10,6.74,23292.99
+2026-01-14,2026-01-21,2026-01-17,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Salvador,-12.9714,-38.5014,Belém,-1.4558,-48.5039,1685,505.99,Óleo Diesel S10,6.57,41643.05
+2025-04-17,2025-04-22,2025-04-27,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,João Pessoa,-7.1195,-34.845,Brasília,-15.7939,-47.8828,1715,592.33,Óleo Diesel S10,6.49,16924.77
+2025-04-07,2025-04-13,2025-04-08,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Vitória,-20.3155,-40.3128,Santos,-23.9618,-46.3322,741,236.84,Óleo Diesel S10,6.34,18588.52
+2025-05-06,2025-05-08,2025-05-07,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Curitiba,-25.4284,-49.2733,Belo Horizonte,-19.9167,-43.9345,820,266.81,Óleo Diesel S10,6.22,49688.43
+2025-06-15,2025-06-21,2025-06-19,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Natal,-5.7945,-35.211,João Pessoa,-7.1195,-34.845,152,54.24,Óleo Diesel S10,6.29,16061.62
+2025-11-23,2025-11-27,2025-12-01,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Florianópolis,-27.5954,-48.548,Recife,-8.0476,-34.877,2599,865.95,Óleo Diesel S10,6.62,34486.82
+2025-03-19,2025-03-21,2025-03-20,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Curitiba,-25.4284,-49.2733,Rio de Janeiro,-22.9068,-43.1729,680,248.36,Óleo Diesel S10,6.43,47472.23
+2025-05-09,2025-05-15,2025-05-14,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Sorocaba,-23.5015,-47.4526,Belo Horizonte,-19.9167,-43.9345,539,196.84,Óleo Diesel S10,6.54,22076.72
+2025-10-19,2025-10-21,2025-10-21,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Ribeirão Preto,-21.1704,-47.8103,Uberlândia,-18.9186,-48.2772,254,104.91,Óleo Diesel S10,6.78,26023.62
+2025-03-30,2025-03-31,2025-03-31,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Fortaleza,-3.7319,-38.5267,Joinville,-26.3045,-48.8487,2730,774.78,Óleo Diesel S10,6.61,18680.56
+2025-12-30,2026-01-03,2026-01-01,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Belo Horizonte,-19.9167,-43.9345,Santos,-23.9618,-46.3322,512,204.36,Óleo Diesel S10,6.68,22796.44
+2025-06-27,2025-07-02,2025-07-01,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Vitória,-20.3155,-40.3128,Joinville,-26.3045,-48.8487,1096,313.47,Óleo Diesel S10,6.39,20758.66
+2025-03-09,2025-03-19,2025-03-19,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Ribeirão Preto,-21.1704,-47.8103,João Pessoa,-7.1195,-34.845,2089,581.61,Óleo Diesel S10,6.77,36348.98
+2025-12-26,2025-12-30,2025-12-27,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Belém,-1.4558,-48.5039,João Pessoa,-7.1195,-34.845,1640,509.49,Óleo Diesel S10,6.23,35264.65
+2025-11-13,2025-11-20,2025-11-16,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Fortaleza,-3.7319,-38.5267,Blumenau,-26.9194,-49.0661,2801,845.03,Óleo Diesel S10,6.75,6401.93
+2025-07-18,2025-07-24,2025-07-22,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Fortaleza,-3.7319,-38.5267,Santos,-23.9618,-46.3322,2390,791.51,Óleo Diesel S10,6.27,39945.88
+2025-03-17,2025-03-21,2025-03-19,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Vitória,-20.3155,-40.3128,Ribeirão Preto,-21.1704,-47.8103,786,285.84,Óleo Diesel S10,6.76,48521.35
+2025-07-12,2025-07-14,2025-07-14,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Porto Alegre,-30.0346,-51.2177,Campinas,-22.9099,-47.0626,891,314.36,Óleo Diesel S10,6.31,17983.45
+2025-04-30,2025-05-05,2025-05-01,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Belém,-1.4558,-48.5039,Santos,-23.9618,-46.3322,2501,692.69,Óleo Diesel S10,6.56,40649.45
+2025-05-04,2025-05-06,2025-05-05,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Salvador,-12.9714,-38.5014,Goiânia,-16.6869,-49.2648,1229,418.29,Óleo Diesel S10,6.37,16640.66
+2025-08-13,2025-08-14,2025-08-15,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Recife,-8.0476,-34.877,Joinville,-26.3045,-48.8487,2503,737.49,Óleo Diesel S10,6.21,15879.24
+2025-09-21,2025-09-28,2025-09-28,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Cuiabá,-15.6014,-56.0979,Vitória,-20.3155,-40.3128,1751,515.94,Óleo Diesel S10,6.52,21793.18
+2025-12-03,2025-12-12,2025-12-17,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Caxias do Sul,-29.1678,-51.1794,Curitiba,-25.4284,-49.2733,455,181.62,Óleo Diesel S10,6.72,49347.59
+2025-07-22,2025-07-26,2025-07-27,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Joinville,-26.3045,-48.8487,Curitiba,-25.4284,-49.2733,106,44.23,Óleo Diesel S10,6.24,44888.55
+2025-11-25,2025-11-28,2025-11-26,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,São Paulo,-23.5505,-46.6333,Salvador,-12.9714,-38.5014,1452,496.06,Óleo Diesel S10,6.49,4814.26
+2025-06-13,2025-06-21,2025-06-15,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Caxias do Sul,-29.1678,-51.1794,Florianópolis,-27.5954,-48.548,311,119.14,Óleo Diesel S10,6.8,21861.26
+2025-03-12,2025-03-13,2025-03-13,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Brasília,-15.7939,-47.8828,Manaus,-3.119,-60.0217,1932,568.03,Óleo Diesel S500,6.59,16163.31
+2026-01-14,2026-01-22,2026-01-19,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Caxias do Sul,-29.1678,-51.1794,Rio de Janeiro,-22.9068,-43.1729,1059,353.25,Óleo Diesel S10,6.75,37144.69
+2025-04-21,2025-04-29,2025-04-25,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Belém,-1.4558,-48.5039,João Pessoa,-7.1195,-34.845,1640,501.88,Óleo Diesel S10,6.38,45908.35
+2026-01-16,2026-01-18,2026-01-18,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Curitiba,-25.4284,-49.2733,Sorocaba,-23.5015,-47.4526,282,103.48,Óleo Diesel S10,6.33,31935.61
+2025-08-27,2025-09-03,2025-09-05,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Belém,-1.4558,-48.5039,Sorocaba,-23.5015,-47.4526,2442,710.9,Óleo Diesel S10,6.47,15930.08
+2025-08-31,2025-09-05,2025-09-05,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Cuiabá,-15.6014,-56.0979,Brasília,-15.7939,-47.8828,881,322.58,Óleo Diesel S10,6.42,29624.53
+2025-03-15,2025-03-21,2025-03-18,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Joinville,-26.3045,-48.8487,João Pessoa,-7.1195,-34.845,2591,844.16,Óleo Diesel S10,6.63,48524.7
+2025-06-05,2025-06-08,2025-06-13,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Caxias do Sul,-29.1678,-51.1794,Brasília,-15.7939,-47.8828,1519,436.34,Óleo Diesel S10,6.63,48052.89
+2025-10-26,2025-10-31,2025-10-31,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Ribeirão Preto,-21.1704,-47.8103,Goiânia,-16.6869,-49.2648,519,200.52,Óleo Diesel S500,6.5,38184.53
+2025-08-30,2025-09-05,2025-08-31,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Manaus,-3.119,-60.0217,Rio de Janeiro,-22.9068,-43.1729,2845,987.51,Óleo Diesel S10,6.66,12127.48
+2025-07-14,2025-07-22,2025-07-22,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Ribeirão Preto,-21.1704,-47.8103,Florianópolis,-27.5954,-48.548,716,238.72,Óleo Diesel S10,6.69,44943.32
+2025-09-02,2025-09-12,2025-09-07,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Curitiba,-25.4284,-49.2733,Manaus,-3.119,-60.0217,2724,803.87,Óleo Diesel S10,6.22,18511.29
+2025-10-27,2025-11-01,2025-10-30,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Vitória,-20.3155,-40.3128,Curitiba,-25.4284,-49.2733,1079,335.29,Óleo Diesel S10,6.22,22955.24
+2025-06-18,2025-06-19,2025-06-24,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Belo Horizonte,-19.9167,-43.9345,Rio de Janeiro,-22.9068,-43.1729,340,121.17,Óleo Diesel S10,6.57,32636.28
+2025-10-25,2025-11-03,2025-10-26,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Manaus,-3.119,-60.0217,Joinville,-26.3045,-48.8487,2830,912.84,Óleo Diesel S10,6.68,12530.43
+2025-10-10,2025-10-13,2025-10-13,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Blumenau,-26.9194,-49.0661,Sorocaba,-23.5015,-47.4526,412,150.34,Óleo Diesel S10,6.69,25598.22
+2025-12-20,2025-12-29,2025-12-29,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Sorocaba,-23.5015,-47.4526,Caxias do Sul,-29.1678,-51.1794,730,245.37,Óleo Diesel S500,6.29,10068.91
+2025-03-22,2025-03-27,2025-03-25,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Fortaleza,-3.7319,-38.5267,Florianópolis,-27.5954,-48.548,2847,869.58,Óleo Diesel S10,6.35,38490.06
+2025-11-14,2025-11-23,2025-11-28,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Vitória,-20.3155,-40.3128,Campinas,-22.9099,-47.0626,755,244.6,Óleo Diesel S10,6.77,29320.7
+2025-08-28,2025-09-01,2025-09-02,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Belo Horizonte,-19.9167,-43.9345,Natal,-5.7945,-35.211,1825,541.11,Óleo Diesel S10,6.75,14851.83
+2025-04-06,2025-04-11,2025-04-11,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Belo Horizonte,-19.9167,-43.9345,Florianópolis,-27.5954,-48.548,972,335.79,Óleo Diesel S10,6.32,42319.12
+2025-05-25,2025-06-03,2025-06-01,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Goiânia,-16.6869,-49.2648,Vitória,-20.3155,-40.3128,1027,295.52,Óleo Diesel S10,6.62,49015.38
+2025-11-28,2025-11-29,2025-11-29,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Belo Horizonte,-19.9167,-43.9345,Joinville,-26.3045,-48.8487,868,287.59,Óleo Diesel S10,6.45,47498.44
+2025-07-22,2025-07-24,2025-07-23,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Brasília,-15.7939,-47.8828,Blumenau,-26.9194,-49.0661,1238,413.65,Óleo Diesel S10,6.21,45844.09
+2026-01-01,2026-01-02,2026-01-02,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Curitiba,-25.4284,-49.2733,Blumenau,-26.9194,-49.0661,166,68.57,Óleo Diesel S10,6.31,19062.31
+2025-08-02,2025-08-04,2025-08-05,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Joinville,-26.3045,-48.8487,Caxias do Sul,-29.1678,-51.1794,392,149.88,Óleo Diesel S10,6.35,10203.83
+2025-07-24,2025-08-01,2025-08-04,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Sorocaba,-23.5015,-47.4526,Goiânia,-16.6869,-49.2648,778,303.7,Óleo Diesel S10,6.74,21516.95
+2025-05-12,2025-05-20,2025-05-22,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Ribeirão Preto,-21.1704,-47.8103,Vitória,-20.3155,-40.3128,786,312.39,Óleo Diesel S10,6.61,15323.99
+2025-11-20,2025-11-24,2025-11-22,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Salvador,-12.9714,-38.5014,Sorocaba,-23.5015,-47.4526,1500,446.64,Óleo Diesel S500,6.49,35305.05
+2025-03-19,2025-03-26,2025-03-20,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Rio de Janeiro,-22.9068,-43.1729,Porto Alegre,-30.0346,-51.2177,1125,346.09,Óleo Diesel S10,6.24,42381.93
+2025-05-13,2025-05-15,2025-05-18,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Brasília,-15.7939,-47.8828,Rio de Janeiro,-22.9068,-43.1729,930,361.63,Óleo Diesel S10,6.78,1909.94
+2025-11-22,2025-11-24,2025-11-23,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Caxias do Sul,-29.1678,-51.1794,Belém,-1.4558,-48.5039,3080,917.43,Óleo Diesel S10,6.69,24160.67
+2025-10-22,2025-10-29,2025-11-02,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Curitiba,-25.4284,-49.2733,Campinas,-22.9099,-47.0626,358,156.41,Óleo Diesel S10,6.23,28502.13
+2025-04-06,2025-04-09,2025-04-08,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Recife,-8.0476,-34.877,Campinas,-22.9099,-47.0626,2098,663.13,Óleo Diesel S10,6.54,18572.7
+2025-09-04,2025-09-07,2025-09-06,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,São Paulo,-23.5505,-46.6333,Santos,-23.9618,-46.3322,55,19.0,Óleo Diesel S10,6.49,5534.45
+2025-03-17,2025-03-20,2025-03-19,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Joinville,-26.3045,-48.8487,São Paulo,-23.5505,-46.6333,378,149.68,Óleo Diesel S10,6.25,45367.24
+2025-09-14,2025-09-23,2025-09-19,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Ribeirão Preto,-21.1704,-47.8103,Sorocaba,-23.5015,-47.4526,261,90.49,Óleo Diesel S10,6.74,21409.01
+2025-10-20,2025-10-29,2025-10-21,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,João Pessoa,-7.1195,-34.845,Sorocaba,-23.5015,-47.4526,2259,647.2,Óleo Diesel S10,6.43,28005.48
+2025-12-13,2025-12-16,2025-12-15,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Campinas,-22.9099,-47.0626,Ribeirão Preto,-21.1704,-47.8103,208,89.21,Óleo Diesel S10,6.35,17917.36
+2025-05-04,2025-05-08,2025-05-05,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Cuiabá,-15.6014,-56.0979,Caxias do Sul,-29.1678,-51.1794,1585,475.27,Óleo Diesel S10,6.51,21959.55
+2025-04-10,2025-04-17,2025-04-22,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Uberlândia,-18.9186,-48.2772,Porto Alegre,-30.0346,-51.2177,1267,419.72,Óleo Diesel S10,6.59,35346.67
+2025-03-07,2025-03-08,2025-03-08,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Natal,-5.7945,-35.211,Porto Alegre,-30.0346,-51.2177,3165,1018.84,Óleo Diesel S10,6.68,45534.05
+2025-06-04,2025-06-13,2025-06-09,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Florianópolis,-27.5954,-48.548,Rio de Janeiro,-22.9068,-43.1729,750,235.82,Óleo Diesel S10,6.62,32213.5
+2025-03-22,2025-03-30,2025-03-31,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Recife,-8.0476,-34.877,Sorocaba,-23.5015,-47.4526,2174,750.08,Óleo Diesel S10,6.54,9479.59
+2025-10-13,2025-10-22,2025-10-19,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,João Pessoa,-7.1195,-34.845,Curitiba,-25.4284,-49.2733,2541,683.58,Óleo Diesel S10,6.46,41860.04
+2025-03-07,2025-03-16,2025-03-13,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Sorocaba,-23.5015,-47.4526,Uberlândia,-18.9186,-48.2772,515,177.96,Óleo Diesel S10,6.79,7809.92
+2025-04-12,2025-04-13,2025-04-14,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Rio de Janeiro,-22.9068,-43.1729,Natal,-5.7945,-35.211,2078,627.18,Óleo Diesel S10,6.74,40253.81
+2025-06-09,2025-06-18,2025-06-18,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,João Pessoa,-7.1195,-34.845,Manaus,-3.119,-60.0217,2826,839.14,Óleo Diesel S10,6.47,43990.98
+2025-11-04,2025-11-05,2025-11-09,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Santos,-23.9618,-46.3322,Belo Horizonte,-19.9167,-43.9345,512,171.96,Óleo Diesel S10,6.39,10733.62
+2025-07-29,2025-08-01,2025-08-05,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Campinas,-22.9099,-47.0626,Blumenau,-26.9194,-49.0661,488,208.52,Óleo Diesel S10,6.35,45667.1
+2025-10-10,2025-10-16,2025-10-13,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Campinas,-22.9099,-47.0626,Sorocaba,-23.5015,-47.4526,77,25.77,Óleo Diesel S10,6.26,9464.27
+2025-04-13,2025-04-23,2025-04-25,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Natal,-5.7945,-35.211,Caxias do Sul,-29.1678,-51.1794,3085,941.5,Óleo Diesel S10,6.76,26304.03
+2025-03-30,2025-04-04,2025-04-02,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Curitiba,-25.4284,-49.2733,Brasília,-15.7939,-47.8828,1076,352.7,Óleo Diesel S10,6.59,48786.0
+2025-10-05,2025-10-12,2025-10-08,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Natal,-5.7945,-35.211,Vitória,-20.3155,-40.3128,1699,505.23,Óleo Diesel S10,6.47,37277.17
+2025-06-20,2025-06-21,2025-06-21,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Vitória,-20.3155,-40.3128,Joinville,-26.3045,-48.8487,1096,362.79,Óleo Diesel S10,6.2,37440.82
+2025-03-12,2025-03-21,2025-03-18,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Blumenau,-26.9194,-49.0661,Caxias do Sul,-29.1678,-51.1794,324,125.08,Óleo Diesel S10,6.42,47914.44
+2025-03-11,2025-03-19,2025-03-12,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Porto Alegre,-30.0346,-51.2177,Blumenau,-26.9194,-49.0661,404,146.25,Óleo Diesel S500,6.27,46045.26
+2025-04-06,2025-04-11,2025-04-15,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,São Paulo,-23.5505,-46.6333,Campinas,-22.9099,-47.0626,83,31.71,Óleo Diesel S10,6.65,35686.57
+2025-10-26,2025-11-02,2025-10-27,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Goiânia,-16.6869,-49.2648,Sorocaba,-23.5015,-47.4526,778,267.31,Óleo Diesel S10,6.45,15480.97
+2025-07-24,2025-07-26,2025-07-26,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Cuiabá,-15.6014,-56.0979,Sorocaba,-23.5015,-47.4526,1259,387.9,Óleo Diesel S10,6.48,13420.51
+2025-05-04,2025-05-11,2025-05-16,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Cuiabá,-15.6014,-56.0979,Santos,-23.9618,-46.3322,1379,399.93,Óleo Diesel S10,6.61,1815.75
+2025-08-19,2025-08-29,2025-09-02,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Cuiabá,-15.6014,-56.0979,Porto Alegre,-30.0346,-51.2177,1674,579.53,Óleo Diesel S10,6.28,1527.68
+2026-01-13,2026-01-14,2026-01-14,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Manaus,-3.119,-60.0217,Ribeirão Preto,-21.1704,-47.8103,2395,744.43,Óleo Diesel S10,6.47,17437.23
+2025-03-22,2025-03-27,2025-03-25,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Uberlândia,-18.9186,-48.2772,Salvador,-12.9714,-38.5014,1236,417.66,Óleo Diesel S10,6.62,9960.51
+2025-03-02,2025-03-08,2025-03-09,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Curitiba,-25.4284,-49.2733,Florianópolis,-27.5954,-48.548,251,88.61,Óleo Diesel S10,6.59,24634.42
+2025-10-05,2025-10-12,2025-10-08,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Porto Alegre,-30.0346,-51.2177,Belo Horizonte,-19.9167,-43.9345,1340,400.28,Óleo Diesel S10,6.31,46619.05
+2025-12-30,2026-01-06,2026-01-01,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Porto Alegre,-30.0346,-51.2177,Sorocaba,-23.5015,-47.4526,815,274.41,Óleo Diesel S10,6.24,2318.0
+2025-09-15,2025-09-19,2025-09-19,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Manaus,-3.119,-60.0217,Goiânia,-16.6869,-49.2648,1907,593.74,Óleo Diesel S10,6.63,30165.23
+2025-12-16,2025-12-24,2025-12-24,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Sorocaba,-23.5015,-47.4526,Curitiba,-25.4284,-49.2733,282,114.43,Óleo Diesel S10,6.79,30360.87
+2025-10-15,2025-10-20,2025-10-20,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Goiânia,-16.6869,-49.2648,Joinville,-26.3045,-48.8487,1066,316.91,Óleo Diesel S10,6.75,6605.02
+2025-04-12,2025-04-20,2025-04-14,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Manaus,-3.119,-60.0217,Joinville,-26.3045,-48.8487,2830,758.91,Óleo Diesel S10,6.53,1167.05
+2025-12-03,2025-12-12,2025-12-15,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Joinville,-26.3045,-48.8487,Uberlândia,-18.9186,-48.2772,820,325.66,Óleo Diesel S10,6.43,27609.29
+2025-10-24,2025-10-27,2025-10-28,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Vitória,-20.3155,-40.3128,Rio de Janeiro,-22.9068,-43.1729,412,167.98,Óleo Diesel S10,6.55,2069.66
+2025-03-09,2025-03-15,2025-03-10,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Cuiabá,-15.6014,-56.0979,Porto Alegre,-30.0346,-51.2177,1674,533.3,Óleo Diesel S10,6.46,8250.28
+2025-05-01,2025-05-06,2025-05-03,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Porto Alegre,-30.0346,-51.2177,Manaus,-3.119,-60.0217,3120,892.51,Óleo Diesel S500,6.39,37152.18
+2025-11-02,2025-11-07,2025-11-11,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,João Pessoa,-7.1195,-34.845,Manaus,-3.119,-60.0217,2826,937.87,Óleo Diesel S10,6.61,8102.33
+2025-03-22,2025-03-28,2025-03-23,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Natal,-5.7945,-35.211,Joinville,-26.3045,-48.8487,2693,780.73,Óleo Diesel S10,6.35,45742.03
+2025-06-26,2025-07-01,2025-06-27,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Florianópolis,-27.5954,-48.548,Cuiabá,-15.6014,-56.0979,1540,477.31,Óleo Diesel S10,6.31,18578.38
+2025-05-18,2025-05-25,2025-05-27,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Salvador,-12.9714,-38.5014,Cuiabá,-15.6014,-56.0979,1920,556.99,Óleo Diesel S10,6.25,12933.88
+2025-07-09,2025-07-17,2025-07-10,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Blumenau,-26.9194,-49.0661,Goiânia,-16.6869,-49.2648,1133,337.74,Óleo Diesel S10,6.52,41351.82
+2025-03-10,2025-03-16,2025-03-19,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Blumenau,-26.9194,-49.0661,Natal,-5.7945,-35.211,2761,948.68,Óleo Diesel S10,6.59,13206.95
+2025-09-26,2025-10-04,2025-10-09,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Porto Alegre,-30.0346,-51.2177,Joinville,-26.3045,-48.8487,474,167.89,Óleo Diesel S10,6.79,26833.02
+2025-09-22,2025-09-24,2025-09-24,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Caxias do Sul,-29.1678,-51.1794,Joinville,-26.3045,-48.8487,392,170.19,Óleo Diesel S10,6.6,39570.53
+2025-12-19,2025-12-24,2025-12-29,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Campinas,-22.9099,-47.0626,Natal,-5.7945,-35.211,2282,687.89,Óleo Diesel S10,6.78,10822.46
+2025-07-26,2025-07-31,2025-07-28,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Salvador,-12.9714,-38.5014,Belo Horizonte,-19.9167,-43.9345,963,364.47,Óleo Diesel S10,6.58,44135.85
+2025-04-15,2025-04-25,2025-04-20,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Blumenau,-26.9194,-49.0661,Vitória,-20.3155,-40.3128,1154,363.68,Óleo Diesel S10,6.36,23355.79
+2025-12-27,2026-01-05,2026-01-02,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Recife,-8.0476,-34.877,Santos,-23.9618,-46.3322,2143,709.19,Óleo Diesel S10,6.61,2925.09
+2025-09-10,2025-09-16,2025-09-13,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Manaus,-3.119,-60.0217,Campinas,-22.9099,-47.0626,2598,796.11,Óleo Diesel S10,6.77,30783.67
+2025-12-20,2025-12-24,2025-12-23,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Campinas,-22.9099,-47.0626,Florianópolis,-27.5954,-48.548,540,204.07,Óleo Diesel S10,6.55,24802.55
+2025-09-02,2025-09-11,2025-09-11,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Curitiba,-25.4284,-49.2733,Joinville,-26.3045,-48.8487,106,44.66,Óleo Diesel S10,6.36,34719.85
+2025-12-15,2025-12-21,2025-12-19,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Belo Horizonte,-19.9167,-43.9345,Joinville,-26.3045,-48.8487,868,279.87,Óleo Diesel S10,6.73,42177.68
+2025-03-14,2025-03-22,2025-03-15,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Porto Alegre,-30.0346,-51.2177,Belém,-1.4558,-48.5039,3176,900.4,Óleo Diesel S500,6.38,34131.8
+2025-07-23,2025-07-30,2025-07-30,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Rio de Janeiro,-22.9068,-43.1729,Brasília,-15.7939,-47.8828,930,312.37,Óleo Diesel S10,6.43,47612.19
+2025-11-12,2025-11-18,2025-11-14,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Uberlândia,-18.9186,-48.2772,Ribeirão Preto,-21.1704,-47.8103,254,85.42,Óleo Diesel S10,6.76,13265.55
+2025-03-23,2025-03-27,2025-03-27,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Salvador,-12.9714,-38.5014,Vitória,-20.3155,-40.3128,835,274.98,Óleo Diesel S10,6.32,4161.85
+2025-12-07,2025-12-10,2025-12-10,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Cuiabá,-15.6014,-56.0979,Florianópolis,-27.5954,-48.548,1540,493.96,Óleo Diesel S10,6.72,23982.41
+2025-07-15,2025-07-17,2025-07-18,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,São Paulo,-23.5505,-46.6333,Sorocaba,-23.5015,-47.4526,84,33.46,Óleo Diesel S10,6.52,7954.71
+2026-01-15,2026-01-16,2026-01-16,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Blumenau,-26.9194,-49.0661,São Paulo,-23.5505,-46.6333,446,183.18,Óleo Diesel S10,6.42,13756.35
+2025-10-08,2025-10-15,2025-10-12,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Salvador,-12.9714,-38.5014,Fortaleza,-3.7319,-38.5267,1022,309.28,Óleo Diesel S10,6.69,37895.03
+2025-08-27,2025-08-30,2025-08-29,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Belo Horizonte,-19.9167,-43.9345,Santos,-23.9618,-46.3322,512,178.79,Óleo Diesel S10,6.45,17376.1
+2025-03-14,2025-03-15,2025-03-15,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Florianópolis,-27.5954,-48.548,Santos,-23.9618,-46.3322,460,170.85,Óleo Diesel S10,6.6,11514.66
+2025-07-12,2025-07-20,2025-07-16,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,São Paulo,-23.5505,-46.6333,João Pessoa,-7.1195,-34.845,2212,724.01,Óleo Diesel S10,6.23,23192.76
+2025-06-03,2025-06-13,2025-06-05,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Sorocaba,-23.5015,-47.4526,Recife,-8.0476,-34.877,2174,620.22,Óleo Diesel S10,6.43,17492.66
+2025-04-27,2025-05-05,2025-05-05,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Curitiba,-25.4284,-49.2733,Ribeirão Preto,-21.1704,-47.8103,495,184.62,Óleo Diesel S10,6.21,5787.16
+2025-07-20,2025-07-30,2025-08-02,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,São Paulo,-23.5505,-46.6333,Goiânia,-16.6869,-49.2648,808,305.44,Óleo Diesel S10,6.72,39107.28
+2026-01-12,2026-01-16,2026-01-14,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Blumenau,-26.9194,-49.0661,São Paulo,-23.5505,-46.6333,446,158.48,Óleo Diesel S10,6.44,40309.4
+2025-08-08,2025-08-17,2025-08-17,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Curitiba,-25.4284,-49.2733,São Paulo,-23.5505,-46.6333,339,134.76,Óleo Diesel S10,6.47,14217.41
+2025-10-26,2025-11-04,2025-10-30,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Rio de Janeiro,-22.9068,-43.1729,Ribeirão Preto,-21.1704,-47.8103,516,194.58,Óleo Diesel S10,6.45,40297.52
+2025-10-09,2025-10-12,2025-10-15,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Manaus,-3.119,-60.0217,Natal,-5.7945,-35.211,2769,921.18,Óleo Diesel S10,6.43,33626.59
+2025-08-18,2025-08-27,2025-08-22,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Santos,-23.9618,-46.3322,Uberlândia,-18.9186,-48.2772,594,201.27,Óleo Diesel S10,6.57,2202.56
+2025-03-07,2025-03-10,2025-03-09,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Salvador,-12.9714,-38.5014,Goiânia,-16.6869,-49.2648,1229,397.07,Óleo Diesel S10,6.69,25934.44
+2025-10-25,2025-10-27,2025-10-27,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Caxias do Sul,-29.1678,-51.1794,Florianópolis,-27.5954,-48.548,311,110.92,Óleo Diesel S10,6.33,2106.71
+2025-06-19,2025-06-28,2025-06-28,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Brasília,-15.7939,-47.8828,Joinville,-26.3045,-48.8487,1168,368.91,Óleo Diesel S10,6.7,16899.84
+2025-10-31,2025-11-04,2025-11-01,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,São Paulo,-23.5505,-46.6333,Natal,-5.7945,-35.211,2315,797.46,Óleo Diesel S10,6.67,45808.29
+2025-12-22,2025-12-31,2025-12-29,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Belém,-1.4558,-48.5039,Salvador,-12.9714,-38.5014,1685,492.71,Óleo Diesel S10,6.5,33280.37
+2025-10-13,2025-10-17,2025-10-22,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Cuiabá,-15.6014,-56.0979,Ribeirão Preto,-21.1704,-47.8103,1071,322.25,Óleo Diesel S10,6.29,20956.83
+2025-05-21,2025-05-28,2025-06-01,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Campinas,-22.9099,-47.0626,Uberlândia,-18.9186,-48.2772,460,196.7,Óleo Diesel S10,6.34,38615.76
+2025-04-08,2025-04-09,2025-04-09,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Ribeirão Preto,-21.1704,-47.8103,Florianópolis,-27.5954,-48.548,716,268.12,Óleo Diesel S10,6.71,17696.79
+2025-04-07,2025-04-08,2025-04-08,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Campinas,-22.9099,-47.0626,Sorocaba,-23.5015,-47.4526,77,30.2,Óleo Diesel S10,6.6,42308.28
+2025-04-03,2025-04-07,2025-04-05,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Florianópolis,-27.5954,-48.548,Joinville,-26.3045,-48.8487,146,51.86,Óleo Diesel S10,6.29,19036.32
+2025-08-21,2025-08-22,2025-08-22,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,São Paulo,-23.5505,-46.6333,Caxias do Sul,-29.1678,-51.1794,770,248.6,Óleo Diesel S10,6.34,4461.07
+2026-01-07,2026-01-10,2026-01-09,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Porto Alegre,-30.0346,-51.2177,Vitória,-20.3155,-40.3128,1537,527.46,Óleo Diesel S10,6.46,14189.94
+2025-05-29,2025-06-02,2025-05-30,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Uberlândia,-18.9186,-48.2772,Goiânia,-16.6869,-49.2648,268,106.72,Óleo Diesel S10,6.76,19762.78
+2025-07-19,2025-07-25,2025-07-27,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Goiânia,-16.6869,-49.2648,Curitiba,-25.4284,-49.2733,968,363.3,Óleo Diesel S10,6.55,43671.49
+2025-04-16,2025-04-26,2025-05-01,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Manaus,-3.119,-60.0217,Natal,-5.7945,-35.211,2769,828.99,Óleo Diesel S10,6.62,1104.53
+2025-05-07,2025-05-11,2025-05-11,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Manaus,-3.119,-60.0217,Fortaleza,-3.7319,-38.5267,2389,777.94,Óleo Diesel S10,6.49,9227.16
+2026-01-05,2026-01-11,2026-01-09,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Natal,-5.7945,-35.211,São Paulo,-23.5505,-46.6333,2315,667.44,Óleo Diesel S10,6.28,45798.49
+2025-04-23,2025-05-01,2025-04-27,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Cuiabá,-15.6014,-56.0979,Porto Alegre,-30.0346,-51.2177,1674,477.47,Óleo Diesel S10,6.62,21615.78
+2025-04-19,2025-04-22,2025-04-26,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,João Pessoa,-7.1195,-34.845,Fortaleza,-3.7319,-38.5267,554,213.29,Óleo Diesel S10,6.34,44077.9
+2025-07-07,2025-07-15,2025-07-20,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Blumenau,-26.9194,-49.0661,Porto Alegre,-30.0346,-51.2177,404,180.69,Óleo Diesel S10,6.51,3154.17
+2025-10-18,2025-10-20,2025-10-19,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Porto Alegre,-30.0346,-51.2177,Florianópolis,-27.5954,-48.548,375,157.07,Óleo Diesel S10,6.21,18795.95
+2025-05-13,2025-05-18,2025-05-21,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Belém,-1.4558,-48.5039,Brasília,-15.7939,-47.8828,1587,472.82,Óleo Diesel S10,6.77,29324.24
+2025-08-04,2025-08-06,2025-08-05,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Curitiba,-25.4284,-49.2733,Goiânia,-16.6869,-49.2648,968,317.65,Óleo Diesel S500,6.49,8462.39
+2025-08-15,2025-08-20,2025-08-22,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Salvador,-12.9714,-38.5014,Joinville,-26.3045,-48.8487,1830,640.8,Óleo Diesel S10,6.77,25746.14
+2025-07-29,2025-08-07,2025-08-09,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Belém,-1.4558,-48.5039,Porto Alegre,-30.0346,-51.2177,3176,1084.69,Óleo Diesel S10,6.25,36054.53
+2025-12-10,2025-12-19,2025-12-17,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Sorocaba,-23.5015,-47.4526,Ribeirão Preto,-21.1704,-47.8103,261,89.13,Óleo Diesel S10,6.34,21353.55
+2025-08-10,2025-08-16,2025-08-13,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Sorocaba,-23.5015,-47.4526,Belém,-1.4558,-48.5039,2442,798.67,Óleo Diesel S10,6.32,30921.94
+2025-09-27,2025-10-04,2025-10-09,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Natal,-5.7945,-35.211,Campinas,-22.9099,-47.0626,2282,699.45,Óleo Diesel S10,6.44,38672.23
+2025-08-14,2025-08-16,2025-08-16,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Uberlândia,-18.9186,-48.2772,Belo Horizonte,-19.9167,-43.9345,469,174.61,Óleo Diesel S10,6.44,6417.15
+2026-01-04,2026-01-09,2026-01-12,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Fortaleza,-3.7319,-38.5267,Caxias do Sul,-29.1678,-51.1794,3117,950.03,Óleo Diesel S10,6.25,24967.44
+2025-06-28,2025-07-03,2025-07-02,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Cuiabá,-15.6014,-56.0979,João Pessoa,-7.1195,-34.845,2500,739.39,Óleo Diesel S10,6.36,26571.79
+2025-04-09,2025-04-18,2025-04-17,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Belo Horizonte,-19.9167,-43.9345,Cuiabá,-15.6014,-56.0979,1375,405.28,Óleo Diesel S10,6.54,41416.24
+2025-11-02,2025-11-12,2025-11-11,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Santos,-23.9618,-46.3322,Manaus,-3.119,-60.0217,2736,806.77,Óleo Diesel S10,6.55,37137.55
+2025-06-12,2025-06-19,2025-06-13,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Vitória,-20.3155,-40.3128,Uberlândia,-18.9186,-48.2772,850,297.7,Óleo Diesel S500,6.39,9842.18
+2025-12-14,2025-12-17,2025-12-16,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Brasília,-15.7939,-47.8828,Belo Horizonte,-19.9167,-43.9345,619,189.94,Óleo Diesel S10,6.61,9430.58
+2025-06-24,2025-06-26,2025-06-26,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Sorocaba,-23.5015,-47.4526,Fortaleza,-3.7319,-38.5267,2389,830.91,Óleo Diesel S10,6.23,31583.73
+2025-05-26,2025-05-29,2025-05-29,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Belo Horizonte,-19.9167,-43.9345,Blumenau,-26.9194,-49.0661,936,345.4,Óleo Diesel S10,6.66,10102.14
+2025-06-06,2025-06-10,2025-06-08,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Fortaleza,-3.7319,-38.5267,Belém,-1.4558,-48.5039,1138,368.69,Óleo Diesel S10,6.65,22145.68
+2025-10-05,2025-10-12,2025-10-11,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Caxias do Sul,-29.1678,-51.1794,Sorocaba,-23.5015,-47.4526,730,264.12,Óleo Diesel S10,6.3,17725.82
+2025-03-22,2025-03-30,2025-03-30,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Porto Alegre,-30.0346,-51.2177,Ribeirão Preto,-21.1704,-47.8103,1040,355.8,Óleo Diesel S10,6.23,32254.56
+2025-05-02,2025-05-08,2025-05-11,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,São Paulo,-23.5505,-46.6333,Belém,-1.4558,-48.5039,2453,700.26,Óleo Diesel S10,6.69,4321.93
+2025-11-01,2025-11-06,2025-11-10,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Rio de Janeiro,-22.9068,-43.1729,Salvador,-12.9714,-38.5014,1206,404.06,Óleo Diesel S10,6.56,6368.94
+2025-12-27,2026-01-01,2025-12-30,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Natal,-5.7945,-35.211,Fortaleza,-3.7319,-38.5267,433,152.17,Óleo Diesel S500,6.49,30049.02
+2026-01-18,2026-01-20,,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Belo Horizonte,-19.9167,-43.9345,Blumenau,-26.9194,-49.0661,936,344.64,Óleo Diesel S10,6.64,16666.3
+2025-06-07,2025-06-12,2025-06-10,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Campinas,-22.9099,-47.0626,Joinville,-26.3045,-48.8487,417,164.56,Óleo Diesel S10,6.64,36825.75
+2026-01-16,2026-01-26,,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Joinville,-26.3045,-48.8487,Natal,-5.7945,-35.211,2693,805.54,Óleo Diesel S500,6.25,38855.69
+2025-05-11,2025-05-14,2025-05-15,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,São Paulo,-23.5505,-46.6333,Florianópolis,-27.5954,-48.548,488,198.69,Óleo Diesel S10,6.56,8238.85
+2025-05-04,2025-05-10,2025-05-08,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Belém,-1.4558,-48.5039,Natal,-5.7945,-35.211,1552,410.33,Óleo Diesel S10,6.48,37419.75
+2026-01-10,2026-01-18,2026-01-20,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Rio de Janeiro,-22.9068,-43.1729,Uberlândia,-18.9186,-48.2772,690,224.06,Óleo Diesel S10,6.65,35047.9
+2025-10-29,2025-11-04,2025-11-05,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Uberlândia,-18.9186,-48.2772,Brasília,-15.7939,-47.8828,348,120.69,Óleo Diesel S10,6.3,24690.65
+2025-10-17,2025-10-21,2025-10-26,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Joinville,-26.3045,-48.8487,Recife,-8.0476,-34.877,2503,768.33,Óleo Diesel S10,6.54,9999.15
+2025-06-30,2025-07-06,2025-07-05,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Goiânia,-16.6869,-49.2648,Vitória,-20.3155,-40.3128,1027,329.82,Óleo Diesel S10,6.44,24256.04
+2025-12-20,2025-12-24,2025-12-21,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Recife,-8.0476,-34.877,Fortaleza,-3.7319,-38.5267,625,225.14,Óleo Diesel S10,6.22,24710.41
+2025-07-20,2025-07-26,2025-07-31,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Fortaleza,-3.7319,-38.5267,Uberlândia,-18.9186,-48.2772,1987,641.59,Óleo Diesel S10,6.27,35782.24
+2025-10-27,2025-11-04,2025-10-29,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Ribeirão Preto,-21.1704,-47.8103,Porto Alegre,-30.0346,-51.2177,1040,336.91,Óleo Diesel S10,6.61,40543.61
+2025-10-28,2025-11-06,2025-11-06,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Salvador,-12.9714,-38.5014,Cuiabá,-15.6014,-56.0979,1920,601.07,Óleo Diesel S10,6.8,37790.03
+2025-09-27,2025-09-30,2025-10-05,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Rio de Janeiro,-22.9068,-43.1729,Ribeirão Preto,-21.1704,-47.8103,516,162.3,Óleo Diesel S10,6.22,21665.94
+2025-11-20,2025-11-28,2025-11-26,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Belém,-1.4558,-48.5039,Cuiabá,-15.6014,-56.0979,1773,613.96,Óleo Diesel S10,6.8,31019.37
+2025-04-08,2025-04-10,2025-04-09,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Cuiabá,-15.6014,-56.0979,Porto Alegre,-30.0346,-51.2177,1674,504.07,Óleo Diesel S10,6.69,24906.47
+2025-08-18,2025-08-25,2025-08-23,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Belo Horizonte,-19.9167,-43.9345,Ribeirão Preto,-21.1704,-47.8103,427,149.54,Óleo Diesel S10,6.59,45398.24
+2025-06-18,2025-06-27,2025-06-22,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Porto Alegre,-30.0346,-51.2177,Vitória,-20.3155,-40.3128,1537,447.21,Óleo Diesel S10,6.32,34261.24
+2025-09-29,2025-10-03,2025-10-02,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Brasília,-15.7939,-47.8828,Cuiabá,-15.6014,-56.0979,881,346.48,Óleo Diesel S10,6.53,46497.23
+2025-04-23,2025-05-01,2025-05-04,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Recife,-8.0476,-34.877,Salvador,-12.9714,-38.5014,674,223.15,Óleo Diesel S10,6.55,46311.12
+2025-04-13,2025-04-19,2025-04-22,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Porto Alegre,-30.0346,-51.2177,Uberlândia,-18.9186,-48.2772,1267,437.81,Óleo Diesel S10,6.55,24191.77
+2025-12-18,2025-12-23,2025-12-20,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Sorocaba,-23.5015,-47.4526,Florianópolis,-27.5954,-48.548,467,181.54,Óleo Diesel S10,6.48,37544.18
+2025-07-17,2025-07-22,2025-07-21,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Goiânia,-16.6869,-49.2648,Recife,-8.0476,-34.877,1832,637.69,Óleo Diesel S10,6.29,41415.83
+2025-10-14,2025-10-24,2025-10-16,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Uberlândia,-18.9186,-48.2772,Cuiabá,-15.6014,-56.0979,909,319.26,Óleo Diesel S10,6.29,12843.72
+2025-11-30,2025-12-08,2025-12-03,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Joinville,-26.3045,-48.8487,Brasília,-15.7939,-47.8828,1168,341.75,Óleo Diesel S10,6.79,16223.54
+2025-09-09,2025-09-18,2025-09-15,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Fortaleza,-3.7319,-38.5267,Caxias do Sul,-29.1678,-51.1794,3117,1026.18,Óleo Diesel S10,6.64,5881.45
+2025-10-09,2025-10-13,2025-10-11,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Rio de Janeiro,-22.9068,-43.1729,Campinas,-22.9099,-47.0626,399,153.53,Óleo Diesel S10,6.58,44144.45
+2025-05-26,2025-05-27,2025-05-30,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Ribeirão Preto,-21.1704,-47.8103,Brasília,-15.7939,-47.8828,595,206.85,Óleo Diesel S10,6.56,13882.53
+2025-12-11,2025-12-20,2025-12-15,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Santos,-23.9618,-46.3322,Manaus,-3.119,-60.0217,2736,795.37,Óleo Diesel S500,6.3,35808.35
+2025-05-02,2025-05-05,2025-05-03,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Fortaleza,-3.7319,-38.5267,Manaus,-3.119,-60.0217,2389,792.15,Óleo Diesel S10,6.41,40343.87
+2025-05-06,2025-05-11,2025-05-11,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Vitória,-20.3155,-40.3128,Santos,-23.9618,-46.3322,741,256.92,Óleo Diesel S10,6.36,36408.97
+2025-06-05,2025-06-10,2025-06-06,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Sorocaba,-23.5015,-47.4526,Brasília,-15.7939,-47.8828,854,342.76,Óleo Diesel S10,6.41,34767.68
+2025-11-29,2025-12-03,2025-11-30,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Salvador,-12.9714,-38.5014,Recife,-8.0476,-34.877,674,232.89,Óleo Diesel S10,6.29,15955.97
+2025-07-16,2025-07-23,2025-07-21,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Belo Horizonte,-19.9167,-43.9345,Caxias do Sul,-29.1678,-51.1794,1260,345.56,Óleo Diesel S10,6.48,17070.36
+2025-08-07,2025-08-16,2025-08-09,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Brasília,-15.7939,-47.8828,Goiânia,-16.6869,-49.2648,178,64.66,Óleo Diesel S10,6.69,46824.7
+2025-08-22,2025-09-01,2025-08-24,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Belém,-1.4558,-48.5039,Florianópolis,-27.5954,-48.548,2893,941.3,Óleo Diesel S10,6.27,5258.55
+2025-07-14,2025-07-15,2025-07-15,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Campinas,-22.9099,-47.0626,Rio de Janeiro,-22.9068,-43.1729,399,146.41,Óleo Diesel S10,6.27,18846.18
+2025-08-22,2025-08-23,2025-08-23,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Belo Horizonte,-19.9167,-43.9345,Uberlândia,-18.9186,-48.2772,469,210.94,Óleo Diesel S10,6.64,16237.76
+2026-01-08,2026-01-16,2026-01-19,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Porto Alegre,-30.0346,-51.2177,Brasília,-15.7939,-47.8828,1614,480.95,Óleo Diesel S10,6.51,26344.92
+2025-03-17,2025-03-21,2025-03-22,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Sorocaba,-23.5015,-47.4526,Recife,-8.0476,-34.877,2174,725.84,Óleo Diesel S10,6.78,16491.82
+2025-06-19,2025-06-24,2025-06-26,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Porto Alegre,-30.0346,-51.2177,João Pessoa,-7.1195,-34.845,3060,821.92,Óleo Diesel S10,6.4,1201.86
+2025-12-10,2025-12-17,2025-12-12,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Belém,-1.4558,-48.5039,Sorocaba,-23.5015,-47.4526,2442,842.02,Óleo Diesel S10,6.7,12789.53
+2025-08-11,2025-08-16,2025-08-12,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Salvador,-12.9714,-38.5014,Campinas,-22.9099,-47.0626,1425,480.73,Óleo Diesel S10,6.41,35810.34
+2025-07-24,2025-07-31,2025-07-28,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Campinas,-22.9099,-47.0626,Rio de Janeiro,-22.9068,-43.1729,399,146.0,Óleo Diesel S10,6.31,19350.29
+2025-10-22,2025-10-27,2025-10-26,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Recife,-8.0476,-34.877,Santos,-23.9618,-46.3322,2143,593.5,Óleo Diesel S10,6.42,35797.17
+2025-12-30,2025-12-31,2025-12-31,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Caxias do Sul,-29.1678,-51.1794,Porto Alegre,-30.0346,-51.2177,96,39.84,Óleo Diesel S10,6.72,48082.49
+2025-04-14,2025-04-19,2025-04-16,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Cuiabá,-15.6014,-56.0979,Rio de Janeiro,-22.9068,-43.1729,1580,447.5,Óleo Diesel S10,6.58,43951.24
+2025-12-12,2025-12-13,2025-12-14,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Blumenau,-26.9194,-49.0661,Ribeirão Preto,-21.1704,-47.8103,649,228.57,Óleo Diesel S10,6.55,46439.0
+2026-01-04,2026-01-14,2026-01-13,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Vitória,-20.3155,-40.3128,Porto Alegre,-30.0346,-51.2177,1537,504.32,Óleo Diesel S10,6.6,41283.8
+2025-11-29,2025-12-05,2025-12-07,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Vitória,-20.3155,-40.3128,Florianópolis,-27.5954,-48.548,1162,329.7,Óleo Diesel S10,6.26,46502.27
+2026-01-18,2026-01-28,,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Florianópolis,-27.5954,-48.548,Ribeirão Preto,-21.1704,-47.8103,716,276.28,Óleo Diesel S10,6.63,43006.75
+2025-12-21,2025-12-24,2025-12-25,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Salvador,-12.9714,-38.5014,Florianópolis,-27.5954,-48.548,1927,578.13,Óleo Diesel S500,6.34,12858.27
+2025-08-19,2025-08-21,2025-08-20,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Cuiabá,-15.6014,-56.0979,Vitória,-20.3155,-40.3128,1751,506.76,Óleo Diesel S10,6.35,26761.58
+2025-08-13,2025-08-17,2025-08-20,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Belo Horizonte,-19.9167,-43.9345,Curitiba,-25.4284,-49.2733,820,272.88,Óleo Diesel S10,6.28,27965.83
+2025-11-14,2025-11-15,2025-11-15,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Santos,-23.9618,-46.3322,Ribeirão Preto,-21.1704,-47.8103,344,140.48,Óleo Diesel S10,6.71,11823.79
+2025-05-08,2025-05-10,2025-05-11,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Goiânia,-16.6869,-49.2648,Ribeirão Preto,-21.1704,-47.8103,519,163.02,Óleo Diesel S10,6.59,11998.28
+2025-03-15,2025-03-23,2025-03-23,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Rio de Janeiro,-22.9068,-43.1729,Manaus,-3.119,-60.0217,2845,885.97,Óleo Diesel S10,6.54,30720.03
+2025-04-30,2025-05-02,2025-05-01,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Caxias do Sul,-29.1678,-51.1794,Porto Alegre,-30.0346,-51.2177,96,39.52,Óleo Diesel S10,6.63,3819.27
+2025-10-01,2025-10-03,2025-10-03,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,São Paulo,-23.5505,-46.6333,Curitiba,-25.4284,-49.2733,339,132.36,Óleo Diesel S10,6.6,38957.26
+2025-11-04,2025-11-12,2025-11-14,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Recife,-8.0476,-34.877,Santos,-23.9618,-46.3322,2143,669.94,Óleo Diesel S10,6.3,38019.61
+2025-12-23,2025-12-27,2025-12-26,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Natal,-5.7945,-35.211,Brasília,-15.7939,-47.8828,1772,503.74,Óleo Diesel S10,6.64,21890.71
+2025-10-17,2025-10-23,2025-10-28,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Vitória,-20.3155,-40.3128,Fortaleza,-3.7319,-38.5267,1845,629.37,Óleo Diesel S10,6.39,3754.17
+2025-11-24,2025-11-25,2025-11-30,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Manaus,-3.119,-60.0217,Caxias do Sul,-29.1678,-51.1794,3031,930.67,Óleo Diesel S10,6.77,45127.26
+2025-09-26,2025-10-02,2025-10-02,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Curitiba,-25.4284,-49.2733,Belém,-1.4558,-48.5039,2654,730.22,Óleo Diesel S10,6.39,37209.5
+2025-06-04,2025-06-05,2025-06-07,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Recife,-8.0476,-34.877,Brasília,-15.7939,-47.8828,1655,496.74,Óleo Diesel S500,6.57,11413.63
+2025-06-15,2025-06-18,2025-06-18,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Brasília,-15.7939,-47.8828,Salvador,-12.9714,-38.5014,1059,303.2,Óleo Diesel S10,6.25,15196.15
+2025-12-07,2025-12-08,2025-12-08,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Rio de Janeiro,-22.9068,-43.1729,Ribeirão Preto,-21.1704,-47.8103,516,209.45,Óleo Diesel S10,6.61,43758.31
+2025-04-22,2025-04-23,2025-04-23,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Campinas,-22.9099,-47.0626,Cuiabá,-15.6014,-56.0979,1247,409.03,Óleo Diesel S10,6.28,23451.28
+2025-03-05,2025-03-09,2025-03-09,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Goiânia,-16.6869,-49.2648,Belo Horizonte,-19.9167,-43.9345,667,249.56,Óleo Diesel S10,6.23,30105.85
+2025-06-23,2025-06-30,2025-07-04,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Florianópolis,-27.5954,-48.548,Natal,-5.7945,-35.211,2795,939.79,Óleo Diesel S10,6.23,49337.27
+2025-11-15,2025-11-18,2025-11-17,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Belém,-1.4558,-48.5039,Belo Horizonte,-19.9167,-43.9345,2102,624.78,Óleo Diesel S10,6.38,31943.88
+2025-06-10,2025-06-16,2025-06-19,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Cuiabá,-15.6014,-56.0979,Florianópolis,-27.5954,-48.548,1540,487.68,Óleo Diesel S10,6.65,38729.47
+2025-11-07,2025-11-08,2025-11-08,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Fortaleza,-3.7319,-38.5267,Caxias do Sul,-29.1678,-51.1794,3117,1084.45,Óleo Diesel S10,6.23,45015.54
+2025-08-03,2025-08-04,2025-08-04,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Recife,-8.0476,-34.877,João Pessoa,-7.1195,-34.845,103,44.17,Óleo Diesel S10,6.63,20121.9
+2026-01-04,2026-01-05,2026-01-08,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Cuiabá,-15.6014,-56.0979,Florianópolis,-27.5954,-48.548,1540,465.66,Óleo Diesel S10,6.73,45919.81
+2025-09-26,2025-10-01,2025-09-29,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Joinville,-26.3045,-48.8487,Curitiba,-25.4284,-49.2733,106,45.95,Óleo Diesel S10,6.64,5333.49
+2025-09-29,2025-10-03,2025-10-05,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Recife,-8.0476,-34.877,Florianópolis,-27.5954,-48.548,2599,768.17,Óleo Diesel S10,6.72,46706.31
+2025-10-16,2025-10-17,2025-10-22,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Santos,-23.9618,-46.3322,Natal,-5.7945,-35.211,2336,711.94,Óleo Diesel S10,6.7,48284.38
+2025-05-22,2025-05-27,2025-05-23,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Sorocaba,-23.5015,-47.4526,Rio de Janeiro,-22.9068,-43.1729,443,152.5,Óleo Diesel S10,6.32,40352.82
+2025-07-03,2025-07-08,2025-07-06,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Belém,-1.4558,-48.5039,Manaus,-3.119,-60.0217,1294,444.92,Óleo Diesel S10,6.8,26156.81
+2025-06-18,2025-06-26,2025-06-25,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Natal,-5.7945,-35.211,Cuiabá,-15.6014,-56.0979,2526,895.38,Óleo Diesel S10,6.54,19279.9
+2025-06-25,2025-06-26,2025-06-26,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Campinas,-22.9099,-47.0626,Salvador,-12.9714,-38.5014,1425,409.95,Óleo Diesel S10,6.32,36241.36
+2025-11-08,2025-11-12,2025-11-12,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Porto Alegre,-30.0346,-51.2177,Curitiba,-25.4284,-49.2733,545,175.66,Óleo Diesel S10,6.25,36255.13
+2025-06-19,2025-06-29,2025-06-28,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Recife,-8.0476,-34.877,Goiânia,-16.6869,-49.2648,1832,601.55,Óleo Diesel S10,6.3,8531.28
+2025-07-13,2025-07-20,2025-07-16,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,João Pessoa,-7.1195,-34.845,Campinas,-22.9099,-47.0626,2183,691.66,Óleo Diesel S10,6.52,46526.95
+2025-04-16,2025-04-23,2025-04-28,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Belém,-1.4558,-48.5039,Uberlândia,-18.9186,-48.2772,1932,561.63,Óleo Diesel S10,6.58,27742.83
+2025-12-29,2026-01-03,2026-01-02,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Recife,-8.0476,-34.877,Rio de Janeiro,-22.9068,-43.1729,1868,503.43,Óleo Diesel S10,6.57,48365.99
+2025-09-25,2025-10-01,2025-10-06,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Manaus,-3.119,-60.0217,João Pessoa,-7.1195,-34.845,2826,817.66,Óleo Diesel S10,6.27,3076.42
+2025-10-07,2025-10-12,2025-10-12,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Uberlândia,-18.9186,-48.2772,Sorocaba,-23.5015,-47.4526,515,172.99,Óleo Diesel S10,6.67,23161.37
+2025-04-22,2025-04-27,2025-04-26,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Rio de Janeiro,-22.9068,-43.1729,Sorocaba,-23.5015,-47.4526,443,166.0,Óleo Diesel S10,6.8,17153.02
+2025-11-21,2025-11-24,2025-11-23,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Uberlândia,-18.9186,-48.2772,Vitória,-20.3155,-40.3128,850,299.14,Óleo Diesel S10,6.27,28119.21
+2025-05-19,2025-05-21,2025-05-22,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Salvador,-12.9714,-38.5014,Natal,-5.7945,-35.211,872,294.8,Óleo Diesel S10,6.51,24451.99
+2025-05-16,2025-05-23,2025-05-18,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Sorocaba,-23.5015,-47.4526,Goiânia,-16.6869,-49.2648,778,266.11,Óleo Diesel S10,6.61,34250.65
+2025-09-23,2025-09-26,2025-09-24,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Uberlândia,-18.9186,-48.2772,Recife,-8.0476,-34.877,1882,580.51,Óleo Diesel S10,6.39,24084.85
+2025-09-12,2025-09-21,2025-09-24,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Caxias do Sul,-29.1678,-51.1794,Santos,-23.9618,-46.3322,752,277.03,Óleo Diesel S10,6.49,48698.4
+2025-03-27,2025-04-03,2025-04-05,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Belo Horizonte,-19.9167,-43.9345,Porto Alegre,-30.0346,-51.2177,1340,466.08,Óleo Diesel S500,6.36,17222.77
+2025-05-17,2025-05-24,2025-05-28,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Santos,-23.9618,-46.3322,Rio de Janeiro,-22.9068,-43.1729,343,150.02,Óleo Diesel S10,6.41,40223.29
+2026-01-05,2026-01-13,2026-01-07,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Joinville,-26.3045,-48.8487,Uberlândia,-18.9186,-48.2772,820,327.81,Óleo Diesel S10,6.32,23803.8
+2025-10-18,2025-10-22,2025-10-19,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Sorocaba,-23.5015,-47.4526,Ribeirão Preto,-21.1704,-47.8103,261,95.11,Óleo Diesel S10,6.54,24347.9
+2025-07-31,2025-08-05,2025-08-05,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,São Paulo,-23.5505,-46.6333,Vitória,-20.3155,-40.3128,745,297.03,Óleo Diesel S500,6.59,38079.48
+2026-01-09,2026-01-16,2026-01-19,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Manaus,-3.119,-60.0217,Fortaleza,-3.7319,-38.5267,2389,729.64,Óleo Diesel S10,6.74,15807.15
+2025-07-18,2025-07-28,2025-07-31,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Natal,-5.7945,-35.211,Recife,-8.0476,-34.877,252,113.79,Óleo Diesel S10,6.49,34697.13
+2025-08-13,2025-08-16,2025-08-16,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Ribeirão Preto,-21.1704,-47.8103,Porto Alegre,-30.0346,-51.2177,1040,299.8,Óleo Diesel S10,6.64,43935.57
+2025-11-06,2025-11-07,2025-11-07,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Brasília,-15.7939,-47.8828,Sorocaba,-23.5015,-47.4526,854,292.97,Óleo Diesel S10,6.36,11370.67
+2025-03-27,2025-04-03,2025-03-29,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Fortaleza,-3.7319,-38.5267,Manaus,-3.119,-60.0217,2389,732.9,Óleo Diesel S10,6.51,17898.93
+2025-03-13,2025-03-22,2025-03-20,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Goiânia,-16.6869,-49.2648,Florianópolis,-27.5954,-48.548,1210,401.65,Óleo Diesel S10,6.44,13903.51
+2025-04-23,2025-04-26,2025-04-24,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Uberlândia,-18.9186,-48.2772,Belém,-1.4558,-48.5039,1932,555.76,Óleo Diesel S10,6.35,39007.05
+2025-10-06,2025-10-14,2025-10-12,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Joinville,-26.3045,-48.8487,Goiânia,-16.6869,-49.2648,1066,321.42,Óleo Diesel S10,6.45,27583.0
+2025-06-09,2025-06-10,2025-06-10,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,João Pessoa,-7.1195,-34.845,Campinas,-22.9099,-47.0626,2183,679.81,Óleo Diesel S10,6.45,25169.05
+2025-04-15,2025-04-21,2025-04-18,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Cuiabá,-15.6014,-56.0979,Santos,-23.9618,-46.3322,1379,437.72,Óleo Diesel S10,6.53,37475.18
+2026-01-11,2026-01-14,2026-01-17,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Belo Horizonte,-19.9167,-43.9345,Sorocaba,-23.5015,-47.4526,539,217.58,Óleo Diesel S10,6.71,1980.63
+2025-08-21,2025-08-22,2025-08-22,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Curitiba,-25.4284,-49.2733,Uberlândia,-18.9186,-48.2772,728,244.5,Óleo Diesel S10,6.26,39284.6
+2025-10-10,2025-10-16,2025-10-21,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Joinville,-26.3045,-48.8487,Goiânia,-16.6869,-49.2648,1066,326.16,Óleo Diesel S10,6.61,17555.8
+2026-01-18,2026-01-19,2026-01-19,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Blumenau,-26.9194,-49.0661,Sorocaba,-23.5015,-47.4526,412,160.54,Óleo Diesel S10,6.51,3337.26
+2025-11-16,2025-11-24,2025-11-28,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Caxias do Sul,-29.1678,-51.1794,Blumenau,-26.9194,-49.0661,324,124.44,Óleo Diesel S10,6.41,17811.7
+2025-10-15,2025-10-20,2025-10-18,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Curitiba,-25.4284,-49.2733,Vitória,-20.3155,-40.3128,1079,342.13,Óleo Diesel S10,6.29,9804.04
+2025-07-21,2025-07-30,2025-07-22,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Cuiabá,-15.6014,-56.0979,Brasília,-15.7939,-47.8828,881,321.11,Óleo Diesel S10,6.61,11508.68
+2025-09-23,2025-09-26,2025-10-01,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Florianópolis,-27.5954,-48.548,Joinville,-26.3045,-48.8487,146,60.25,Óleo Diesel S10,6.59,38717.33
+2025-04-20,2025-04-24,2025-04-23,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Uberlândia,-18.9186,-48.2772,Recife,-8.0476,-34.877,1882,629.22,Óleo Diesel S500,6.1,24091.72
+2026-01-17,2026-01-26,,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Goiânia,-16.6869,-49.2648,Sorocaba,-23.5015,-47.4526,778,244.49,Óleo Diesel S10,6.32,47346.83
+2025-05-07,2025-05-13,2025-05-13,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Goiânia,-16.6869,-49.2648,Joinville,-26.3045,-48.8487,1066,370.44,Óleo Diesel S10,6.47,20800.4
+2025-03-01,2025-03-03,2025-03-03,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Salvador,-12.9714,-38.5014,Brasília,-15.7939,-47.8828,1059,326.74,Óleo Diesel S10,6.6,10964.07
+2025-04-06,2025-04-14,2025-04-08,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Brasília,-15.7939,-47.8828,Joinville,-26.3045,-48.8487,1168,331.78,Óleo Diesel S10,6.76,23024.16
+2025-05-13,2025-05-21,2025-05-20,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Curitiba,-25.4284,-49.2733,Manaus,-3.119,-60.0217,2724,803.08,Óleo Diesel S10,6.59,20126.79
+2025-11-05,2025-11-11,2025-11-09,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Santos,-23.9618,-46.3322,Recife,-8.0476,-34.877,2143,657.39,Óleo Diesel S10,6.69,6746.11
+2025-07-17,2025-07-27,2025-07-30,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Recife,-8.0476,-34.877,Joinville,-26.3045,-48.8487,2503,746.63,Óleo Diesel S10,6.77,18376.18
+2025-11-02,2025-11-06,2025-11-03,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Rio de Janeiro,-22.9068,-43.1729,Vitória,-20.3155,-40.3128,412,185.05,Óleo Diesel S10,6.7,33885.14
+2025-10-21,2025-10-22,2025-10-22,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,João Pessoa,-7.1195,-34.845,Natal,-5.7945,-35.211,152,67.48,Óleo Diesel S10,6.53,49950.07
+2025-05-02,2025-05-07,2025-05-06,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Sorocaba,-23.5015,-47.4526,Vitória,-20.3155,-40.3128,818,314.2,Óleo Diesel S10,6.8,32276.21
+2026-01-19,2026-01-29,,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Recife,-8.0476,-34.877,Caxias do Sul,-29.1678,-51.1794,2895,989.25,Óleo Diesel S10,6.23,1293.97
+2025-12-08,2025-12-13,2025-12-16,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Vitória,-20.3155,-40.3128,Brasília,-15.7939,-47.8828,945,334.81,Óleo Diesel S10,6.25,17417.06
+2025-10-20,2025-10-30,2025-11-03,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Caxias do Sul,-29.1678,-51.1794,Florianópolis,-27.5954,-48.548,311,119.65,Óleo Diesel S10,6.68,34645.86
+2025-04-27,2025-04-29,2025-04-28,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Fortaleza,-3.7319,-38.5267,Vitória,-20.3155,-40.3128,1845,559.35,Óleo Diesel S10,6.27,40384.34
+2025-12-16,2025-12-21,2025-12-19,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Ribeirão Preto,-21.1704,-47.8103,Uberlândia,-18.9186,-48.2772,254,108.05,Óleo Diesel S10,6.47,23978.05
+2025-08-20,2025-08-29,2025-08-24,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Belo Horizonte,-19.9167,-43.9345,Joinville,-26.3045,-48.8487,868,277.49,Óleo Diesel S10,6.36,15482.31
+2025-04-10,2025-04-12,2025-04-15,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Brasília,-15.7939,-47.8828,Curitiba,-25.4284,-49.2733,1076,332.75,Óleo Diesel S10,6.46,9508.57
+2025-10-26,2025-11-03,2025-11-05,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Goiânia,-16.6869,-49.2648,Caxias do Sul,-29.1678,-51.1794,1396,435.53,Óleo Diesel S10,6.69,17471.53
+2025-03-22,2025-03-23,2025-03-23,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Curitiba,-25.4284,-49.2733,Rio de Janeiro,-22.9068,-43.1729,680,247.84,Óleo Diesel S10,6.38,14574.38
+2026-01-01,2026-01-07,2026-01-07,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Natal,-5.7945,-35.211,Manaus,-3.119,-60.0217,2769,904.99,Óleo Diesel S10,6.56,41981.75
+2025-08-28,2025-08-31,2025-09-05,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Goiânia,-16.6869,-49.2648,Joinville,-26.3045,-48.8487,1066,301.96,Óleo Diesel S10,6.55,31067.8
+2026-01-07,2026-01-08,2026-01-08,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Porto Alegre,-30.0346,-51.2177,Florianópolis,-27.5954,-48.548,375,160.4,Óleo Diesel S10,6.46,9343.74
+2025-07-09,2025-07-14,2025-07-14,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Santos,-23.9618,-46.3322,Natal,-5.7945,-35.211,2336,664.29,Óleo Diesel S10,6.66,24229.59
+2025-06-18,2025-06-26,2025-06-22,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,João Pessoa,-7.1195,-34.845,Curitiba,-25.4284,-49.2733,2541,797.62,Óleo Diesel S10,6.31,21613.67
+2025-10-11,2025-10-15,2025-10-12,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Porto Alegre,-30.0346,-51.2177,Uberlândia,-18.9186,-48.2772,1267,352.64,Óleo Diesel S10,6.46,4665.08
+2025-05-08,2025-05-10,2025-05-09,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,São Paulo,-23.5505,-46.6333,Ribeirão Preto,-21.1704,-47.8103,290,122.92,Óleo Diesel S10,6.23,19516.56
+2025-07-03,2025-07-11,2025-07-11,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Fortaleza,-3.7319,-38.5267,São Paulo,-23.5505,-46.6333,2360,699.54,Óleo Diesel S10,6.65,23357.36
+2025-04-25,2025-04-28,2025-04-27,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Vitória,-20.3155,-40.3128,Florianópolis,-27.5954,-48.548,1162,366.32,Óleo Diesel S10,6.51,25530.44
+2025-03-12,2025-03-22,2025-03-25,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Blumenau,-26.9194,-49.0661,Belém,-1.4558,-48.5039,2818,798.32,Óleo Diesel S10,6.79,22446.08
+2025-10-15,2025-10-25,2025-10-25,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Fortaleza,-3.7319,-38.5267,João Pessoa,-7.1195,-34.845,554,182.67,Óleo Diesel S10,6.49,24101.15
+2026-01-16,2026-01-17,,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,João Pessoa,-7.1195,-34.845,Cuiabá,-15.6014,-56.0979,2500,755.42,Óleo Diesel S10,6.33,9479.89
+2025-04-02,2025-04-06,2025-04-08,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Rio de Janeiro,-22.9068,-43.1729,Belém,-1.4558,-48.5039,2442,700.01,Óleo Diesel S10,6.71,25052.55
+2025-05-29,2025-06-04,2025-06-03,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,João Pessoa,-7.1195,-34.845,Ribeirão Preto,-21.1704,-47.8103,2089,618.95,Óleo Diesel S10,6.55,8243.11
+2025-03-18,2025-03-24,2025-03-27,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,São Paulo,-23.5505,-46.6333,Belo Horizonte,-19.9167,-43.9345,490,185.27,Óleo Diesel S500,6.07,35061.78
+2025-10-26,2025-10-29,2025-10-28,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Brasília,-15.7939,-47.8828,Goiânia,-16.6869,-49.2648,178,71.46,Óleo Diesel S10,6.66,14364.92
+2025-05-11,2025-05-17,2025-05-19,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Blumenau,-26.9194,-49.0661,Ribeirão Preto,-21.1704,-47.8103,649,230.13,Óleo Diesel S10,6.45,25410.34
+2025-10-10,2025-10-12,2025-10-15,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Manaus,-3.119,-60.0217,Joinville,-26.3045,-48.8487,2830,781.88,Óleo Diesel S10,6.43,31649.34
+2025-08-05,2025-08-09,2025-08-07,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Porto Alegre,-30.0346,-51.2177,Belém,-1.4558,-48.5039,3176,937.76,Óleo Diesel S10,6.22,25334.25
+2025-09-06,2025-09-09,2025-09-12,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Florianópolis,-27.5954,-48.548,João Pessoa,-7.1195,-34.845,2688,855.77,Óleo Diesel S10,6.48,38526.89
+2025-11-07,2025-11-10,2025-11-09,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Recife,-8.0476,-34.877,Salvador,-12.9714,-38.5014,674,233.55,Óleo Diesel S10,6.39,27308.12
+2025-03-28,2025-04-01,2025-04-04,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,João Pessoa,-7.1195,-34.845,Curitiba,-25.4284,-49.2733,2541,801.13,Óleo Diesel S10,6.36,17484.16
+2025-12-13,2025-12-14,2025-12-19,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Uberlândia,-18.9186,-48.2772,Vitória,-20.3155,-40.3128,850,304.17,Óleo Diesel S10,6.37,14337.23
+2025-05-06,2025-05-15,2025-05-20,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,João Pessoa,-7.1195,-34.845,Porto Alegre,-30.0346,-51.2177,3060,1007.37,Óleo Diesel S10,6.55,48823.1
+2025-12-19,2025-12-28,2025-12-22,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,João Pessoa,-7.1195,-34.845,Belém,-1.4558,-48.5039,1640,461.62,Óleo Diesel S10,6.53,45463.88
+2025-11-06,2025-11-08,2025-11-11,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Blumenau,-26.9194,-49.0661,Brasília,-15.7939,-47.8828,1238,358.96,Óleo Diesel S500,6.53,49901.64
+2025-10-05,2025-10-11,2025-10-07,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Caxias do Sul,-29.1678,-51.1794,Joinville,-26.3045,-48.8487,392,175.74,Óleo Diesel S10,6.73,4132.33
+2025-04-24,2025-04-26,2025-04-26,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Porto Alegre,-30.0346,-51.2177,São Paulo,-23.5505,-46.6333,851,294.84,Óleo Diesel S10,6.52,19502.27
+2025-12-06,2025-12-13,2025-12-07,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Sorocaba,-23.5015,-47.4526,Manaus,-3.119,-60.0217,2630,884.51,Óleo Diesel S500,6.48,36600.11
+2025-08-02,2025-08-11,2025-08-07,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Vitória,-20.3155,-40.3128,Belo Horizonte,-19.9167,-43.9345,381,131.14,Óleo Diesel S10,6.65,29818.94
+2025-07-16,2025-07-23,2025-07-25,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Santos,-23.9618,-46.3322,Porto Alegre,-30.0346,-51.2177,829,314.57,Óleo Diesel S10,6.58,32357.17
+2025-09-07,2025-09-12,2025-09-11,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Belém,-1.4558,-48.5039,Santos,-23.9618,-46.3322,2501,791.16,Óleo Diesel S10,6.74,7405.52
+2025-07-14,2025-07-18,2025-07-15,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Belo Horizonte,-19.9167,-43.9345,João Pessoa,-7.1195,-34.845,1723,559.87,Óleo Diesel S10,6.66,21060.39
+2025-04-02,2025-04-07,2025-04-04,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Sorocaba,-23.5015,-47.4526,Brasília,-15.7939,-47.8828,854,320.34,Óleo Diesel S10,6.27,42586.76
+2025-07-26,2025-08-01,2025-07-27,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Caxias do Sul,-29.1678,-51.1794,Cuiabá,-15.6014,-56.0979,1585,443.32,Óleo Diesel S10,6.57,14209.24
+2025-06-08,2025-06-16,2025-06-13,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Fortaleza,-3.7319,-38.5267,Curitiba,-25.4284,-49.2733,2662,863.1,Óleo Diesel S10,6.43,34872.69
+2025-06-12,2025-06-15,2025-06-14,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Belo Horizonte,-19.9167,-43.9345,Sorocaba,-23.5015,-47.4526,539,178.47,Óleo Diesel S10,6.46,11307.96
+2025-09-01,2025-09-08,2025-09-02,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Cuiabá,-15.6014,-56.0979,Brasília,-15.7939,-47.8828,881,271.99,Óleo Diesel S10,6.2,47018.25
+2025-07-20,2025-07-26,2025-07-24,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Belém,-1.4558,-48.5039,Blumenau,-26.9194,-49.0661,2818,978.44,Óleo Diesel S10,6.62,13920.22
+2025-12-03,2025-12-05,2025-12-05,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Natal,-5.7945,-35.211,Uberlândia,-18.9186,-48.2772,2029,667.01,Óleo Diesel S10,6.75,46925.38
+2025-06-05,2025-06-06,2025-06-06,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Fortaleza,-3.7319,-38.5267,Caxias do Sul,-29.1678,-51.1794,3117,896.43,Óleo Diesel S10,6.37,19064.58
+2025-03-13,2025-03-14,2025-03-18,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Manaus,-3.119,-60.0217,Curitiba,-25.4284,-49.2733,2724,922.75,Óleo Diesel S10,6.76,8352.16
+2025-05-08,2025-05-12,2025-05-11,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,João Pessoa,-7.1195,-34.845,Fortaleza,-3.7319,-38.5267,554,180.89,Óleo Diesel S10,6.63,15320.03
+2025-12-23,2025-12-24,2025-12-25,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Santos,-23.9618,-46.3322,São Paulo,-23.5505,-46.6333,55,23.73,Óleo Diesel S10,6.74,36255.49
+2025-07-23,2025-07-28,2025-07-24,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Belém,-1.4558,-48.5039,Belo Horizonte,-19.9167,-43.9345,2102,727.54,Óleo Diesel S10,6.78,35157.55
+2025-09-04,2025-09-11,2025-09-11,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Uberlândia,-18.9186,-48.2772,Porto Alegre,-30.0346,-51.2177,1267,358.77,Óleo Diesel S10,6.61,35370.04
+2025-04-16,2025-04-19,2025-04-21,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Florianópolis,-27.5954,-48.548,Vitória,-20.3155,-40.3128,1162,321.83,Óleo Diesel S10,6.33,26994.47
+2026-01-05,2026-01-08,2026-01-10,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Uberlândia,-18.9186,-48.2772,Fortaleza,-3.7319,-38.5267,1987,655.04,Óleo Diesel S10,6.65,10127.87
+2025-07-20,2025-07-24,2025-07-24,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Manaus,-3.119,-60.0217,Sorocaba,-23.5015,-47.4526,2630,932.12,Óleo Diesel S500,6.17,8582.42
+2025-08-15,2025-08-21,2025-08-23,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Sorocaba,-23.5015,-47.4526,Rio de Janeiro,-22.9068,-43.1729,443,176.74,Óleo Diesel S10,6.55,21328.21
+2025-04-18,2025-04-28,2025-04-23,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Santos,-23.9618,-46.3322,Brasília,-15.7939,-47.8828,919,304.19,Óleo Diesel S10,6.61,2378.58
+2025-09-17,2025-09-20,2025-09-19,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,João Pessoa,-7.1195,-34.845,Ribeirão Preto,-21.1704,-47.8103,2089,620.2,Óleo Diesel S10,6.8,23959.26
+2025-11-01,2025-11-09,2025-11-03,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,João Pessoa,-7.1195,-34.845,Fortaleza,-3.7319,-38.5267,554,193.05,Óleo Diesel S10,6.52,30963.75
+2025-08-05,2025-08-09,2025-08-07,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Uberlândia,-18.9186,-48.2772,Santos,-23.9618,-46.3322,594,213.65,Óleo Diesel S10,6.78,45304.26
+2025-08-01,2025-08-02,2025-08-05,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Brasília,-15.7939,-47.8828,Cuiabá,-15.6014,-56.0979,881,293.12,Óleo Diesel S10,6.32,34446.43
+2025-07-27,2025-08-01,2025-08-06,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Fortaleza,-3.7319,-38.5267,Porto Alegre,-30.0346,-51.2177,3203,925.94,Óleo Diesel S10,6.44,24582.96
+2025-04-25,2025-05-02,2025-05-07,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Campinas,-22.9099,-47.0626,Manaus,-3.119,-60.0217,2598,882.38,Óleo Diesel S10,6.46,38709.37
+2025-06-23,2025-06-24,2025-06-24,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Brasília,-15.7939,-47.8828,Joinville,-26.3045,-48.8487,1168,320.62,Óleo Diesel S10,6.61,13819.35
+2025-10-08,2025-10-10,2025-10-09,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Fortaleza,-3.7319,-38.5267,Brasília,-15.7939,-47.8828,1682,549.07,Óleo Diesel S10,6.57,32023.46
+2025-10-29,2025-11-08,2025-11-10,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Rio de Janeiro,-22.9068,-43.1729,Salvador,-12.9714,-38.5014,1206,354.81,Óleo Diesel S10,6.41,9845.42
+2025-04-29,2025-05-05,2025-05-03,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Sorocaba,-23.5015,-47.4526,Fortaleza,-3.7319,-38.5267,2389,645.63,Óleo Diesel S10,6.65,26974.97
+2025-05-12,2025-05-20,2025-05-15,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Curitiba,-25.4284,-49.2733,Caxias do Sul,-29.1678,-51.1794,455,186.08,Óleo Diesel S10,6.77,41105.9
+2025-12-28,2026-01-01,2026-01-01,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Vitória,-20.3155,-40.3128,Brasília,-15.7939,-47.8828,945,333.02,Óleo Diesel S500,6.26,12856.9
+2025-07-06,2025-07-14,2025-07-08,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Campinas,-22.9099,-47.0626,Blumenau,-26.9194,-49.0661,488,187.57,Óleo Diesel S10,6.42,45395.26
+2025-03-17,2025-03-25,2025-03-24,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Santos,-23.9618,-46.3322,Florianópolis,-27.5954,-48.548,460,161.81,Óleo Diesel S10,6.23,18397.36
+2025-10-05,2025-10-07,2025-10-07,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Goiânia,-16.6869,-49.2648,Caxias do Sul,-29.1678,-51.1794,1396,401.63,Óleo Diesel S10,6.51,32599.59
+2025-08-04,2025-08-10,2025-08-07,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Blumenau,-26.9194,-49.0661,Belo Horizonte,-19.9167,-43.9345,936,343.44,Óleo Diesel S10,6.37,21524.9
+2025-03-31,2025-04-07,2025-04-03,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Manaus,-3.119,-60.0217,Belo Horizonte,-19.9167,-43.9345,2551,704.91,Óleo Diesel S10,6.27,22731.18
+2025-11-09,2025-11-14,2025-11-12,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Campinas,-22.9099,-47.0626,Salvador,-12.9714,-38.5014,1425,473.07,Óleo Diesel S10,6.26,18994.57
+2026-01-03,2026-01-04,2026-01-09,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Uberlândia,-18.9186,-48.2772,Campinas,-22.9099,-47.0626,460,191.13,Óleo Diesel S10,6.27,19133.14
+2026-01-17,2026-01-27,,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Blumenau,-26.9194,-49.0661,Goiânia,-16.6869,-49.2648,1133,321.22,Óleo Diesel S10,6.77,21975.86
+2025-12-28,2026-01-01,2025-12-31,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Fortaleza,-3.7319,-38.5267,Vitória,-20.3155,-40.3128,1845,614.31,Óleo Diesel S10,6.74,12163.5
+2025-05-23,2025-06-02,2025-06-04,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Curitiba,-25.4284,-49.2733,Blumenau,-26.9194,-49.0661,166,61.3,Óleo Diesel S10,6.48,33115.17
+2025-09-29,2025-10-07,2025-10-01,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Joinville,-26.3045,-48.8487,Ribeirão Preto,-21.1704,-47.8103,578,204.84,Óleo Diesel S10,6.38,6642.02
+2025-08-18,2025-08-25,2025-08-24,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Brasília,-15.7939,-47.8828,Manaus,-3.119,-60.0217,1932,518.87,Óleo Diesel S10,6.73,5155.95
+2025-06-28,2025-07-07,2025-07-01,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Rio de Janeiro,-22.9068,-43.1729,Florianópolis,-27.5954,-48.548,750,262.43,Óleo Diesel S10,6.64,49400.1
+2025-03-12,2025-03-20,2025-03-16,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Salvador,-12.9714,-38.5014,Recife,-8.0476,-34.877,674,222.58,Óleo Diesel S500,6.51,26833.78
+2025-03-24,2025-03-25,2025-03-25,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Salvador,-12.9714,-38.5014,Brasília,-15.7939,-47.8828,1059,300.3,Óleo Diesel S10,6.73,41823.87
+2025-08-05,2025-08-07,2025-08-06,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Natal,-5.7945,-35.211,São Paulo,-23.5505,-46.6333,2315,775.97,Óleo Diesel S10,6.56,32888.87
+2025-08-19,2025-08-29,2025-09-02,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Belo Horizonte,-19.9167,-43.9345,Belém,-1.4558,-48.5039,2102,664.5,Óleo Diesel S10,6.73,49130.45
+2025-09-11,2025-09-20,2025-09-20,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Manaus,-3.119,-60.0217,Ribeirão Preto,-21.1704,-47.8103,2395,719.78,Óleo Diesel S10,6.21,31320.14
+2025-10-29,2025-11-04,2025-11-03,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Santos,-23.9618,-46.3322,Belo Horizonte,-19.9167,-43.9345,512,167.27,Óleo Diesel S10,6.35,4048.94
+2025-10-16,2025-10-23,2025-10-26,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Blumenau,-26.9194,-49.0661,Belém,-1.4558,-48.5039,2818,837.42,Óleo Diesel S10,6.77,16087.57
+2026-01-18,2026-01-21,2026-01-19,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Sorocaba,-23.5015,-47.4526,Campinas,-22.9099,-47.0626,77,31.51,Óleo Diesel S10,6.4,10961.01
+2026-01-16,2026-01-17,2026-01-18,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Ribeirão Preto,-21.1704,-47.8103,João Pessoa,-7.1195,-34.845,2089,594.2,Óleo Diesel S10,6.78,30407.34
+2025-12-15,2025-12-25,2025-12-16,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,São Paulo,-23.5505,-46.6333,Sorocaba,-23.5015,-47.4526,84,31.67,Óleo Diesel S10,6.65,10680.77
+2025-09-21,2025-09-25,2025-09-22,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Uberlândia,-18.9186,-48.2772,Joinville,-26.3045,-48.8487,820,298.85,Óleo Diesel S10,6.7,37805.87
+2025-11-29,2025-12-03,2025-12-08,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Santos,-23.9618,-46.3322,Blumenau,-26.9194,-49.0661,428,148.41,Óleo Diesel S10,6.66,4287.5
+2025-06-24,2025-06-26,2025-06-27,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Sorocaba,-23.5015,-47.4526,Curitiba,-25.4284,-49.2733,282,95.41,Óleo Diesel S10,6.36,39917.92
+2025-08-19,2025-08-26,2025-08-23,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,São Paulo,-23.5505,-46.6333,Caxias do Sul,-29.1678,-51.1794,770,270.17,Óleo Diesel S10,6.5,9001.5
+2025-04-16,2025-04-20,2025-04-19,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Natal,-5.7945,-35.211,Brasília,-15.7939,-47.8828,1772,588.4,Óleo Diesel S10,6.32,25888.12
+2025-08-04,2025-08-09,2025-08-06,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Vitória,-20.3155,-40.3128,Recife,-8.0476,-34.877,1478,474.69,Óleo Diesel S10,6.7,27635.86
+2025-05-08,2025-05-17,2025-05-19,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Rio de Janeiro,-22.9068,-43.1729,Salvador,-12.9714,-38.5014,1206,339.41,Óleo Diesel S10,6.57,27346.43
+2025-05-25,2025-05-30,2025-05-27,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Fortaleza,-3.7319,-38.5267,Florianópolis,-27.5954,-48.548,2847,865.8,Óleo Diesel S10,6.66,9285.22
+2025-04-24,2025-05-03,2025-05-01,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Recife,-8.0476,-34.877,Fortaleza,-3.7319,-38.5267,625,237.41,Óleo Diesel S10,6.49,24518.1
+2025-05-05,2025-05-13,2025-05-11,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Vitória,-20.3155,-40.3128,Joinville,-26.3045,-48.8487,1096,344.21,Óleo Diesel S10,6.35,28104.7
+2025-12-07,2025-12-09,2025-12-12,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Florianópolis,-27.5954,-48.548,Manaus,-3.119,-60.0217,2971,890.58,Óleo Diesel S500,6.11,27453.87
+2025-07-25,2025-08-02,2025-07-27,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Belém,-1.4558,-48.5039,Joinville,-26.3045,-48.8487,2750,909.8,Óleo Diesel S10,6.47,23891.22
+2026-01-05,2026-01-12,2026-01-15,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Brasília,-15.7939,-47.8828,Uberlândia,-18.9186,-48.2772,348,144.96,Óleo Diesel S500,6.36,16674.26
+2026-01-05,2026-01-11,2026-01-12,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Cuiabá,-15.6014,-56.0979,Vitória,-20.3155,-40.3128,1751,584.24,Óleo Diesel S10,6.78,43785.03
+2025-10-01,2025-10-02,2025-10-02,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Recife,-8.0476,-34.877,Fortaleza,-3.7319,-38.5267,625,237.72,Óleo Diesel S500,6.12,48667.74
+2025-06-12,2025-06-16,2025-06-14,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Vitória,-20.3155,-40.3128,Cuiabá,-15.6014,-56.0979,1751,523.14,Óleo Diesel S10,6.53,40099.6
+2025-05-03,2025-05-07,2025-05-04,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Brasília,-15.7939,-47.8828,Recife,-8.0476,-34.877,1655,513.27,Óleo Diesel S500,6.56,11804.49
+2025-06-19,2025-06-20,2025-06-20,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,São Paulo,-23.5505,-46.6333,Cuiabá,-15.6014,-56.0979,1326,366.88,Óleo Diesel S10,6.28,11160.19
+2025-09-07,2025-09-11,2025-09-11,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Blumenau,-26.9194,-49.0661,Belo Horizonte,-19.9167,-43.9345,936,311.89,Óleo Diesel S10,6.21,7505.05
+2025-07-24,2025-07-28,2025-07-27,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Ribeirão Preto,-21.1704,-47.8103,Belém,-1.4558,-48.5039,2182,701.57,Óleo Diesel S10,6.25,24384.49
+2025-07-17,2025-07-20,2025-07-20,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Natal,-5.7945,-35.211,Vitória,-20.3155,-40.3128,1699,457.84,Óleo Diesel S10,6.38,16149.45
+2025-03-12,2025-03-22,2025-03-25,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Joinville,-26.3045,-48.8487,Vitória,-20.3155,-40.3128,1096,341.67,Óleo Diesel S10,6.79,20321.87
+2025-03-02,2025-03-07,2025-03-10,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Manaus,-3.119,-60.0217,Cuiabá,-15.6014,-56.0979,1446,468.32,Óleo Diesel S10,6.45,44612.09
+2025-03-09,2025-03-12,2025-03-11,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Natal,-5.7945,-35.211,Uberlândia,-18.9186,-48.2772,2029,535.31,Óleo Diesel S500,6.12,39367.54
+2025-10-17,2025-10-21,2025-10-21,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Manaus,-3.119,-60.0217,São Paulo,-23.5505,-46.6333,2681,743.79,Óleo Diesel S10,6.68,41879.86
+2025-11-18,2025-11-27,2025-11-21,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,João Pessoa,-7.1195,-34.845,Blumenau,-26.9194,-49.0661,2658,875.71,Óleo Diesel S10,6.35,43275.5
+2025-08-20,2025-08-21,2025-08-22,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,João Pessoa,-7.1195,-34.845,Belo Horizonte,-19.9167,-43.9345,1723,523.76,Óleo Diesel S10,6.6,49671.9
+2025-12-26,2026-01-02,2026-01-07,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Fortaleza,-3.7319,-38.5267,Belo Horizonte,-19.9167,-43.9345,1884,577.55,Óleo Diesel S10,6.36,34209.56
+2025-05-04,2025-05-12,2025-05-08,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Brasília,-15.7939,-47.8828,Manaus,-3.119,-60.0217,1932,585.39,Óleo Diesel S10,6.46,4763.3
+2025-03-13,2025-03-19,2025-03-14,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,João Pessoa,-7.1195,-34.845,Vitória,-20.3155,-40.3128,1575,447.46,Óleo Diesel S10,6.46,24177.71
+2025-07-11,2025-07-15,2025-07-15,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Natal,-5.7945,-35.211,São Paulo,-23.5505,-46.6333,2315,785.79,Óleo Diesel S10,6.5,36766.27
+2025-03-13,2025-03-15,2025-03-15,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Rio de Janeiro,-22.9068,-43.1729,Belém,-1.4558,-48.5039,2442,687.14,Óleo Diesel S10,6.73,17063.85
+2025-06-18,2025-06-25,2025-06-25,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Goiânia,-16.6869,-49.2648,Fortaleza,-3.7319,-38.5267,1852,555.69,Óleo Diesel S10,6.32,47194.86
+2025-09-30,2025-10-04,2025-10-01,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Sorocaba,-23.5015,-47.4526,Caxias do Sul,-29.1678,-51.1794,730,276.71,Óleo Diesel S10,6.25,28539.57
+2025-05-28,2025-06-02,2025-05-29,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Florianópolis,-27.5954,-48.548,João Pessoa,-7.1195,-34.845,2688,819.34,Óleo Diesel S10,6.44,31777.56
+2025-10-27,2025-11-06,2025-11-10,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Joinville,-26.3045,-48.8487,Florianópolis,-27.5954,-48.548,146,61.0,Óleo Diesel S10,6.21,47377.27
+2025-11-23,2025-11-26,2025-11-26,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Joinville,-26.3045,-48.8487,Cuiabá,-15.6014,-56.0979,1404,381.37,Óleo Diesel S10,6.2,39389.08
+2025-04-10,2025-04-17,2025-04-22,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Recife,-8.0476,-34.877,Campinas,-22.9099,-47.0626,2098,578.76,Óleo Diesel S10,6.42,8604.43
+2025-11-06,2025-11-12,2025-11-12,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,João Pessoa,-7.1195,-34.845,Campinas,-22.9099,-47.0626,2183,705.33,Óleo Diesel S10,6.78,24924.96
+2025-08-12,2025-08-14,2025-08-13,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Belo Horizonte,-19.9167,-43.9345,Salvador,-12.9714,-38.5014,963,319.77,Óleo Diesel S10,6.75,37061.41
+2025-10-17,2025-10-18,2025-10-21,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Ribeirão Preto,-21.1704,-47.8103,Campinas,-22.9099,-47.0626,208,88.78,Óleo Diesel S10,6.29,27294.89
+2025-05-04,2025-05-11,2025-05-08,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Vitória,-20.3155,-40.3128,Goiânia,-16.6869,-49.2648,1027,297.03,Óleo Diesel S500,6.17,26376.98
+2025-08-19,2025-08-25,2025-08-22,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,São Paulo,-23.5505,-46.6333,Blumenau,-26.9194,-49.0661,446,162.97,Óleo Diesel S10,6.53,8926.54
+2025-03-19,2025-03-23,2025-03-23,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Manaus,-3.119,-60.0217,Caxias do Sul,-29.1678,-51.1794,3031,852.42,Óleo Diesel S10,6.33,28780.87
+2025-06-16,2025-06-19,2025-06-17,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Recife,-8.0476,-34.877,Salvador,-12.9714,-38.5014,674,240.46,Óleo Diesel S10,6.38,41113.82
+2025-06-09,2025-06-12,2025-06-10,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Belo Horizonte,-19.9167,-43.9345,João Pessoa,-7.1195,-34.845,1723,513.58,Óleo Diesel S10,6.46,17916.05
+2025-12-27,2026-01-06,2026-01-11,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Curitiba,-25.4284,-49.2733,Joinville,-26.3045,-48.8487,106,34.89,Óleo Diesel S500,6.43,40461.98
+2025-04-29,2025-05-05,2025-05-06,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Blumenau,-26.9194,-49.0661,Joinville,-26.3045,-48.8487,71,27.86,Óleo Diesel S10,6.34,12707.09
+2025-04-19,2025-04-23,2025-04-28,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Belém,-1.4558,-48.5039,Ribeirão Preto,-21.1704,-47.8103,2182,634.29,Óleo Diesel S10,6.27,39329.5
+2025-12-27,2025-12-29,2025-12-29,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Blumenau,-26.9194,-49.0661,João Pessoa,-7.1195,-34.845,2658,798.41,Óleo Diesel S10,6.53,42525.62
+2025-08-22,2025-08-29,2025-08-23,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Belo Horizonte,-19.9167,-43.9345,Belém,-1.4558,-48.5039,2102,692.68,Óleo Diesel S10,6.43,44908.2
+2025-11-14,2025-11-17,2025-11-16,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Fortaleza,-3.7319,-38.5267,Uberlândia,-18.9186,-48.2772,1987,642.18,Óleo Diesel S10,6.4,47705.24
+2025-04-05,2025-04-07,2025-04-06,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Cuiabá,-15.6014,-56.0979,João Pessoa,-7.1195,-34.845,2500,799.4,Óleo Diesel S10,6.62,15806.89
+2025-08-31,2025-09-06,2025-09-02,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Uberlândia,-18.9186,-48.2772,Campinas,-22.9099,-47.0626,460,178.34,Óleo Diesel S10,6.59,7339.3
+2025-04-04,2025-04-13,2025-04-15,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Cuiabá,-15.6014,-56.0979,São Paulo,-23.5505,-46.6333,1326,425.65,Óleo Diesel S10,6.42,35182.43
+2025-07-09,2025-07-14,2025-07-15,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Santos,-23.9618,-46.3322,João Pessoa,-7.1195,-34.845,2231,663.6,Óleo Diesel S10,6.53,27357.74
+2025-06-25,2025-06-27,2025-06-26,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Uberlândia,-18.9186,-48.2772,Sorocaba,-23.5015,-47.4526,515,198.9,Óleo Diesel S10,6.54,44193.91
+2025-10-24,2025-10-29,2025-10-30,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,São Paulo,-23.5505,-46.6333,Joinville,-26.3045,-48.8487,378,146.58,Óleo Diesel S10,6.39,44755.22
+2025-12-27,2026-01-05,2025-12-29,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Belo Horizonte,-19.9167,-43.9345,Fortaleza,-3.7319,-38.5267,1884,639.15,Óleo Diesel S10,6.29,47922.69
+2025-03-19,2025-03-23,2025-03-23,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Joinville,-26.3045,-48.8487,Florianópolis,-27.5954,-48.548,146,60.87,Óleo Diesel S10,6.3,19141.2
+2025-07-12,2025-07-13,2025-07-14,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Belém,-1.4558,-48.5039,Goiânia,-16.6869,-49.2648,1687,566.24,Óleo Diesel S10,6.45,34490.0
+2025-04-20,2025-04-26,2025-04-23,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Sorocaba,-23.5015,-47.4526,Ribeirão Preto,-21.1704,-47.8103,261,86.37,Óleo Diesel S10,6.78,1618.88
+2025-08-10,2025-08-11,2025-08-11,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Uberlândia,-18.9186,-48.2772,Ribeirão Preto,-21.1704,-47.8103,254,96.13,Óleo Diesel S10,6.75,48911.22
+2025-03-10,2025-03-13,2025-03-18,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,São Paulo,-23.5505,-46.6333,Uberlândia,-18.9186,-48.2772,540,170.84,Óleo Diesel S10,6.44,28897.92
+2025-06-10,2025-06-12,2025-06-11,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,João Pessoa,-7.1195,-34.845,Belém,-1.4558,-48.5039,1640,496.17,Óleo Diesel S10,6.55,46639.1
+2025-10-10,2025-10-18,2025-10-13,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Salvador,-12.9714,-38.5014,Brasília,-15.7939,-47.8828,1059,376.04,Óleo Diesel S10,6.73,41715.44
+2025-04-03,2025-04-06,2025-04-04,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Curitiba,-25.4284,-49.2733,Joinville,-26.3045,-48.8487,106,40.69,Óleo Diesel S10,6.74,23622.23
+2025-09-08,2025-09-09,2025-09-09,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Santos,-23.9618,-46.3322,Sorocaba,-23.5015,-47.4526,125,50.42,Óleo Diesel S10,6.58,20355.64
+2025-07-24,2025-07-27,2025-07-25,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Belo Horizonte,-19.9167,-43.9345,João Pessoa,-7.1195,-34.845,1723,543.08,Óleo Diesel S10,6.8,41175.66
+2025-03-14,2025-03-23,2025-03-16,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Caxias do Sul,-29.1678,-51.1794,João Pessoa,-7.1195,-34.845,2982,1002.62,Óleo Diesel S500,6.02,21643.9
+2025-09-19,2025-09-25,2025-09-20,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Santos,-23.9618,-46.3322,Brasília,-15.7939,-47.8828,919,293.2,Óleo Diesel S10,6.32,15638.83
+2025-07-22,2025-08-01,2025-08-04,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Belo Horizonte,-19.9167,-43.9345,Blumenau,-26.9194,-49.0661,936,362.98,Óleo Diesel S10,6.25,4816.65
+2025-11-06,2025-11-11,2025-11-10,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,João Pessoa,-7.1195,-34.845,Joinville,-26.3045,-48.8487,2591,776.57,Óleo Diesel S10,6.64,30687.18
+2025-04-08,2025-04-09,2025-04-11,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Campinas,-22.9099,-47.0626,Caxias do Sul,-29.1678,-51.1794,806,294.38,Óleo Diesel S10,6.41,17053.41
+2025-12-19,2025-12-22,2025-12-21,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Ribeirão Preto,-21.1704,-47.8103,Goiânia,-16.6869,-49.2648,519,168.54,Óleo Diesel S10,6.38,41245.5
+2025-04-04,2025-04-06,2025-04-09,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Blumenau,-26.9194,-49.0661,Caxias do Sul,-29.1678,-51.1794,324,138.17,Óleo Diesel S10,6.56,39043.69
+2025-11-05,2025-11-12,2025-11-09,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Sorocaba,-23.5015,-47.4526,Salvador,-12.9714,-38.5014,1500,409.39,Óleo Diesel S10,6.24,9223.32
+2025-10-14,2025-10-17,2025-10-15,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Sorocaba,-23.5015,-47.4526,Belém,-1.4558,-48.5039,2442,802.94,Óleo Diesel S10,6.54,14093.36
+2025-10-11,2025-10-17,2025-10-21,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Goiânia,-16.6869,-49.2648,Brasília,-15.7939,-47.8828,178,64.42,Óleo Diesel S500,6.38,48019.69
+2025-11-30,2025-12-02,2025-12-01,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Salvador,-12.9714,-38.5014,Cuiabá,-15.6014,-56.0979,1920,578.91,Óleo Diesel S10,6.46,9687.8
+2025-04-09,2025-04-17,2025-04-20,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Porto Alegre,-30.0346,-51.2177,Florianópolis,-27.5954,-48.548,375,136.45,Óleo Diesel S10,6.39,38128.09
+2025-04-08,2025-04-13,2025-04-09,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Porto Alegre,-30.0346,-51.2177,São Paulo,-23.5505,-46.6333,851,292.3,Óleo Diesel S10,6.44,23687.38
+2025-04-23,2025-04-28,2025-04-24,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Manaus,-3.119,-60.0217,Brasília,-15.7939,-47.8828,1932,613.55,Óleo Diesel S10,6.44,23490.31
+2026-01-16,2026-01-24,,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,São Paulo,-23.5505,-46.6333,Rio de Janeiro,-22.9068,-43.1729,361,152.47,Óleo Diesel S10,6.35,31448.41
+2025-07-06,2025-07-12,2025-07-07,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Salvador,-12.9714,-38.5014,Natal,-5.7945,-35.211,872,288.72,Óleo Diesel S10,6.42,47748.77
+2025-03-14,2025-03-19,2025-03-17,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Caxias do Sul,-29.1678,-51.1794,Belém,-1.4558,-48.5039,3080,1023.3,Óleo Diesel S10,6.64,46567.37
+2025-06-24,2025-06-28,2025-06-27,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Blumenau,-26.9194,-49.0661,Joinville,-26.3045,-48.8487,71,30.51,Óleo Diesel S10,6.27,39647.37
+2025-06-14,2025-06-23,2025-06-17,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Florianópolis,-27.5954,-48.548,Uberlândia,-18.9186,-48.2772,961,352.48,Óleo Diesel S10,6.33,2209.63
+2025-09-19,2025-09-28,2025-09-30,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Brasília,-15.7939,-47.8828,Florianópolis,-27.5954,-48.548,1309,432.7,Óleo Diesel S10,6.36,39746.44
+2025-05-09,2025-05-15,2025-05-11,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Rio de Janeiro,-22.9068,-43.1729,Fortaleza,-3.7319,-38.5267,2180,644.97,Óleo Diesel S10,6.62,21823.65
+2025-05-15,2025-05-25,2025-05-18,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Curitiba,-25.4284,-49.2733,Goiânia,-16.6869,-49.2648,968,376.16,Óleo Diesel S10,6.47,45198.65
+2025-07-21,2025-07-24,2025-07-25,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Porto Alegre,-30.0346,-51.2177,Brasília,-15.7939,-47.8828,1614,542.19,Óleo Diesel S10,6.32,7391.05
+2025-10-10,2025-10-20,2025-10-25,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Florianópolis,-27.5954,-48.548,Sorocaba,-23.5015,-47.4526,467,180.62,Óleo Diesel S10,6.55,32175.53
+2025-11-01,2025-11-10,2025-11-10,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Belém,-1.4558,-48.5039,Belo Horizonte,-19.9167,-43.9345,2102,645.83,Óleo Diesel S10,6.28,40250.62
+2025-06-23,2025-06-28,2025-06-24,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Rio de Janeiro,-22.9068,-43.1729,Uberlândia,-18.9186,-48.2772,690,237.04,Óleo Diesel S10,6.43,19895.9
+2025-07-23,2025-07-27,2025-07-26,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Joinville,-26.3045,-48.8487,Recife,-8.0476,-34.877,2503,779.06,Óleo Diesel S10,6.4,7979.56
+2025-05-02,2025-05-09,2025-05-07,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Caxias do Sul,-29.1678,-51.1794,Recife,-8.0476,-34.877,2895,914.92,Óleo Diesel S10,6.22,31667.18
+2025-04-05,2025-04-14,2025-04-10,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Uberlândia,-18.9186,-48.2772,Belém,-1.4558,-48.5039,1932,611.75,Óleo Diesel S10,6.46,42185.13
+2025-04-29,2025-05-04,2025-05-01,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Cuiabá,-15.6014,-56.0979,Blumenau,-26.9194,-49.0661,1449,467.23,Óleo Diesel S10,6.79,35829.18
+2025-09-20,2025-09-24,2025-09-27,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Vitória,-20.3155,-40.3128,Natal,-5.7945,-35.211,1699,522.79,Óleo Diesel S10,6.36,26393.77
+2026-01-17,2026-01-19,2026-01-18,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Florianópolis,-27.5954,-48.548,Curitiba,-25.4284,-49.2733,251,102.71,Óleo Diesel S10,6.78,1034.52
+2025-10-03,2025-10-07,2025-10-06,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Uberlândia,-18.9186,-48.2772,Belo Horizonte,-19.9167,-43.9345,469,165.5,Óleo Diesel S10,6.63,29053.95
+2025-10-27,2025-11-01,2025-11-06,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Belém,-1.4558,-48.5039,Rio de Janeiro,-22.9068,-43.1729,2442,752.92,Óleo Diesel S10,6.41,25798.06
+2025-11-22,2025-11-27,2025-11-28,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Vitória,-20.3155,-40.3128,Caxias do Sul,-29.1678,-51.1794,1472,455.96,Óleo Diesel S10,6.36,14621.95
+2025-07-11,2025-07-19,2025-07-16,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Goiânia,-16.6869,-49.2648,Rio de Janeiro,-22.9068,-43.1729,939,350.99,Óleo Diesel S10,6.63,10069.96
+2025-06-16,2025-06-24,2025-06-19,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Ribeirão Preto,-21.1704,-47.8103,Brasília,-15.7939,-47.8828,595,198.74,Óleo Diesel S10,6.28,26326.64
+2025-03-13,2025-03-14,2025-03-14,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Joinville,-26.3045,-48.8487,Brasília,-15.7939,-47.8828,1168,399.36,Óleo Diesel S10,6.55,14969.51
+2025-12-28,2025-12-30,2025-12-29,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Caxias do Sul,-29.1678,-51.1794,Blumenau,-26.9194,-49.0661,324,133.32,Óleo Diesel S10,6.64,24656.9
+2025-08-19,2025-08-23,2025-08-20,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Porto Alegre,-30.0346,-51.2177,Fortaleza,-3.7319,-38.5267,3203,851.91,Óleo Diesel S10,6.35,15320.06
+2025-07-13,2025-07-14,2025-07-14,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Curitiba,-25.4284,-49.2733,Brasília,-15.7939,-47.8828,1076,320.0,Óleo Diesel S10,6.73,45505.88
+2025-11-18,2025-11-20,2025-11-21,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Santos,-23.9618,-46.3322,São Paulo,-23.5505,-46.6333,55,19.37,Óleo Diesel S10,6.27,32226.12
+2025-10-29,2025-11-06,2025-11-03,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Santos,-23.9618,-46.3322,Blumenau,-26.9194,-49.0661,428,183.46,Óleo Diesel S10,6.44,14464.32
+2025-08-27,2025-08-31,2025-08-29,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Joinville,-26.3045,-48.8487,João Pessoa,-7.1195,-34.845,2591,842.77,Óleo Diesel S10,6.71,7949.66
+2025-07-14,2025-07-24,2025-07-17,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,São Paulo,-23.5505,-46.6333,Belém,-1.4558,-48.5039,2453,836.08,Óleo Diesel S10,6.55,13444.01
+2025-10-22,2025-10-25,2025-10-24,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Belo Horizonte,-19.9167,-43.9345,Rio de Janeiro,-22.9068,-43.1729,340,120.31,Óleo Diesel S10,6.74,16729.55
+2025-07-09,2025-07-18,2025-07-15,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Joinville,-26.3045,-48.8487,Caxias do Sul,-29.1678,-51.1794,392,139.86,Óleo Diesel S10,6.6,30022.18
+2026-01-04,2026-01-12,2026-01-14,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Sorocaba,-23.5015,-47.4526,Uberlândia,-18.9186,-48.2772,515,200.33,Óleo Diesel S10,6.4,9017.83
+2025-10-10,2025-10-16,2025-10-14,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Campinas,-22.9099,-47.0626,Uberlândia,-18.9186,-48.2772,460,197.08,Óleo Diesel S10,6.67,21262.28
+2025-04-30,2025-05-08,2025-05-11,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Ribeirão Preto,-21.1704,-47.8103,Manaus,-3.119,-60.0217,2395,735.84,Óleo Diesel S10,6.22,39696.43
+2025-09-19,2025-09-27,2025-09-20,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Blumenau,-26.9194,-49.0661,Brasília,-15.7939,-47.8828,1238,374.66,Óleo Diesel S10,6.71,40576.02
+2026-01-18,2026-01-19,2026-01-19,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Curitiba,-25.4284,-49.2733,Porto Alegre,-30.0346,-51.2177,545,208.28,Óleo Diesel S10,6.57,47974.96
+2025-12-15,2025-12-25,2025-12-18,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Sorocaba,-23.5015,-47.4526,Belo Horizonte,-19.9167,-43.9345,539,212.69,Óleo Diesel S10,6.38,8808.85
+2025-11-06,2025-11-11,2025-11-13,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Joinville,-26.3045,-48.8487,Curitiba,-25.4284,-49.2733,106,41.48,Óleo Diesel S10,6.41,12292.68
+2025-08-20,2025-08-27,2025-08-28,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Salvador,-12.9714,-38.5014,Ribeirão Preto,-21.1704,-47.8103,1343,386.84,Óleo Diesel S10,6.55,41201.63
+2025-04-24,2025-05-01,2025-04-30,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Uberlândia,-18.9186,-48.2772,Manaus,-3.119,-60.0217,2166,663.39,Óleo Diesel S10,6.47,47264.28
+2025-11-23,2025-12-02,2025-11-24,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Natal,-5.7945,-35.211,Belém,-1.4558,-48.5039,1552,467.05,Óleo Diesel S10,6.36,16521.47
+2025-04-21,2025-04-23,2025-04-23,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Campinas,-22.9099,-47.0626,Blumenau,-26.9194,-49.0661,488,171.13,Óleo Diesel S10,6.54,36064.69
+2025-06-07,2025-06-12,2025-06-15,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Campinas,-22.9099,-47.0626,Santos,-23.9618,-46.3322,138,47.82,Óleo Diesel S10,6.6,16900.75
+2025-12-08,2025-12-10,2025-12-10,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Caxias do Sul,-29.1678,-51.1794,Rio de Janeiro,-22.9068,-43.1729,1059,327.69,Óleo Diesel S10,6.62,12476.57
+2025-12-13,2025-12-14,2025-12-14,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,São Paulo,-23.5505,-46.6333,Salvador,-12.9714,-38.5014,1452,422.19,Óleo Diesel S10,6.28,28997.54
+2025-09-13,2025-09-17,2025-09-16,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Vitória,-20.3155,-40.3128,Belo Horizonte,-19.9167,-43.9345,381,151.81,Óleo Diesel S10,6.44,24502.86
+2025-03-03,2025-03-06,2025-03-04,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Curitiba,-25.4284,-49.2733,Goiânia,-16.6869,-49.2648,968,342.71,Óleo Diesel S10,6.74,24765.3
+2026-01-12,2026-01-21,2026-01-17,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Salvador,-12.9714,-38.5014,Blumenau,-26.9194,-49.0661,1897,509.9,Óleo Diesel S10,6.34,10371.27
+2025-05-08,2025-05-12,2025-05-09,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Sorocaba,-23.5015,-47.4526,Salvador,-12.9714,-38.5014,1500,461.73,Óleo Diesel S10,6.25,25270.31
+2025-08-10,2025-08-15,2025-08-14,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Belo Horizonte,-19.9167,-43.9345,Joinville,-26.3045,-48.8487,868,347.97,Óleo Diesel S10,6.65,19658.22
+2025-05-06,2025-05-10,2025-05-09,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Campinas,-22.9099,-47.0626,Blumenau,-26.9194,-49.0661,488,203.22,Óleo Diesel S10,6.64,4865.29
+2025-08-10,2025-08-15,2025-08-14,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Belo Horizonte,-19.9167,-43.9345,Joinville,-26.3045,-48.8487,868,333.11,Óleo Diesel S10,6.57,43225.31
+2025-09-25,2025-10-03,2025-10-02,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Ribeirão Preto,-21.1704,-47.8103,Santos,-23.9618,-46.3322,344,148.88,Óleo Diesel S10,6.52,14797.44
+2025-11-11,2025-11-20,2025-11-18,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Brasília,-15.7939,-47.8828,Santos,-23.9618,-46.3322,919,302.35,Óleo Diesel S500,6.0,6699.84
+2025-03-18,2025-03-19,2025-03-19,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Rio de Janeiro,-22.9068,-43.1729,Recife,-8.0476,-34.877,1868,562.15,Óleo Diesel S10,6.53,13616.56
+2025-08-28,2025-09-06,2025-09-08,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Sorocaba,-23.5015,-47.4526,Belo Horizonte,-19.9167,-43.9345,539,205.29,Óleo Diesel S10,6.5,5950.99
+2025-11-04,2025-11-14,2025-11-08,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Santos,-23.9618,-46.3322,Goiânia,-16.6869,-49.2648,862,287.5,Óleo Diesel S10,6.32,16375.77
+2025-03-17,2025-03-25,2025-03-20,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Goiânia,-16.6869,-49.2648,Belém,-1.4558,-48.5039,1687,488.33,Óleo Diesel S10,6.5,11911.3
+2025-03-04,2025-03-09,2025-03-07,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Natal,-5.7945,-35.211,Ribeirão Preto,-21.1704,-47.8103,2177,730.09,Óleo Diesel S10,6.46,33401.23
+2025-12-24,2025-12-29,2025-12-31,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Natal,-5.7945,-35.211,Belém,-1.4558,-48.5039,1552,478.9,Óleo Diesel S10,6.31,42686.4
+2026-01-11,2026-01-17,2026-01-17,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Brasília,-15.7939,-47.8828,Campinas,-22.9099,-47.0626,792,266.07,Óleo Diesel S10,6.31,31403.88
+2025-09-01,2025-09-11,2025-09-04,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Joinville,-26.3045,-48.8487,Belo Horizonte,-19.9167,-43.9345,868,282.27,Óleo Diesel S10,6.41,17217.97
+2025-03-17,2025-03-25,2025-03-29,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Santos,-23.9618,-46.3322,Porto Alegre,-30.0346,-51.2177,829,269.58,Óleo Diesel S500,6.32,23655.93
+2026-01-19,2026-01-29,,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Salvador,-12.9714,-38.5014,Belo Horizonte,-19.9167,-43.9345,963,356.56,Óleo Diesel S10,6.38,35735.29
+2025-04-08,2025-04-10,2025-04-10,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,João Pessoa,-7.1195,-34.845,Recife,-8.0476,-34.877,103,40.98,Óleo Diesel S10,6.47,24675.89
+2025-08-27,2025-09-02,2025-09-04,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Rio de Janeiro,-22.9068,-43.1729,João Pessoa,-7.1195,-34.845,1962,628.15,Óleo Diesel S10,6.3,4361.53
+2025-03-28,2025-03-31,2025-03-29,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Joinville,-26.3045,-48.8487,Belém,-1.4558,-48.5039,2750,819.2,Óleo Diesel S10,6.5,46181.18
+2025-07-06,2025-07-11,2025-07-14,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Vitória,-20.3155,-40.3128,João Pessoa,-7.1195,-34.845,1575,433.31,Óleo Diesel S10,6.73,28379.98
+2025-07-04,2025-07-13,2025-07-13,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Ribeirão Preto,-21.1704,-47.8103,Fortaleza,-3.7319,-38.5267,2175,659.49,Óleo Diesel S10,6.66,48998.36
+2025-08-21,2025-08-22,2025-08-27,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Rio de Janeiro,-22.9068,-43.1729,João Pessoa,-7.1195,-34.845,1962,552.31,Óleo Diesel S10,6.32,9412.74
+2026-01-14,2026-01-16,2026-01-15,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Vitória,-20.3155,-40.3128,Caxias do Sul,-29.1678,-51.1794,1472,396.35,Óleo Diesel S10,6.47,40076.14
+2025-08-04,2025-08-14,2025-08-09,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Blumenau,-26.9194,-49.0661,São Paulo,-23.5505,-46.6333,446,154.9,Óleo Diesel S10,6.25,34651.01
+2025-03-01,2025-03-05,2025-03-03,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Fortaleza,-3.7319,-38.5267,Belo Horizonte,-19.9167,-43.9345,1884,557.55,Óleo Diesel S10,6.7,32133.71
+2025-03-18,2025-03-25,2025-03-20,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Campinas,-22.9099,-47.0626,Brasília,-15.7939,-47.8828,792,283.78,Óleo Diesel S500,6.26,17267.2
+2025-07-10,2025-07-11,2025-07-13,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Natal,-5.7945,-35.211,Porto Alegre,-30.0346,-51.2177,3165,963.28,Óleo Diesel S10,6.24,24938.95
+2025-07-17,2025-07-20,2025-07-22,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Rio de Janeiro,-22.9068,-43.1729,Vitória,-20.3155,-40.3128,412,148.68,Óleo Diesel S10,6.77,17328.03
+2025-06-14,2025-06-20,2025-06-25,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Brasília,-15.7939,-47.8828,Campinas,-22.9099,-47.0626,792,292.73,Óleo Diesel S10,6.56,29940.62
+2025-07-19,2025-07-21,2025-07-25,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Rio de Janeiro,-22.9068,-43.1729,Caxias do Sul,-29.1678,-51.1794,1059,341.23,Óleo Diesel S10,6.38,21245.6
+2026-01-11,2026-01-14,2026-01-12,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Caxias do Sul,-29.1678,-51.1794,Ribeirão Preto,-21.1704,-47.8103,949,298.8,Óleo Diesel S10,6.65,21350.94
+2025-12-22,2025-12-25,2025-12-25,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Vitória,-20.3155,-40.3128,Santos,-23.9618,-46.3322,741,273.73,Óleo Diesel S10,6.22,4175.46
+2025-11-23,2025-11-28,2025-11-25,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Salvador,-12.9714,-38.5014,Vitória,-20.3155,-40.3128,835,265.16,Óleo Diesel S10,6.37,26621.3
+2025-10-18,2025-10-28,2025-10-26,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Porto Alegre,-30.0346,-51.2177,Fortaleza,-3.7319,-38.5267,3203,916.79,Óleo Diesel S10,6.72,31697.13
+2025-06-06,2025-06-08,2025-06-07,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Curitiba,-25.4284,-49.2733,Recife,-8.0476,-34.877,2456,663.59,Óleo Diesel S10,6.44,44690.47
+2025-08-09,2025-08-16,2025-08-18,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Manaus,-3.119,-60.0217,Blumenau,-26.9194,-49.0661,2881,854.36,Óleo Diesel S10,6.35,17622.98
+2025-06-18,2025-06-28,2025-06-23,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Joinville,-26.3045,-48.8487,Blumenau,-26.9194,-49.0661,71,28.71,Óleo Diesel S10,6.52,13575.3
+2025-12-09,2025-12-16,2025-12-16,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Belém,-1.4558,-48.5039,Brasília,-15.7939,-47.8828,1587,446.82,Óleo Diesel S10,6.24,4962.24
+2025-03-11,2025-03-18,2025-03-23,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Cuiabá,-15.6014,-56.0979,Brasília,-15.7939,-47.8828,881,319.64,Óleo Diesel S500,6.41,44791.07
+2025-07-01,2025-07-09,2025-07-02,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,São Paulo,-23.5505,-46.6333,Sorocaba,-23.5015,-47.4526,84,32.56,Óleo Diesel S10,6.47,38679.26
+2025-08-21,2025-08-28,2025-09-01,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Blumenau,-26.9194,-49.0661,Sorocaba,-23.5015,-47.4526,412,173.78,Óleo Diesel S10,6.21,21821.27
+2025-10-26,2025-10-28,2025-10-27,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Campinas,-22.9099,-47.0626,Curitiba,-25.4284,-49.2733,358,143.05,Óleo Diesel S10,6.4,15132.67
+2025-07-29,2025-08-05,2025-08-08,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Florianópolis,-27.5954,-48.548,Cuiabá,-15.6014,-56.0979,1540,497.91,Óleo Diesel S10,6.59,2819.13
+2025-10-28,2025-10-31,2025-10-30,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Salvador,-12.9714,-38.5014,Santos,-23.9618,-46.3322,1470,493.4,Óleo Diesel S10,6.38,13674.26
+2025-07-21,2025-07-24,2025-07-28,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Santos,-23.9618,-46.3322,Uberlândia,-18.9186,-48.2772,594,212.24,Óleo Diesel S10,6.3,8300.94
+2025-12-08,2025-12-18,2025-12-10,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Florianópolis,-27.5954,-48.548,João Pessoa,-7.1195,-34.845,2688,797.12,Óleo Diesel S500,6.03,2667.92
+2025-10-24,2025-10-31,2025-11-05,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Joinville,-26.3045,-48.8487,Sorocaba,-23.5015,-47.4526,341,140.18,Óleo Diesel S10,6.45,20973.87
+2025-03-06,2025-03-14,2025-03-18,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Goiânia,-16.6869,-49.2648,Fortaleza,-3.7319,-38.5267,1852,650.18,Óleo Diesel S10,6.31,44938.07
+2025-10-15,2025-10-21,2025-10-25,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Rio de Janeiro,-22.9068,-43.1729,Brasília,-15.7939,-47.8828,930,336.32,Óleo Diesel S10,6.4,17769.55
+2025-09-21,2025-09-30,2025-09-25,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Recife,-8.0476,-34.877,Curitiba,-25.4284,-49.2733,2456,673.2,Óleo Diesel S500,6.59,33977.5
+2025-08-11,2025-08-17,2025-08-15,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Recife,-8.0476,-34.877,Caxias do Sul,-29.1678,-51.1794,2895,1006.15,Óleo Diesel S10,6.78,12001.38
+2025-11-22,2025-12-01,2025-11-30,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,João Pessoa,-7.1195,-34.845,Brasília,-15.7939,-47.8828,1715,556.53,Óleo Diesel S10,6.39,14283.91
+2025-09-29,2025-09-30,2025-09-30,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Rio de Janeiro,-22.9068,-43.1729,São Paulo,-23.5505,-46.6333,361,144.78,Óleo Diesel S10,6.73,31260.67
+2025-09-07,2025-09-13,2025-09-14,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Caxias do Sul,-29.1678,-51.1794,Belém,-1.4558,-48.5039,3080,962.32,Óleo Diesel S10,6.69,9163.28
+2025-09-13,2025-09-16,2025-09-19,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Belo Horizonte,-19.9167,-43.9345,Curitiba,-25.4284,-49.2733,820,309.35,Óleo Diesel S10,6.39,13602.06
+2025-07-10,2025-07-16,2025-07-13,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Recife,-8.0476,-34.877,Belo Horizonte,-19.9167,-43.9345,1636,508.99,Óleo Diesel S10,6.23,25500.3
+2025-06-20,2025-06-26,2025-06-26,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Uberlândia,-18.9186,-48.2772,Salvador,-12.9714,-38.5014,1236,430.14,Óleo Diesel S10,6.2,49745.82
+2025-07-13,2025-07-20,2025-07-16,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Porto Alegre,-30.0346,-51.2177,Salvador,-12.9714,-38.5014,2299,642.83,Óleo Diesel S10,6.4,18453.54
+2025-09-19,2025-09-21,2025-09-21,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Blumenau,-26.9194,-49.0661,Rio de Janeiro,-22.9068,-43.1729,743,276.64,Óleo Diesel S10,6.55,5973.56
+2025-09-04,2025-09-13,2025-09-15,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Campinas,-22.9099,-47.0626,Goiânia,-16.6869,-49.2648,726,239.52,Óleo Diesel S500,6.5,7461.86
+2025-03-06,2025-03-13,2025-03-09,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Caxias do Sul,-29.1678,-51.1794,Joinville,-26.3045,-48.8487,392,146.11,Óleo Diesel S10,6.3,17075.6
+2025-05-04,2025-05-09,2025-05-11,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Ribeirão Preto,-21.1704,-47.8103,Belo Horizonte,-19.9167,-43.9345,427,155.87,Óleo Diesel S10,6.24,23424.02
+2025-11-09,2025-11-17,2025-11-11,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Uberlândia,-18.9186,-48.2772,Natal,-5.7945,-35.211,2029,678.38,Óleo Diesel S10,6.79,7599.08
+2025-06-24,2025-06-29,2025-06-30,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Caxias do Sul,-29.1678,-51.1794,Natal,-5.7945,-35.211,3085,900.28,Óleo Diesel S10,6.5,37208.92
+2025-10-21,2025-10-29,2025-10-27,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Goiânia,-16.6869,-49.2648,Porto Alegre,-30.0346,-51.2177,1492,468.07,Óleo Diesel S500,6.54,46911.3
+2025-11-21,2025-11-27,2025-11-27,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Manaus,-3.119,-60.0217,Natal,-5.7945,-35.211,2769,834.67,Óleo Diesel S500,6.02,40127.88
+2025-10-25,2025-11-01,2025-10-28,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Cuiabá,-15.6014,-56.0979,Fortaleza,-3.7319,-38.5267,2330,781.58,Óleo Diesel S10,6.47,30614.45
+2025-07-21,2025-07-28,2025-07-22,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Recife,-8.0476,-34.877,Salvador,-12.9714,-38.5014,674,260.74,Óleo Diesel S10,6.62,20915.77
+2025-04-26,2025-05-04,2025-04-30,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Manaus,-3.119,-60.0217,Joinville,-26.3045,-48.8487,2830,859.58,Óleo Diesel S10,6.24,42066.19
+2025-10-04,2025-10-09,2025-10-05,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Cuiabá,-15.6014,-56.0979,Belo Horizonte,-19.9167,-43.9345,1375,374.95,Óleo Diesel S10,6.4,15357.44
+2025-11-12,2025-11-16,2025-11-16,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Sorocaba,-23.5015,-47.4526,Cuiabá,-15.6014,-56.0979,1259,369.91,Óleo Diesel S10,6.73,31651.88
+2025-07-19,2025-07-23,2025-07-20,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Campinas,-22.9099,-47.0626,Porto Alegre,-30.0346,-51.2177,891,273.03,Óleo Diesel S10,6.4,7920.12
+2025-03-30,2025-04-03,2025-04-02,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Goiânia,-16.6869,-49.2648,Caxias do Sul,-29.1678,-51.1794,1396,410.83,Óleo Diesel S10,6.63,21598.28
+2025-12-06,2025-12-13,2025-12-09,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Curitiba,-25.4284,-49.2733,Salvador,-12.9714,-38.5014,1783,505.84,Óleo Diesel S10,6.51,38336.31
+2026-01-06,2026-01-13,2026-01-18,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Joinville,-26.3045,-48.8487,Curitiba,-25.4284,-49.2733,106,42.58,Óleo Diesel S10,6.75,48779.46
+2025-11-27,2025-12-06,2025-11-28,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Curitiba,-25.4284,-49.2733,Recife,-8.0476,-34.877,2456,719.1,Óleo Diesel S500,6.08,37820.41
+2026-01-05,2026-01-09,2026-01-08,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Uberlândia,-18.9186,-48.2772,Rio de Janeiro,-22.9068,-43.1729,690,243.28,Óleo Diesel S10,6.6,37674.85
+2025-06-24,2025-06-29,2025-06-29,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Belém,-1.4558,-48.5039,Goiânia,-16.6869,-49.2648,1687,565.64,Óleo Diesel S10,6.29,22217.7
+2025-11-15,2025-11-20,2025-11-22,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Belém,-1.4558,-48.5039,Porto Alegre,-30.0346,-51.2177,3176,887.32,Óleo Diesel S10,6.71,11323.77
+2025-06-30,2025-07-06,2025-07-04,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Natal,-5.7945,-35.211,Fortaleza,-3.7319,-38.5267,433,191.91,Óleo Diesel S10,6.68,12789.64
+2025-04-28,2025-04-29,2025-04-30,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Porto Alegre,-30.0346,-51.2177,Caxias do Sul,-29.1678,-51.1794,96,36.83,Óleo Diesel S10,6.66,32518.75
+2025-06-17,2025-06-21,2025-06-25,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Santos,-23.9618,-46.3322,Belo Horizonte,-19.9167,-43.9345,512,183.52,Óleo Diesel S10,6.48,7365.52
+2025-12-14,2025-12-18,2025-12-17,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Brasília,-15.7939,-47.8828,Blumenau,-26.9194,-49.0661,1238,369.01,Óleo Diesel S10,6.21,27299.71
+2025-08-10,2025-08-20,2025-08-15,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Brasília,-15.7939,-47.8828,Vitória,-20.3155,-40.3128,945,301.71,Óleo Diesel S10,6.65,27622.72
+2025-12-06,2025-12-07,2025-12-07,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Belo Horizonte,-19.9167,-43.9345,Sorocaba,-23.5015,-47.4526,539,195.58,Óleo Diesel S10,6.37,22786.53
+2025-12-19,2025-12-25,2025-12-23,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Manaus,-3.119,-60.0217,Curitiba,-25.4284,-49.2733,2724,824.59,Óleo Diesel S10,6.57,18060.88
+2025-12-29,2026-01-07,2026-01-05,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Goiânia,-16.6869,-49.2648,Campinas,-22.9099,-47.0626,726,273.61,Óleo Diesel S10,6.72,49162.41
+2025-08-03,2025-08-12,2025-08-07,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Joinville,-26.3045,-48.8487,Manaus,-3.119,-60.0217,2830,795.05,Óleo Diesel S10,6.78,5976.6
+2025-12-04,2025-12-08,2025-12-08,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Recife,-8.0476,-34.877,São Paulo,-23.5505,-46.6333,2125,595.62,Óleo Diesel S10,6.25,8768.74
+2025-07-03,2025-07-12,2025-07-10,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Vitória,-20.3155,-40.3128,Curitiba,-25.4284,-49.2733,1079,334.1,Óleo Diesel S10,6.73,28646.16
+2025-12-04,2025-12-10,2025-12-05,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Belo Horizonte,-19.9167,-43.9345,Caxias do Sul,-29.1678,-51.1794,1260,428.96,Óleo Diesel S10,6.61,10070.08
+2025-12-18,2025-12-27,2025-12-29,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Goiânia,-16.6869,-49.2648,Caxias do Sul,-29.1678,-51.1794,1396,414.72,Óleo Diesel S10,6.32,19026.15
+2025-04-22,2025-04-27,2025-04-28,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Cuiabá,-15.6014,-56.0979,Belo Horizonte,-19.9167,-43.9345,1375,427.96,Óleo Diesel S10,6.42,14247.79
+2025-03-06,2025-03-13,2025-03-10,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Santos,-23.9618,-46.3322,São Paulo,-23.5505,-46.6333,55,22.78,Óleo Diesel S10,6.51,29517.23
+2026-01-04,2026-01-08,2026-01-12,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Rio de Janeiro,-22.9068,-43.1729,Curitiba,-25.4284,-49.2733,680,222.99,Óleo Diesel S10,6.48,27079.0
+2025-04-16,2025-04-17,2025-04-17,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Brasília,-15.7939,-47.8828,Cuiabá,-15.6014,-56.0979,881,291.14,Óleo Diesel S10,6.51,31202.92
+2025-11-07,2025-11-11,2025-11-09,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Goiânia,-16.6869,-49.2648,São Paulo,-23.5505,-46.6333,808,295.21,Óleo Diesel S10,6.53,42736.97
+2025-12-15,2025-12-21,2025-12-16,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Santos,-23.9618,-46.3322,Manaus,-3.119,-60.0217,2736,839.04,Óleo Diesel S10,6.38,23797.3
+2025-06-17,2025-06-18,2025-06-20,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Uberlândia,-18.9186,-48.2772,Campinas,-22.9099,-47.0626,460,195.49,Óleo Diesel S10,6.65,36179.8
+2025-12-01,2025-12-04,2025-12-09,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Joinville,-26.3045,-48.8487,Caxias do Sul,-29.1678,-51.1794,392,174.74,Óleo Diesel S10,6.66,6040.74
+2025-12-14,2025-12-18,2025-12-23,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Goiânia,-16.6869,-49.2648,Santos,-23.9618,-46.3322,862,273.11,Óleo Diesel S10,6.37,44833.15
+2025-12-08,2025-12-17,2025-12-18,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Ribeirão Preto,-21.1704,-47.8103,Brasília,-15.7939,-47.8828,595,194.79,Óleo Diesel S10,6.37,2979.91
+2025-06-09,2025-06-15,2025-06-12,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Uberlândia,-18.9186,-48.2772,Salvador,-12.9714,-38.5014,1236,343.42,Óleo Diesel S10,6.33,45911.95
+2025-05-04,2025-05-09,2025-05-09,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Uberlândia,-18.9186,-48.2772,Goiânia,-16.6869,-49.2648,268,97.59,Óleo Diesel S10,6.2,19889.37
+2025-08-19,2025-08-26,2025-08-22,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Cuiabá,-15.6014,-56.0979,Manaus,-3.119,-60.0217,1446,502.87,Óleo Diesel S10,6.66,8535.14
+2025-12-21,2025-12-25,2025-12-22,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Campinas,-22.9099,-47.0626,Vitória,-20.3155,-40.3128,755,298.58,Óleo Diesel S10,6.65,22377.99
+2025-06-16,2025-06-23,2025-06-26,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Sorocaba,-23.5015,-47.4526,Rio de Janeiro,-22.9068,-43.1729,443,182.72,Óleo Diesel S500,6.36,21614.87
+2025-03-22,2025-03-27,2025-03-28,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Vitória,-20.3155,-40.3128,João Pessoa,-7.1195,-34.845,1575,440.38,Óleo Diesel S10,6.45,17535.05
+2025-09-18,2025-09-25,2025-09-21,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Florianópolis,-27.5954,-48.548,Sorocaba,-23.5015,-47.4526,467,165.03,Óleo Diesel S10,6.29,4362.8
+2025-05-29,2025-06-07,2025-06-11,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Campinas,-22.9099,-47.0626,Natal,-5.7945,-35.211,2282,648.12,Óleo Diesel S10,6.53,45225.02
+2025-12-07,2025-12-09,2025-12-13,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Santos,-23.9618,-46.3322,Belém,-1.4558,-48.5039,2501,786.59,Óleo Diesel S500,6.43,36596.93
+2026-01-11,2026-01-17,2026-01-16,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Blumenau,-26.9194,-49.0661,Uberlândia,-18.9186,-48.2772,890,324.1,Óleo Diesel S10,6.34,33326.73
+2025-06-01,2025-06-09,2025-06-14,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Ribeirão Preto,-21.1704,-47.8103,São Paulo,-23.5505,-46.6333,290,117.05,Óleo Diesel S10,6.22,28362.12
+2025-07-12,2025-07-14,2025-07-18,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Santos,-23.9618,-46.3322,Belo Horizonte,-19.9167,-43.9345,512,204.08,Óleo Diesel S10,6.4,48896.97
+2025-11-20,2025-11-28,2025-11-22,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Curitiba,-25.4284,-49.2733,Uberlândia,-18.9186,-48.2772,728,259.65,Óleo Diesel S500,6.55,2309.67
+2026-01-03,2026-01-13,2026-01-05,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Porto Alegre,-30.0346,-51.2177,Curitiba,-25.4284,-49.2733,545,182.06,Óleo Diesel S10,6.52,37055.03
+2025-10-07,2025-10-16,2025-10-09,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Recife,-8.0476,-34.877,Rio de Janeiro,-22.9068,-43.1729,1868,579.75,Óleo Diesel S10,6.39,35018.81
+2025-05-10,2025-05-11,2025-05-11,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Caxias do Sul,-29.1678,-51.1794,Joinville,-26.3045,-48.8487,392,141.19,Óleo Diesel S10,6.25,26897.64
+2025-10-03,2025-10-13,2025-10-05,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Vitória,-20.3155,-40.3128,Caxias do Sul,-29.1678,-51.1794,1472,488.91,Óleo Diesel S10,6.79,40012.03
+2026-01-17,2026-01-24,,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Vitória,-20.3155,-40.3128,Ribeirão Preto,-21.1704,-47.8103,786,288.56,Óleo Diesel S10,6.61,11498.21
+2026-01-09,2026-01-16,2026-01-13,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Recife,-8.0476,-34.877,Fortaleza,-3.7319,-38.5267,625,249.08,Óleo Diesel S10,6.61,42028.95
+2025-12-06,2025-12-12,2025-12-14,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Santos,-23.9618,-46.3322,Blumenau,-26.9194,-49.0661,428,176.2,Óleo Diesel S10,6.25,2691.0
+2025-07-17,2025-07-24,2025-07-22,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Brasília,-15.7939,-47.8828,Manaus,-3.119,-60.0217,1932,627.74,Óleo Diesel S10,6.77,15164.13
+2025-04-03,2025-04-09,2025-04-04,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Cuiabá,-15.6014,-56.0979,Brasília,-15.7939,-47.8828,881,312.49,Óleo Diesel S10,6.66,19392.47
+2025-09-26,2025-10-05,2025-10-02,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Campinas,-22.9099,-47.0626,Recife,-8.0476,-34.877,2098,587.33,Óleo Diesel S10,6.34,15962.97
+2025-10-05,2025-10-08,2025-10-10,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Curitiba,-25.4284,-49.2733,Joinville,-26.3045,-48.8487,106,46.16,Óleo Diesel S10,6.55,19305.26
+2025-08-18,2025-08-19,2025-08-19,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Recife,-8.0476,-34.877,Goiânia,-16.6869,-49.2648,1832,526.04,Óleo Diesel S10,6.34,37932.37
+2025-08-24,2025-08-30,2025-08-27,Theo da Rosa,Scania P 410,Rodoviário,ZJE-8C04,Manaus,-3.119,-60.0217,Porto Alegre,-30.0346,-51.2177,3120,1011.46,Óleo Diesel S10,6.22,29828.07
+2025-05-17,2025-05-19,2025-05-18,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,João Pessoa,-7.1195,-34.845,Porto Alegre,-30.0346,-51.2177,3060,977.4,Óleo Diesel S10,6.69,30731.1
+2025-11-10,2025-11-19,2025-11-14,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Belo Horizonte,-19.9167,-43.9345,Recife,-8.0476,-34.877,1636,457.19,Óleo Diesel S10,6.71,33511.93
+2025-06-01,2025-06-03,2025-06-02,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Manaus,-3.119,-60.0217,Ribeirão Preto,-21.1704,-47.8103,2395,729.75,Óleo Diesel S10,6.31,1220.48
+2025-09-03,2025-09-04,2025-09-09,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Recife,-8.0476,-34.877,Ribeirão Preto,-21.1704,-47.8103,2010,695.37,Óleo Diesel S10,6.53,22761.81
+2025-06-21,2025-06-23,2025-06-22,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Recife,-8.0476,-34.877,Florianópolis,-27.5954,-48.548,2599,862.42,Óleo Diesel S10,6.71,5017.43
+2025-04-04,2025-04-12,2025-04-12,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Vitória,-20.3155,-40.3128,Salvador,-12.9714,-38.5014,835,265.14,Óleo Diesel S500,6.07,18742.73
+2025-07-30,2025-07-31,2025-07-31,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Natal,-5.7945,-35.211,Goiânia,-16.6869,-49.2648,1949,656.99,Óleo Diesel S10,6.57,28082.58
+2025-07-15,2025-07-16,2025-07-17,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,São Paulo,-23.5505,-46.6333,Salvador,-12.9714,-38.5014,1452,417.19,Óleo Diesel S10,6.22,30251.0
+2025-06-10,2025-06-18,2025-06-18,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Ribeirão Preto,-21.1704,-47.8103,Campinas,-22.9099,-47.0626,208,86.57,Óleo Diesel S10,6.76,24767.03
+2025-03-30,2025-04-01,2025-03-31,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Cuiabá,-15.6014,-56.0979,Belo Horizonte,-19.9167,-43.9345,1375,389.87,Óleo Diesel S10,6.65,43820.16
+2025-11-08,2025-11-09,2025-11-09,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Natal,-5.7945,-35.211,Manaus,-3.119,-60.0217,2769,809.41,Óleo Diesel S10,6.4,33163.12
+2025-05-21,2025-05-30,2025-05-22,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Porto Alegre,-30.0346,-51.2177,Natal,-5.7945,-35.211,3165,1011.26,Óleo Diesel S10,6.24,30575.95
+2025-09-30,2025-10-10,2025-10-08,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Curitiba,-25.4284,-49.2733,Uberlândia,-18.9186,-48.2772,728,229.45,Óleo Diesel S10,6.22,27955.46
+2026-01-07,2026-01-14,2026-01-15,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,João Pessoa,-7.1195,-34.845,São Paulo,-23.5505,-46.6333,2212,702.3,Óleo Diesel S10,6.79,1761.55
+2025-10-10,2025-10-11,2025-10-11,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Natal,-5.7945,-35.211,São Paulo,-23.5505,-46.6333,2315,700.79,Óleo Diesel S10,6.47,31242.44
+2025-07-16,2025-07-23,2025-07-17,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Ribeirão Preto,-21.1704,-47.8103,Florianópolis,-27.5954,-48.548,716,243.7,Óleo Diesel S10,6.25,20408.23
+2025-08-06,2025-08-16,2025-08-16,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Goiânia,-16.6869,-49.2648,Manaus,-3.119,-60.0217,1907,551.25,Óleo Diesel S10,6.63,42580.07
+2025-11-27,2025-11-30,2025-11-29,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Cuiabá,-15.6014,-56.0979,Curitiba,-25.4284,-49.2733,1299,440.3,Óleo Diesel S500,6.29,27849.31
+2025-08-14,2025-08-16,2025-08-16,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Ribeirão Preto,-21.1704,-47.8103,Curitiba,-25.4284,-49.2733,495,196.44,Óleo Diesel S10,6.43,34557.69
+2025-10-12,2025-10-17,2025-10-14,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Porto Alegre,-30.0346,-51.2177,Natal,-5.7945,-35.211,3165,917.93,Óleo Diesel S10,6.35,49135.11
+2025-04-26,2025-05-02,2025-05-01,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Porto Alegre,-30.0346,-51.2177,Fortaleza,-3.7319,-38.5267,3203,910.5,Óleo Diesel S10,6.36,27143.31
+2025-05-07,2025-05-16,2025-05-12,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Joinville,-26.3045,-48.8487,Caxias do Sul,-29.1678,-51.1794,392,161.39,Óleo Diesel S10,6.37,48150.55
+2025-07-07,2025-07-13,2025-07-10,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Belo Horizonte,-19.9167,-43.9345,Joinville,-26.3045,-48.8487,868,310.21,Óleo Diesel S10,6.78,43077.27
+2025-08-06,2025-08-16,2025-08-14,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,São Paulo,-23.5505,-46.6333,Rio de Janeiro,-22.9068,-43.1729,361,149.51,Óleo Diesel S10,6.37,28745.77
+2025-11-28,2025-11-30,2025-12-03,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Manaus,-3.119,-60.0217,Rio de Janeiro,-22.9068,-43.1729,2845,982.49,Óleo Diesel S10,6.52,23663.63
+2025-11-02,2025-11-11,2025-11-05,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Sorocaba,-23.5015,-47.4526,Joinville,-26.3045,-48.8487,341,132.27,Óleo Diesel S10,6.45,32917.47
+2025-04-04,2025-04-07,2025-04-06,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Belo Horizonte,-19.9167,-43.9345,Ribeirão Preto,-21.1704,-47.8103,427,178.5,Óleo Diesel S500,6.21,22451.99
+2025-12-05,2025-12-14,2025-12-17,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Vitória,-20.3155,-40.3128,Joinville,-26.3045,-48.8487,1096,364.52,Óleo Diesel S10,6.29,29710.7
+2025-12-27,2026-01-05,2026-01-04,Heloisa Vargas,Scania R 410,Aéreo,CMX-9Q91,Joinville,-26.3045,-48.8487,Campinas,-22.9099,-47.0626,417,167.58,Óleo Diesel S10,6.21,36082.54
+2025-04-08,2025-04-10,2025-04-15,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Joinville,-26.3045,-48.8487,Fortaleza,-3.7319,-38.5267,2730,840.77,Óleo Diesel S10,6.55,17702.44
+2025-06-26,2025-07-04,2025-07-01,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Natal,-5.7945,-35.211,Porto Alegre,-30.0346,-51.2177,3165,910.66,Óleo Diesel S10,6.54,18119.45
+2025-08-21,2025-08-23,2025-08-23,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Ribeirão Preto,-21.1704,-47.8103,Campinas,-22.9099,-47.0626,208,80.64,Óleo Diesel S10,6.72,32484.75
+2025-11-02,2025-11-11,2025-11-15,Emilly Porto,Mercedes Axor,Aéreo,QOA-7T81,Blumenau,-26.9194,-49.0661,São Paulo,-23.5505,-46.6333,446,167.95,Óleo Diesel S10,6.61,47375.77
+2025-06-25,2025-06-28,2025-06-28,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Uberlândia,-18.9186,-48.2772,Belém,-1.4558,-48.5039,1932,604.63,Óleo Diesel S10,6.34,10070.05
+2025-05-22,2025-05-25,2025-05-25,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Campinas,-22.9099,-47.0626,Florianópolis,-27.5954,-48.548,540,210.14,Óleo Diesel S10,6.5,47222.55
+2025-10-23,2025-10-24,2025-10-24,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Salvador,-12.9714,-38.5014,Uberlândia,-18.9186,-48.2772,1236,357.13,Óleo Diesel S10,6.3,25679.07
+2025-04-14,2025-04-17,2025-04-21,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Campinas,-22.9099,-47.0626,Florianópolis,-27.5954,-48.548,540,192.57,Óleo Diesel S10,6.62,9664.48
+2025-04-05,2025-04-13,2025-04-14,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Uberlândia,-18.9186,-48.2772,Joinville,-26.3045,-48.8487,820,325.69,Óleo Diesel S10,6.77,19193.24
+2025-06-24,2025-07-01,2025-06-25,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Cuiabá,-15.6014,-56.0979,Manaus,-3.119,-60.0217,1446,417.94,Óleo Diesel S10,6.34,18089.77
+2026-01-01,2026-01-05,2026-01-08,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Cuiabá,-15.6014,-56.0979,São Paulo,-23.5505,-46.6333,1326,399.81,Óleo Diesel S10,6.22,1478.9
+2025-07-15,2025-07-19,2025-07-19,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Caxias do Sul,-29.1678,-51.1794,Goiânia,-16.6869,-49.2648,1396,414.41,Óleo Diesel S10,6.44,42507.02
+2025-12-29,2025-12-30,2025-12-30,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Caxias do Sul,-29.1678,-51.1794,São Paulo,-23.5505,-46.6333,770,247.72,Óleo Diesel S10,6.64,23823.22
+2025-09-23,2025-09-27,2025-09-24,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Belém,-1.4558,-48.5039,Florianópolis,-27.5954,-48.548,2893,840.05,Óleo Diesel S10,6.37,31184.78
+2025-09-22,2025-09-26,2025-09-26,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Campinas,-22.9099,-47.0626,Uberlândia,-18.9186,-48.2772,460,190.74,Óleo Diesel S10,6.51,48689.39
+2025-10-19,2025-10-21,2025-10-20,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Brasília,-15.7939,-47.8828,Campinas,-22.9099,-47.0626,792,257.52,Óleo Diesel S10,6.58,26565.52
+2025-07-13,2025-07-23,2025-07-28,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Caxias do Sul,-29.1678,-51.1794,Santos,-23.9618,-46.3322,752,241.63,Óleo Diesel S10,6.28,11109.47
+2026-01-19,2026-01-23,,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Natal,-5.7945,-35.211,Vitória,-20.3155,-40.3128,1699,562.53,Óleo Diesel S10,6.57,35802.06
+2025-10-19,2025-10-22,2025-10-27,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Manaus,-3.119,-60.0217,Recife,-8.0476,-34.877,2838,857.17,Óleo Diesel S10,6.21,45219.53
+2025-08-25,2025-08-31,2025-08-29,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Caxias do Sul,-29.1678,-51.1794,Recife,-8.0476,-34.877,2895,999.77,Óleo Diesel S10,6.75,12171.74
+2025-10-22,2025-10-29,2025-10-23,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Curitiba,-25.4284,-49.2733,Salvador,-12.9714,-38.5014,1783,521.37,Óleo Diesel S10,6.44,1448.72
+2026-01-10,2026-01-17,2026-01-16,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Fortaleza,-3.7319,-38.5267,Sorocaba,-23.5015,-47.4526,2389,727.53,Óleo Diesel S10,6.66,48355.85
+2025-11-02,2025-11-04,2025-11-09,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Uberlândia,-18.9186,-48.2772,Curitiba,-25.4284,-49.2733,728,262.29,Óleo Diesel S10,6.75,46976.87
+2025-04-18,2025-04-24,2025-04-28,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Vitória,-20.3155,-40.3128,Cuiabá,-15.6014,-56.0979,1751,522.91,Óleo Diesel S10,6.76,31910.76
+2025-10-28,2025-11-05,2025-11-10,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Cuiabá,-15.6014,-56.0979,Sorocaba,-23.5015,-47.4526,1259,388.27,Óleo Diesel S10,6.35,4066.29
+2026-01-11,2026-01-20,2026-01-15,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Caxias do Sul,-29.1678,-51.1794,Belém,-1.4558,-48.5039,3080,909.28,Óleo Diesel S10,6.55,21566.51
+2025-11-23,2025-12-03,2025-11-25,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Cuiabá,-15.6014,-56.0979,Fortaleza,-3.7319,-38.5267,2330,656.31,Óleo Diesel S10,6.45,19990.67
+2025-05-17,2025-05-24,2025-05-19,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Rio de Janeiro,-22.9068,-43.1729,João Pessoa,-7.1195,-34.845,1962,603.94,Óleo Diesel S10,6.47,48268.39
+2025-08-01,2025-08-09,2025-08-02,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Joinville,-26.3045,-48.8487,Florianópolis,-27.5954,-48.548,146,61.82,Óleo Diesel S10,6.21,26630.93
+2025-09-02,2025-09-11,2025-09-12,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Vitória,-20.3155,-40.3128,Recife,-8.0476,-34.877,1478,468.53,Óleo Diesel S10,6.37,14954.87
+2025-08-14,2025-08-23,2025-08-26,Theo da Rosa,Scania P 410,Aéreo,ZJE-8C04,Belo Horizonte,-19.9167,-43.9345,Recife,-8.0476,-34.877,1636,535.66,Óleo Diesel S10,6.6,31370.27
+2025-05-07,2025-05-12,2025-05-13,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Sorocaba,-23.5015,-47.4526,João Pessoa,-7.1195,-34.845,2259,770.32,Óleo Diesel S10,6.2,49438.23
+2025-10-29,2025-11-05,2025-11-03,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Fortaleza,-3.7319,-38.5267,Recife,-8.0476,-34.877,625,233.27,Óleo Diesel S10,6.62,32949.13
+2025-05-16,2025-05-18,2025-05-22,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,João Pessoa,-7.1195,-34.845,Cuiabá,-15.6014,-56.0979,2500,734.49,Óleo Diesel S10,6.43,27535.44
+2025-11-19,2025-11-27,2025-11-21,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Ribeirão Preto,-21.1704,-47.8103,Cuiabá,-15.6014,-56.0979,1071,334.78,Óleo Diesel S10,6.35,28855.75
+2025-04-10,2025-04-19,2025-04-17,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Rio de Janeiro,-22.9068,-43.1729,Santos,-23.9618,-46.3322,343,115.6,Óleo Diesel S10,6.44,25881.77
+2025-05-28,2025-06-03,2025-06-02,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Sorocaba,-23.5015,-47.4526,Rio de Janeiro,-22.9068,-43.1729,443,152.99,Óleo Diesel S10,6.59,6646.76
+2025-05-27,2025-06-01,2025-05-31,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,João Pessoa,-7.1195,-34.845,Manaus,-3.119,-60.0217,2826,829.66,Óleo Diesel S10,6.38,26461.89
+2025-08-11,2025-08-13,2025-08-12,Isadora Garcia,Scania R 410,Marítimo,TMA-4N58,Natal,-5.7945,-35.211,Goiânia,-16.6869,-49.2648,1949,676.82,Óleo Diesel S10,6.29,28673.25
+2025-10-14,2025-10-18,2025-10-23,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Recife,-8.0476,-34.877,Curitiba,-25.4284,-49.2733,2456,766.83,Óleo Diesel S10,6.61,10064.86
+2025-08-25,2025-08-31,2025-08-31,Gustavo Henrique Almeida,Mercedes Accelo,Aéreo,HTO-1O47,Porto Alegre,-30.0346,-51.2177,Salvador,-12.9714,-38.5014,2299,683.0,Óleo Diesel S10,6.75,43159.29
+2025-06-30,2025-07-01,2025-07-05,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Vitória,-20.3155,-40.3128,São Paulo,-23.5505,-46.6333,745,260.76,Óleo Diesel S10,6.36,2758.03
+2025-10-08,2025-10-10,2025-10-13,Isadora Garcia,Scania R 410,Rodoviário,TMA-4N58,Sorocaba,-23.5015,-47.4526,Belém,-1.4558,-48.5039,2442,744.5,Óleo Diesel S10,6.21,11818.53
+2025-05-02,2025-05-12,2025-05-07,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Sorocaba,-23.5015,-47.4526,Santos,-23.9618,-46.3322,125,48.1,Óleo Diesel S10,6.75,42635.92
+2025-10-31,2025-11-03,2025-11-03,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,São Paulo,-23.5505,-46.6333,Campinas,-22.9099,-47.0626,83,35.87,Óleo Diesel S10,6.67,48505.62
+2025-05-27,2025-05-29,2025-06-01,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Belo Horizonte,-19.9167,-43.9345,Cuiabá,-15.6014,-56.0979,1375,395.22,Óleo Diesel S10,6.65,13910.84
+2025-11-24,2025-11-29,2025-11-29,Kamilly Viana,Scania G 450,Aéreo,VNE-7M17,Belém,-1.4558,-48.5039,Caxias do Sul,-29.1678,-51.1794,3080,985.17,Óleo Diesel S10,6.3,9329.49
+2025-03-25,2025-03-28,2025-03-28,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Sorocaba,-23.5015,-47.4526,Curitiba,-25.4284,-49.2733,282,108.02,Óleo Diesel S500,6.01,43044.41
+2025-10-01,2025-10-10,2025-10-08,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,São Paulo,-23.5505,-46.6333,Caxias do Sul,-29.1678,-51.1794,770,247.96,Óleo Diesel S10,6.55,16366.84
+2025-06-01,2025-06-07,2025-06-03,Emilly Porto,Mercedes Axor,Rodoviário,QOA-7T81,Vitória,-20.3155,-40.3128,Fortaleza,-3.7319,-38.5267,1845,549.27,Óleo Diesel S10,6.59,42958.6
+2025-08-09,2025-08-15,2025-08-14,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Blumenau,-26.9194,-49.0661,Goiânia,-16.6869,-49.2648,1133,341.81,Óleo Diesel S10,6.33,40240.37
+2025-05-21,2025-05-30,2025-05-27,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Belo Horizonte,-19.9167,-43.9345,Salvador,-12.9714,-38.5014,963,313.71,Óleo Diesel S10,6.2,36186.33
+2025-08-24,2025-08-31,2025-08-30,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Curitiba,-25.4284,-49.2733,São Paulo,-23.5505,-46.6333,339,116.56,Óleo Diesel S10,6.23,1717.97
+2025-05-06,2025-05-15,2025-05-20,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Natal,-5.7945,-35.211,Fortaleza,-3.7319,-38.5267,433,184.66,Óleo Diesel S10,6.73,8674.97
+2025-04-06,2025-04-16,2025-04-13,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Brasília,-15.7939,-47.8828,Joinville,-26.3045,-48.8487,1168,366.18,Óleo Diesel S10,6.37,18286.39
+2025-05-30,2025-06-03,2025-05-31,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Cuiabá,-15.6014,-56.0979,Salvador,-12.9714,-38.5014,1920,525.42,Óleo Diesel S10,6.48,9919.93
+2025-09-15,2025-09-17,2025-09-17,Kaique Camargo,Scania G 540,Marítimo,XKU-0F35,Curitiba,-25.4284,-49.2733,Joinville,-26.3045,-48.8487,106,41.7,Óleo Diesel S10,6.32,38671.42
+2026-01-04,2026-01-13,2026-01-15,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Natal,-5.7945,-35.211,Ribeirão Preto,-21.1704,-47.8103,2177,589.33,Óleo Diesel S10,6.44,38571.6
+2025-07-28,2025-08-03,2025-08-02,Heloisa Vargas,Scania R 410,Rodoviário,CMX-9Q91,Florianópolis,-27.5954,-48.548,Belém,-1.4558,-48.5039,2893,820.63,Óleo Diesel S10,6.38,5245.32
+2026-01-17,2026-01-19,2026-01-20,Rafaela Abreu,Mercedes Actros,Aéreo,GTB-6J83,Manaus,-3.119,-60.0217,Curitiba,-25.4284,-49.2733,2724,902.2,Óleo Diesel S10,6.22,14315.97
+2025-12-03,2025-12-06,2025-12-05,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Fortaleza,-3.7319,-38.5267,Porto Alegre,-30.0346,-51.2177,3203,1042.97,Óleo Diesel S10,6.78,35258.13
+2025-06-26,2025-06-28,2025-07-03,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Goiânia,-16.6869,-49.2648,Rio de Janeiro,-22.9068,-43.1729,939,311.82,Óleo Diesel S10,6.36,13511.15
+2025-04-16,2025-04-24,2025-04-20,Aurora Freitas,Scania P 320,Aéreo,DKR-6Z44,Ribeirão Preto,-21.1704,-47.8103,Manaus,-3.119,-60.0217,2395,728.83,Óleo Diesel S10,6.54,40835.53
+2026-01-15,2026-01-25,2026-01-17,Fernando Casa Grande,Scania G 450,Aéreo,BPH-8N98,Cuiabá,-15.6014,-56.0979,Brasília,-15.7939,-47.8828,881,315.36,Óleo Diesel S10,6.4,32453.74
+2025-05-12,2025-05-20,2025-05-17,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Blumenau,-26.9194,-49.0661,Fortaleza,-3.7319,-38.5267,2801,803.54,Óleo Diesel S10,6.64,41585.91
+2026-01-12,2026-01-17,2026-01-16,Rafaela Abreu,Mercedes Actros,Rodoviário,GTB-6J83,Santos,-23.9618,-46.3322,Vitória,-20.3155,-40.3128,741,229.3,Óleo Diesel S10,6.47,25622.78
+2025-11-04,2025-11-05,2025-11-09,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Uberlândia,-18.9186,-48.2772,São Paulo,-23.5505,-46.6333,540,176.5,Óleo Diesel S10,6.62,8552.2
+2025-12-01,2025-12-09,2025-12-09,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Salvador,-12.9714,-38.5014,Manaus,-3.119,-60.0217,2607,844.59,Óleo Diesel S10,6.44,9126.13
+2025-07-04,2025-07-10,2025-07-14,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Joinville,-26.3045,-48.8487,Uberlândia,-18.9186,-48.2772,820,280.71,Óleo Diesel S10,6.44,6997.33
+2025-09-02,2025-09-10,2025-09-07,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Vitória,-20.3155,-40.3128,Manaus,-3.119,-60.0217,2863,785.95,Óleo Diesel S10,6.35,49539.1
+2025-05-13,2025-05-23,2025-05-14,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Cuiabá,-15.6014,-56.0979,Curitiba,-25.4284,-49.2733,1299,439.17,Óleo Diesel S10,6.67,19639.97
+2025-04-07,2025-04-08,2025-04-08,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Belo Horizonte,-19.9167,-43.9345,Porto Alegre,-30.0346,-51.2177,1340,354.1,Óleo Diesel S10,6.79,45175.62
+2025-10-15,2025-10-23,2025-10-21,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Uberlândia,-18.9186,-48.2772,Ribeirão Preto,-21.1704,-47.8103,254,96.91,Óleo Diesel S500,6.56,42309.88
+2025-11-28,2025-12-06,2025-12-07,Kamilly Viana,Scania G 450,Marítimo,VNE-7M17,Recife,-8.0476,-34.877,Brasília,-15.7939,-47.8828,1655,496.27,Óleo Diesel S10,6.41,1007.11
+2025-11-18,2025-11-23,2025-11-22,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Sorocaba,-23.5015,-47.4526,Curitiba,-25.4284,-49.2733,282,98.77,Óleo Diesel S10,6.49,48084.09
+2026-01-04,2026-01-12,2026-01-08,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Brasília,-15.7939,-47.8828,Sorocaba,-23.5015,-47.4526,854,322.78,Óleo Diesel S10,6.55,31435.25
+2025-07-15,2025-07-25,2025-07-26,Luan Leão,Scania G 450,Marítimo,ADS-4Q57,Porto Alegre,-30.0346,-51.2177,Cuiabá,-15.6014,-56.0979,1674,543.86,Óleo Diesel S10,6.68,18342.17
+2025-09-08,2025-09-10,2025-09-09,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Goiânia,-16.6869,-49.2648,Cuiabá,-15.6014,-56.0979,741,242.56,Óleo Diesel S10,6.52,29807.37
+2025-07-27,2025-07-30,2025-07-28,Fernando Casa Grande,Scania G 450,Rodoviário,BPH-8N98,Porto Alegre,-30.0346,-51.2177,Manaus,-3.119,-60.0217,3120,937.29,Óleo Diesel S10,6.77,40154.07
+2025-11-03,2025-11-13,2025-11-10,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Florianópolis,-27.5954,-48.548,Belo Horizonte,-19.9167,-43.9345,972,359.51,Óleo Diesel S10,6.52,15709.62
+2025-10-27,2025-11-01,2025-11-04,Hadassa Marques,Scania R 410,Marítimo,OQD-2B16,Fortaleza,-3.7319,-38.5267,Brasília,-15.7939,-47.8828,1682,517.12,Óleo Diesel S10,6.65,18240.22
+2025-06-21,2025-06-22,2025-06-22,Kamilly Viana,Scania G 450,Rodoviário,VNE-7M17,Rio de Janeiro,-22.9068,-43.1729,Goiânia,-16.6869,-49.2648,939,339.89,Óleo Diesel S10,6.25,29770.78
+2025-12-31,2026-01-07,2026-01-02,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Sorocaba,-23.5015,-47.4526,Uberlândia,-18.9186,-48.2772,515,192.4,Óleo Diesel S10,6.79,44944.77
+2025-06-06,2025-06-11,2025-06-13,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Blumenau,-26.9194,-49.0661,Sorocaba,-23.5015,-47.4526,412,176.06,Óleo Diesel S10,6.47,1389.01
+2025-10-21,2025-10-30,2025-10-22,Aurora Freitas,Scania P 320,Rodoviário,DKR-6Z44,Uberlândia,-18.9186,-48.2772,Belo Horizonte,-19.9167,-43.9345,469,206.85,Óleo Diesel S10,6.27,37982.59
+2025-06-16,2025-06-17,2025-06-17,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Ribeirão Preto,-21.1704,-47.8103,Joinville,-26.3045,-48.8487,578,219.43,Óleo Diesel S10,6.43,43748.56
+2025-03-19,2025-03-28,2025-03-20,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Florianópolis,-27.5954,-48.548,Curitiba,-25.4284,-49.2733,251,103.15,Óleo Diesel S500,6.07,16009.29
+2025-04-27,2025-05-06,2025-04-29,Gustavo Henrique Almeida,Mercedes Accelo,Marítimo,HTO-1O47,Cuiabá,-15.6014,-56.0979,Manaus,-3.119,-60.0217,1446,489.96,Óleo Diesel S10,6.33,18534.12
+2025-05-21,2025-05-22,2025-05-27,Luan Leão,Scania G 450,Rodoviário,ADS-4Q57,Vitória,-20.3155,-40.3128,Manaus,-3.119,-60.0217,2863,812.11,Óleo Diesel S10,6.8,22746.12
+2025-06-22,2025-06-27,2025-06-26,Rhavi Cunha,Mercedes Atego,Marítimo,SMK-5Z74,Recife,-8.0476,-34.877,Uberlândia,-18.9186,-48.2772,1882,621.55,Óleo Diesel S10,6.3,29203.2
+2025-03-31,2025-04-08,2025-04-03,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Goiânia,-16.6869,-49.2648,Recife,-8.0476,-34.877,1832,610.73,Óleo Diesel S10,6.58,31929.26
+2025-08-30,2025-09-06,2025-09-07,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Belo Horizonte,-19.9167,-43.9345,Rio de Janeiro,-22.9068,-43.1729,340,150.17,Óleo Diesel S10,6.71,26003.47
+2025-06-12,2025-06-14,2025-06-14,Rafaela Abreu,Mercedes Actros,Marítimo,GTB-6J83,Goiânia,-16.6869,-49.2648,Vitória,-20.3155,-40.3128,1027,279.09,Óleo Diesel S10,6.76,18356.39
+2025-07-28,2025-08-07,2025-08-06,Manuella Borges,Scania G 540,Rodoviário,MKI-4O67,Curitiba,-25.4284,-49.2733,Sorocaba,-23.5015,-47.4526,282,101.85,Óleo Diesel S10,6.2,41123.72
+2025-10-05,2025-10-08,2025-10-10,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Vitória,-20.3155,-40.3128,Porto Alegre,-30.0346,-51.2177,1537,505.96,Óleo Diesel S10,6.59,45492.85
+2026-01-03,2026-01-10,2026-01-11,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Fortaleza,-3.7319,-38.5267,João Pessoa,-7.1195,-34.845,554,210.62,Óleo Diesel S10,6.37,41016.41
+2025-07-07,2025-07-13,2025-07-16,Lunna Gonçalves,Scania S 540,Rodoviário,HTQ-7O79,Brasília,-15.7939,-47.8828,Curitiba,-25.4284,-49.2733,1076,358.57,Óleo Diesel S10,6.55,48693.09
+2025-08-20,2025-08-27,2025-08-23,Isadora Garcia,Scania R 410,Aéreo,TMA-4N58,Natal,-5.7945,-35.211,Vitória,-20.3155,-40.3128,1699,471.73,Óleo Diesel S10,6.71,30781.88
+2025-12-05,2025-12-12,2025-12-17,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Ribeirão Preto,-21.1704,-47.8103,Brasília,-15.7939,-47.8828,595,237.47,Óleo Diesel S10,6.31,15057.8
+2025-11-25,2025-11-30,2025-12-01,Theo da Rosa,Scania P 410,Marítimo,ZJE-8C04,Belém,-1.4558,-48.5039,Florianópolis,-27.5954,-48.548,2893,905.6,Óleo Diesel S10,6.23,14344.41
+2025-08-08,2025-08-17,2025-08-11,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Salvador,-12.9714,-38.5014,Caxias do Sul,-29.1678,-51.1794,2221,711.94,Óleo Diesel S10,6.36,20080.45
+2025-09-05,2025-09-14,2025-09-18,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Rio de Janeiro,-22.9068,-43.1729,João Pessoa,-7.1195,-34.845,1962,638.8,Óleo Diesel S10,6.23,13439.4
+2025-12-17,2025-12-27,2025-12-22,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Caxias do Sul,-29.1678,-51.1794,Blumenau,-26.9194,-49.0661,324,134.04,Óleo Diesel S10,6.2,1166.39
+2025-09-26,2025-10-01,2025-09-27,Hadassa Marques,Scania R 410,Rodoviário,OQD-2B16,Natal,-5.7945,-35.211,Porto Alegre,-30.0346,-51.2177,3165,948.3,Óleo Diesel S10,6.25,41388.87
+2025-04-01,2025-04-10,2025-04-11,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Brasília,-15.7939,-47.8828,Vitória,-20.3155,-40.3128,945,314.88,Óleo Diesel S10,6.26,13564.18
+2025-04-10,2025-04-18,2025-04-22,Aurora Freitas,Scania P 320,Marítimo,DKR-6Z44,Manaus,-3.119,-60.0217,Caxias do Sul,-29.1678,-51.1794,3031,929.94,Óleo Diesel S10,6.27,35362.65
+2025-06-20,2025-06-26,2025-06-25,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Fortaleza,-3.7319,-38.5267,Santos,-23.9618,-46.3322,2390,746.5,Óleo Diesel S10,6.42,42865.33
+2025-08-26,2025-09-02,2025-08-28,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,João Pessoa,-7.1195,-34.845,Caxias do Sul,-29.1678,-51.1794,2982,914.12,Óleo Diesel S10,6.39,31313.68
+2025-11-11,2025-11-14,2025-11-13,Manuella Borges,Scania G 540,Aéreo,MKI-4O67,Ribeirão Preto,-21.1704,-47.8103,Uberlândia,-18.9186,-48.2772,254,103.71,Óleo Diesel S10,6.36,26113.27
+2025-11-30,2025-12-10,2025-12-13,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Salvador,-12.9714,-38.5014,Joinville,-26.3045,-48.8487,1830,516.68,Óleo Diesel S10,6.56,33776.14
+2026-01-19,2026-01-22,,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,São Paulo,-23.5505,-46.6333,Belém,-1.4558,-48.5039,2453,705.44,Óleo Diesel S10,6.61,41699.04
+2025-12-12,2025-12-13,2025-12-13,Rhavi Cunha,Mercedes Atego,Rodoviário,SMK-5Z74,Goiânia,-16.6869,-49.2648,Caxias do Sul,-29.1678,-51.1794,1396,460.82,Óleo Diesel S10,6.72,34705.76
+2025-03-03,2025-03-08,2025-03-13,Rhavi Cunha,Mercedes Atego,Aéreo,SMK-5Z74,Vitória,-20.3155,-40.3128,Salvador,-12.9714,-38.5014,835,315.26,Óleo Diesel S10,6.35,12301.55
+2025-03-01,2025-03-08,2025-03-04,Lunna Gonçalves,Scania S 540,Aéreo,HTQ-7O79,Sorocaba,-23.5015,-47.4526,João Pessoa,-7.1195,-34.845,2259,708.94,Óleo Diesel S10,6.45,16724.72
+2025-12-31,2026-01-09,2026-01-06,Hadassa Marques,Scania R 410,Aéreo,OQD-2B16,Fortaleza,-3.7319,-38.5267,Goiânia,-16.6869,-49.2648,1852,523.97,Óleo Diesel S10,6.5,8085.13
+2025-09-01,2025-09-10,2025-09-14,Manuella Borges,Scania G 540,Marítimo,MKI-4O67,Brasília,-15.7939,-47.8828,Rio de Janeiro,-22.9068,-43.1729,930,329.74,Óleo Diesel S10,6.41,17800.37
+2025-07-16,2025-07-17,2025-07-17,Emilly Porto,Mercedes Axor,Marítimo,QOA-7T81,Porto Alegre,-30.0346,-51.2177,Ribeirão Preto,-21.1704,-47.8103,1040,350.24,Óleo Diesel S10,6.69,49899.59
+2025-12-30,2026-01-04,2026-01-03,Kaique Camargo,Scania G 540,Rodoviário,XKU-0F35,Porto Alegre,-30.0346,-51.2177,Goiânia,-16.6869,-49.2648,1492,443.96,Óleo Diesel S10,6.27,49546.37
+2025-03-19,2025-03-22,2025-03-21,Lunna Gonçalves,Scania S 540,Marítimo,HTQ-7O79,Sorocaba,-23.5015,-47.4526,Ribeirão Preto,-21.1704,-47.8103,261,102.76,Óleo Diesel S10,6.67,7658.88
+2025-03-15,2025-03-22,2025-03-19,Gustavo Henrique Almeida,Mercedes Accelo,Rodoviário,HTO-1O47,Campinas,-22.9099,-47.0626,Florianópolis,-27.5954,-48.548,540,210.18,Óleo Diesel S10,6.52,4404.0
+2025-12-03,2025-12-10,2025-12-15,Kaique Camargo,Scania G 540,Aéreo,XKU-0F35,Uberlândia,-18.9186,-48.2772,São Paulo,-23.5505,-46.6333,540,214.95,Óleo Diesel S10,6.59,28517.41
+2025-03-07,2025-03-16,2025-03-08,Luan Leão,Scania G 450,Aéreo,ADS-4Q57,Rio de Janeiro,-22.9068,-43.1729,Florianópolis,-27.5954,-48.548,750,250.0,Óleo Diesel S10,6.66,1901.23
+2026-01-19,2026-01-20,,Fernando Casa Grande,Scania G 450,Marítimo,BPH-8N98,Santos,-23.9618,-46.3322,Natal,-5.7945,-35.211,2336,757.47,Óleo Diesel S10,6.35,26694.84
+2025-05-01,2025-05-06,2025-05-10,Heloisa Vargas,Scania R 410,Marítimo,CMX-9Q91,Rio de Janeiro,-22.9068,-43.1729,Vitória,-20.3155,-40.3128,412,180.3,Óleo Diesel S10,6.41,3598.82

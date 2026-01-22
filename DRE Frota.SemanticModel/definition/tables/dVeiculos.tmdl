@@ -1,0 +1,44 @@
+table dVeiculos
+	lineageTag: 597e2783-e90c-424b-bb2e-a5446ea1215a
+
+	column placa
+		dataType: string
+		lineageTag: 86a69265-c622-414a-b81e-767895233ce4
+		summarizeBy: none
+		sourceColumn: placa
+
+		annotation SummarizationSetBy = Automatic
+
+	column desc_tp_veiculo
+		dataType: string
+		lineageTag: 49048a45-795b-4e3e-a3f9-2fbec664ed1e
+		summarizeBy: none
+		sourceColumn: desc_tp_veiculo
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'TIPO VEICULO'
+		dataType: string
+		lineageTag: 326ceb7d-c8f9-4d6d-bfc6-be17cb6edced
+		summarizeBy: none
+		sourceColumn: TIPO VEICULO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dVeiculos = m
+		mode: import
+		queryGroup: Dimensões
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\Base de Dados.xlsx"), null, true),
+				    Veiculos_Sheet = Fonte{[Item="Veiculos",Kind="Sheet"]}[Data],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Veiculos_Sheet,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}}),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(#"Tipo Alterado", [PromoteAllScalars=true]),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"placa", type text}, {"desc_tp_veiculo", type text}, {"TIPO VEICULO", type text}})
+				in
+				    #"Tipo Alterado1"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

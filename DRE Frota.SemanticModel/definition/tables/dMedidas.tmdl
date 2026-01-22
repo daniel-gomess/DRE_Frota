@@ -1,0 +1,21 @@
+table dMedidas
+	lineageTag: f5b6f34e-3823-4290-8838-ede308e10794
+
+	measure ValorTotalRealizado = SUM(fRealizados[valor_rateio])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: bf973fa5-103e-4cd5-8048-5acd80e896e2
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	partition dMedidas = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Coluna 1" = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Coluna 1", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"Coluna 1"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Table
+

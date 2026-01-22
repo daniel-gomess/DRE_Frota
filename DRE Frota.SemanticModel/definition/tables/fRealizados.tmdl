@@ -1,0 +1,94 @@
+table fRealizados
+	lineageTag: bcb038ae-56e8-49b6-bcde-28fae3229c97
+
+	column id_cc
+		dataType: int64
+		formatString: 0
+		lineageTag: f5956902-2736-4626-bc3d-7390579c74b5
+		summarizeBy: none
+		sourceColumn: id_cc
+
+		annotation SummarizationSetBy = Automatic
+
+	column plano_contas_frota
+		dataType: string
+		lineageTag: dfba1705-30fc-4a25-b5b1-912c7cfba1ca
+		summarizeBy: none
+		sourceColumn: plano_contas_frota
+
+		annotation SummarizationSetBy = Automatic
+
+	column data
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 8ef87bae-f3aa-4fa4-ac59-1b38d94bd438
+		summarizeBy: none
+		sourceColumn: data
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column valor_rateio
+		dataType: double
+		lineageTag: 26af4038-8f69-46b5-b2ba-e5ee0ac26eb3
+		summarizeBy: sum
+		sourceColumn: valor_rateio
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Placa
+		dataType: string
+		lineageTag: 8472fb10-984b-4876-a975-06d5c0c7034f
+		summarizeBy: none
+		sourceColumn: Placa
+
+		annotation SummarizationSetBy = Automatic
+
+	column TP_VEICULO
+		dataType: string
+		lineageTag: e8cd2402-9cc4-46e3-ad5e-cbb0b6dc5fe4
+		summarizeBy: none
+		sourceColumn: TP_VEICULO
+
+		annotation SummarizationSetBy = Automatic
+
+	column nro_sv
+		dataType: int64
+		formatString: 0
+		lineageTag: e17fa726-d35d-4bfd-a958-0b11ff971836
+		summarizeBy: sum
+		sourceColumn: nro_sv
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: ac67f8c0-4744-42db-9f8a-d13b3bb8299e
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fRealizados = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\Base de Dados.xlsx"), null, true),
+				    Realizados_Sheet = Fonte{[Item="Realizados",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Realizados_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"id_cc", Int64.Type}, {"plano_contas_frota", type text}, {"data", type date}, {"valor_rateio", type number}, {"Placa", type text}, {"TP_VEICULO", type text}, {"nro_rdv", Int64.Type}, {"ID", Int64.Type}}),
+				    #"Erros Substituídos" = Table.ReplaceErrorValues(#"Tipo Alterado", {{"Placa", "a"}}),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Erros Substituídos", each ([Placa] <> "a")),
+				    #"Colunas Renomeadas" = Table.RenameColumns(#"Linhas Filtradas",{{"nro_rdv", "nro_sv"}})
+				in
+				    #"Colunas Renomeadas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
