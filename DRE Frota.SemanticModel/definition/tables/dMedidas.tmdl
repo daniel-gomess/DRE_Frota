@@ -460,6 +460,105 @@ table dMedidas
 
 		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 
+	measure DRERealizadoMOM% = ```
+			
+			VAR MesAtual =
+			    [DRE Realizado]
+			
+			VAR MesAnterior =
+			    CALCULATE(
+			        [DRE Realizado],
+			        DATEADD(dcalendario[Data], -1, MONTH)
+			    )
+			
+			RETURN
+			    DIVIDE(
+			        MesAtual - MesAnterior,
+			        MesAnterior
+			    )
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: c81e81ea-8447-4d77-80c4-f61b0edbdb9b
+
+	measure DRERealizadoTexto = ```
+			
+			VAR Variacao = [DRERealizadoMOM%]
+			VAR Sinal =
+			    IF(Variacao >= 0, "▲ ", "▼ ")
+			
+			RETURN
+			    Sinal & FORMAT(Variacao, "0.0%") & " vs mês anterior"
+			
+			```
+		lineageTag: c5d7ebdc-cfbf-42dd-9989-fead58d75b5a
+
+	measure DRERealizadoCor = ```
+			
+			VAR Variacao = [DRERealizadoMOM%]
+			
+			RETURN
+			IF(
+			    Variacao >= 0,
+			    "#148030",
+			    "#DA5555"
+			)
+			
+			```
+		lineageTag: 8d22b060-fae8-4239-828a-052c1f35a230
+
+	measure CustoFrotaMOM% = ```
+			
+			VAR MesAtual =
+			    [CustosFrota]
+			
+			VAR MesAnterior =
+			    CALCULATE(
+			        [CustosFrota],
+			        DATEADD(dcalendario[Data], -1, MONTH)
+			    )
+			
+			RETURN
+			    DIVIDE(
+			        MesAtual - MesAnterior,
+			        MesAnterior
+			    )
+			
+			```
+		lineageTag: aa75e1c2-a48d-4861-b70e-4d078836467d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure CustoFrotaMOMTexto = ```
+			
+			VAR Variacao = [CustoFrotaMOM%]
+			VAR Sinal =
+			    IF(Variacao >= 0, "▲ ", "▼ ")
+			
+			RETURN
+			    Sinal & FORMAT(Variacao, "0.0%") & " vs mês anterior"
+			
+			```
+		lineageTag: a8ef3cde-7e55-4079-a00f-aa31bc8b7261
+
+	measure CustoFrotaMOMCor =
+			
+			VAR Variacao = [CustoFrotaMOM%]
+			
+			RETURN
+			IF(
+			    Variacao >= 0,
+			    "#148030",
+			    "#DA5555"
+			)
+		lineageTag: a5063b76-b531-49a8-bfe5-b1e4b8efc1ec
+
+	measure 'DRE Realizado ABS' = ABS([DRE Realizado])
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: a386b546-3a71-4577-9281-4c9a1ab8be7b
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
 	partition dMedidas = m
 		mode: import
 		source =

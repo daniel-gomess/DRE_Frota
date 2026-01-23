@@ -103,5 +103,12 @@
         }
       }
     ]
-  }
+  },
+  "visualInteractions": [
+    {
+      "source": "f31c425705c9d7d11d08",
+      "target": "fc95e407c7c74ba35063",
+      "type": "NoFilter"
+    }
+  ]
 }
