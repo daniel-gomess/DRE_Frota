@@ -3,6 +3,21 @@
   "name": "0984edcf070243489da5",
   "displayName": "Página 2",
   "displayOption": "FitToPage",
-  "height": 720,
-  "width": 1280
+  "height": 1020,
+  "width": 1580,
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "width": {
+            "expr": {
+              "Literal": {
+                "Value": "221L"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
 }

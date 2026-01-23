@@ -90,6 +90,157 @@ table dMedidas
 
 		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 
+	measure ReceitaBruta =
+			
+			CALCULATE(
+			    [DRE Realizado],
+			    dGrupos[Grupo] = "(+) Receita Bruta (Faturamento)"
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: b3157580-e729-4e86-816f-f065f5ac252e
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure CustosViagem =
+			
+			CALCULATE(
+			    [DRE Realizado],
+			    dGrupos[Grupo] = "(-) Custos da Viagem"
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 1fc5df6a-683a-40d9-b953-3213703640b4
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure ParetoRanking =
+			
+			RANKX(
+			    ALLSELECTED(dVeiculos[placa]),
+			    [ValorTotalRealizado],
+			    ,
+			    DESC,
+			    DENSE
+			)
+		formatString: 0
+		lineageTag: 2060ae88-b152-4b59-b0ff-7228b8b10fd7
+
+	measure ParetoAcumulado = ```
+			
+			VAR RankAtual = [ParetoRanking]
+			VAR ValorAcumulado = 
+			    CALCULATE(
+			        [ValorTotalRealizado],
+			        FILTER(
+			            ALLSELECTED(dVeiculos[placa]),
+			            [ParetoRanking] <= RankAtual
+			        )
+			    )
+			RETURN
+			ValorAcumulado
+			```
+		lineageTag: 7564647c-7013-47f8-a633-55e36756e878
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Pareto%Acumulado =
+			
+			DIVIDE(
+			    [ParetoAcumulado],
+			    CALCULATE(
+			        [ValorTotalRealizado],
+			        ALLSELECTED(dVeiculos[placa])
+			    ),
+			    0
+			)
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: 9c41a2e8-9f0d-4b1f-a6f6-53c9cd646c6a
+
+	measure ParetoABC = ```
+			
+			VAR PercAcumulado = [Pareto%Acumulado]
+			VAR Classificacao = 
+			    SWITCH(
+			        TRUE(),
+			        PercAcumulado <= 0.80, "A - até 80%",
+			        PercAcumulado <= 0.95, "B - 80-95%",
+			        "C - acima de 95%"
+			    )
+			RETURN
+			Classificacao
+			```
+		lineageTag: a876d4ea-9930-45c5-8020-2c768f26148b
+
+	measure ParetoABCCor = ```
+			
+			VAR PercAcumulado = [Pareto%Acumulado]
+			VAR Classificacao = 
+			    SWITCH(
+			        TRUE(),
+			        PercAcumulado <= 0.80, "#7FFFD4",
+			        PercAcumulado <= 0.95, "#FFFACD",
+			        "#DC143C"
+			    )
+			RETURN
+			Classificacao
+			```
+		lineageTag: 9ac575e0-e8a9-4b2e-b489-cbc919d80a70
+
+	measure PercentualResultadoVeiculo = ```
+			
+			VAR vReceita = [ReceitaBruta]
+			
+			VAR vCusto = ABS([CustosFrota])
+			
+			RETURN
+			    DIVIDE(
+			        vReceita - vCusto,
+			        vReceita
+			    )
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: aa239935-722b-4489-b2ad-57a81ca46d3e
+
+	measure CustosFrota =
+			
+			ABS(
+			    CALCULATE(
+			        [DRE Realizado],
+			        dGrupos[Grupo] = "(-) Custos da Frota"
+			    )
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 81e350b5-e0d7-415b-9c41-dbef683cfddc
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'PercentualResultadoVeiculo 2' = ```
+			
+			VAR vReceita = [ReceitaBruta]
+			
+			VAR vCusto = ABS([CustosFrota])
+			
+			RETURN
+			    DIVIDE(
+			        vCusto,
+			        vReceita
+			    )
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: 00ffd1ac-4a2d-4948-983e-6cb51a56c5fc
+
+	measure ReceitaLiquida =
+			
+			CALCULATE(
+			    [DRE Realizado],
+			    dGrupos[Grupo] = "(=) Receita Líquida (Faturamento)"
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 419db3c3-503a-40e3-8672-367bb94317e1
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
 	partition dMedidas = m
 		mode: import
 		source =

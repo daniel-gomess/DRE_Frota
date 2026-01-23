@@ -1,0 +1,204 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "479fbf686b413d3ae86e",
+  "position": {
+    "x": 126.09615384615385,
+    "y": 261.30769230769232,
+    "z": 4000,
+    "height": 308.40384615384619,
+    "width": 616.80769230769238,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dVeiculos"
+                    }
+                  },
+                  "Property": "placa"
+                }
+              },
+              "queryRef": "dVeiculos.placa",
+              "nativeQueryRef": "placa",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dMedidas"
+                    }
+                  },
+                  "Property": "ReceitaLiquida"
+                }
+              },
+              "queryRef": "dMedidas.ReceitaLiquida",
+              "nativeQueryRef": "ReceitaLiquida"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dMedidas"
+                    }
+                  },
+                  "Property": "CustosViagem"
+                }
+              },
+              "queryRef": "dMedidas.CustosViagem",
+              "nativeQueryRef": "CustosViagem"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "dMedidas"
+                  }
+                },
+                "Property": "ReceitaLiquida"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "legend": [
+        {
+          "properties": {
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "borderShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "borderColorMatchFill": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Receita Bruta x Custos da Viagem'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2b8027980b38b5688e15",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dVeiculos"
+              }
+            },
+            "Property": "placa"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "246fa18641a71691e2e2",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dMedidas"
+              }
+            },
+            "Property": "CustosViagem"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "73e2b622769521d9de2e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dMedidas"
+              }
+            },
+            "Property": "ReceitaLiquida"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

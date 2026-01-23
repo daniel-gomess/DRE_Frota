@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "571720e48a12c06b5d75",
+  "position": {
+    "x": 1177.1523178807947,
+    "y": 1.3079470198675498,
+    "z": 4002,
+    "height": 109.86754966887418,
+    "width": 170.03311258278146,
+    "tabOrder": 4002
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fRealizados"
+                    }
+                  },
+                  "Property": "TP_VEICULO"
+                }
+              },
+              "queryRef": "fRealizados.TP_VEICULO",
+              "nativeQueryRef": "TP_VEICULO",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

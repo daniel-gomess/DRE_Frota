@@ -4,10 +4,10 @@
   "position": {
     "x": 820.49632352941171,
     "y": 261.39705882352939,
-    "z": 4,
+    "z": 3000,
     "height": 307.86764705882354,
     "width": 713.03308823529414,
-    "tabOrder": 4
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "lineChart",
@@ -59,7 +59,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -71,6 +71,25 @@
               }
             },
             "enableDetailDataLabel": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "enableBackground": {
               "expr": {
                 "Literal": {
                   "Value": "true"
@@ -339,21 +358,7 @@
         "howCreated": "User"
       },
       {
-        "name": "6265f563c643d803b706",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "DRE Realizado"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "676b577205048d30e222",
+        "name": "96f20ea0580c2020c025",
         "field": {
           "Column": {
             "Expression": {
@@ -365,6 +370,20 @@
           }
         },
         "type": "Categorical"
+      },
+      {
+        "name": "d255450b90e84ed12c92",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dMedidas"
+              }
+            },
+            "Property": "DRE Realizado"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }
