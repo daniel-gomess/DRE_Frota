@@ -1,0 +1,45 @@
+table dFotos
+	lineageTag: aa65686f-eda6-4696-bda9-70893a12f327
+
+	column placa
+		dataType: string
+		lineageTag: f7adc2e5-7db0-42d3-9787-f1c61f1f90f0
+		summarizeBy: none
+		sourceColumn: placa
+
+		annotation SummarizationSetBy = Automatic
+
+	column desc_tp_veiculo
+		dataType: string
+		lineageTag: 8beb375a-517d-42ba-a42a-b7a7ef685b03
+		summarizeBy: none
+		sourceColumn: desc_tp_veiculo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Foto
+		dataType: string
+		lineageTag: 269830d7-7ece-4b34-8a33-2031522927c6
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: Foto
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dFotos = m
+		mode: import
+		queryGroup: Dimensões
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\daani\OneDrive\Desktop\Daniel\BIs para portifólio\DRE Frota\DRE_Frota\Base de Dados.xlsx"), null, true),
+				    Fotos_Sheet = Fonte{[Item="Fotos",Kind="Sheet"]}[Data],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fotos_Sheet,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}}),
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(#"Tipo Alterado", [PromoteAllScalars=true]),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"placa", type text}, {"desc_tp_veiculo", type text}, {"Foto", type text}})
+				in
+				    #"Tipo Alterado1"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

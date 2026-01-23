@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "fc95e407c7c74ba35063",
   "position": {
-    "x": 820.49632352941171,
-    "y": 261.39705882352939,
+    "x": 807.00331125827813,
+    "y": 346.60596026490066,
     "z": 3000,
-    "height": 307.86764705882354,
-    "width": 713.03308823529414,
+    "height": 235.43046357615896,
+    "width": 597.73178807947022,
     "tabOrder": 3000
   },
   "visual": {
@@ -218,8 +218,8 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 8,
-                      "Percent": 0.6
+                      "ColorId": 7,
+                      "Percent": 0.2
                     }
                   }
                 }
@@ -297,6 +297,19 @@
             }
           }
         }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
@@ -356,34 +369,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "96f20ea0580c2020c025",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dCalendario"
-              }
-            },
-            "Property": "Mes Abreviado"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "d255450b90e84ed12c92",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "DRE Realizado"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

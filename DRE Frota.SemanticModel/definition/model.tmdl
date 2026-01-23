@@ -18,7 +18,7 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_ProTooling = ["DevMode"]
 
-annotation PBI_QueryOrder = ["fRealizados","dVeiculos","dGrupos","dContas","fViagens","fViagensRealizado","dCalendario","dMedidas"]
+annotation PBI_QueryOrder = ["fRealizados","dVeiculos","dGrupos","dContas","fViagens","fViagensRealizado","dCalendario","dMedidas","dFotos"]
 
 ref table fRealizados
 ref table DateTableTemplate_b183a269-eac2-4ff3-8664-49a1f8d19d2d
@@ -36,6 +36,7 @@ ref table dCalendario
 ref table LocalDateTable_84445d01-337c-411b-b2d4-f475efb3831c
 ref table LocalDateTable_774d5063-1eb3-407c-af54-390ea126112b
 ref table dMedidas
+ref table dFotos
 
 ref cultureInfo pt-BR
 

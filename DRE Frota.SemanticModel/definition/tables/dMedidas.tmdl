@@ -187,15 +187,35 @@ table dMedidas
 
 	measure PercentualResultadoVeiculo = ```
 			
-			VAR vReceita = [ReceitaBruta]
+			//VAR vReceita = [ReceitaBruta]
 			
-			VAR vCusto = ABS([CustosFrota])
+			//VAR vCusto = [CustosFrota]
+			
+			//RETURN
+			//    DIVIDE(
+			//        vReceita - vCusto,
+			//        vReceita
+			//    )
+			
+			//PercentualResultadoVeiculo =
+			VAR vReceita = [ReceitaBruta]
+			VAR vCusto   = [CustosFrota]
 			
 			RETURN
-			    DIVIDE(
-			        vReceita - vCusto,
-			        vReceita
-			    )
+			SWITCH(
+			    TRUE(),
+			    
+			    -- Receita normal
+			    vReceita > 0,
+			        DIVIDE(vReceita - vCusto, vReceita),
+			
+			    -- Sem receita, mas com custo → prejuízo total
+			    vReceita = 0 && vCusto > 0,
+			        -1,
+			
+			    -- Sem receita e sem custo
+			    BLANK()
+			)
 			
 			```
 		formatString: #,0.0%;-#,0.0%;#,0.0%
@@ -238,6 +258,205 @@ table dMedidas
 			)
 		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
 		lineageTag: 419db3c3-503a-40e3-8672-367bb94317e1
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Top Veiculo' = ```
+			
+			VAR tRanking =
+			    ADDCOLUMNS(
+			        VALUES(fRealizados[placa]),
+			        "@Percentual", [PercentualResultadoVeiculo]
+			    )
+			
+			VAR tTop =
+			    TOPN(
+			        1,
+			        tRanking,
+			        [@Percentual],
+			        DESC
+			    )
+			
+			RETURN
+			    MAXX(
+			        tTop,
+			        fRealizados[placa]
+			    )
+			
+			```
+		lineageTag: dd4b2132-918f-46a4-a2b8-2bd752d217f1
+
+	measure 'ReceitaBruta Top Veiculo' = ```
+			
+			VAR vTopVeiculo = [Top Veiculo]
+			VAR vCalculo = 
+			    CALCULATE(
+			        [ReceitaBruta],
+			        fRealizados[placa] = vTopVeiculo
+			    )
+			VAR vCondicao = 
+			    IF(
+			        ISBLANK(vCalculo),
+			            "0",
+			            vCalculo
+			    )
+			
+			RETURN
+			    vCondicao
+			```
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 76bc5462-8cd2-4bf7-9028-d88c739460a7
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Custo Top Veiculo' = ```
+			
+			VAR vTopVeiculo = [Top Veiculo]
+			VAR vCalculo = 
+			    CALCULATE(
+			        [CustosFrota],
+			        fRealizados[placa] = vTopVeiculo
+			    )
+			VAR vCondicao = 
+			    IF(
+			        ISBLANK(vCalculo),
+			            "R$0,00",
+			            vCalculo
+			    )
+			
+			RETURN
+			    vCondicao
+			
+			```
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 2970b74d-74b0-44b2-81f7-dc43a0b696c6
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Percentual Top Veiculo' = ```
+			
+			VAR vTopVeiculo = [Top Veiculo]
+			VAR vCalculo = 
+			    CALCULATE(
+			        [PercentualResultadoVeiculo],
+			        fRealizados[placa] = vTopVeiculo
+			    )
+			VAR vCondicao = 
+			    IF(
+			        ISBLANK(vCalculo),
+			            "0%",
+			            vCalculo
+			    )
+			
+			RETURN
+			    vCondicao
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: 17033669-4412-4cc4-8dd4-49f07d413eb9
+
+	measure 'Top - Veiculo' = ```
+			
+			VAR tRanking =
+			    ADDCOLUMNS(
+			        VALUES(fRealizados[placa]),
+			        "@Percentual", [PercentualResultadoVeiculo]
+			    )
+			
+			VAR tTop =
+			    TOPN(
+			        1,
+			        tRanking,
+			        [@Percentual],
+			        ASC
+			    )
+			
+			RETURN
+			    MAXX(
+			        tTop,
+			        fRealizados[placa]
+			    )
+			
+			```
+		lineageTag: ea98afa7-14ff-4a3d-8192-0a9d59a159a9
+
+	measure 'Custo - Top Veiculo' = ```
+			
+			VAR vTopVeiculo = [Top - Veiculo]
+			VAR vCalculo = 
+			    CALCULATE(
+			        [CustosFrota],
+			        fRealizados[placa] = vTopVeiculo
+			    )
+			VAR vCondicao = 
+			    IF(
+			        ISBLANK(vCalculo),
+			            "R$0,00",
+			            vCalculo
+			    )
+			
+			RETURN
+			    vCondicao
+			
+			```
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: e3b80eae-8423-40c5-8c20-ff72f7bffa0c
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'Percentual - Top Veiculo' = ```
+			
+			VAR vTopVeiculo = [Top - Veiculo]
+			VAR vCalculo = 
+			    CALCULATE(
+			        [PercentualResultadoVeiculo],
+			        fRealizados[placa] = vTopVeiculo
+			    )
+			VAR vCondicao = 
+			    IF(
+			        ISBLANK(vCalculo),
+			            "0%",
+			            vCalculo
+			    )
+			
+			RETURN
+			    vCondicao
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: 7fe102bb-0f16-4efc-b356-2bbe4a33e4f6
+
+	measure 'ReceitaBruta - Top Veiculo' = ```
+			
+			VAR vTopVeiculo = [Top - Veiculo]
+			VAR vCalculo = 
+			    CALCULATE(
+			        [ReceitaBruta],
+			        fRealizados[placa] = vTopVeiculo
+			    )
+			VAR vCondicao = 
+			    IF(
+			        ISBLANK(vCalculo),
+			            "R$0,00",
+			            vCalculo
+			    )
+			
+			RETURN
+			    vCondicao
+			```
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 718a8d1d-c34e-419c-8687-2f00af2c5774
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure CustosFrotaReal =
+			
+			CALCULATE(
+			    [DRE Realizado],
+			    dGrupos[Grupo] = "(-) Custos da Frota"
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: fc755330-3b24-4357-948b-728415bb1e10
 
 		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 

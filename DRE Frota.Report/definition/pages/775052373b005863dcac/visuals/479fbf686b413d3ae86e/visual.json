@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "479fbf686b413d3ae86e",
   "position": {
-    "x": 126.09615384615385,
-    "y": 261.30769230769232,
+    "x": 184.42052980132451,
+    "y": 346.60596026490066,
     "z": 4000,
-    "height": 308.40384615384619,
-    "width": 616.80769230769238,
+    "height": 235.43046357615896,
+    "width": 579.42052980132451,
     "tabOrder": 4000
   },
   "visual": {
@@ -46,7 +46,8 @@
                 }
               },
               "queryRef": "dMedidas.ReceitaLiquida",
-              "nativeQueryRef": "ReceitaLiquida"
+              "nativeQueryRef": "Receita Liquida",
+              "displayName": "Receita Liquida"
             },
             {
               "field": {
@@ -60,7 +61,8 @@
                 }
               },
               "queryRef": "dMedidas.CustosViagem",
-              "nativeQueryRef": "CustosViagem"
+              "nativeQueryRef": "Custos (Viagem)",
+              "displayName": "Custos (Viagem)"
             }
           ]
         }
@@ -116,6 +118,44 @@
               }
             }
           }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": 0.2
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "dMedidas.ReceitaLiquida"
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": -0.25
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "dMedidas.CustosViagem"
+          }
         }
       ]
     },
@@ -151,54 +191,21 @@
             }
           }
         }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "2b8027980b38b5688e15",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dVeiculos"
-              }
-            },
-            "Property": "placa"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "246fa18641a71691e2e2",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "CustosViagem"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "73e2b622769521d9de2e",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "ReceitaLiquida"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

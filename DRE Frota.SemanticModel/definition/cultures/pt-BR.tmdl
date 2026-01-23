@@ -5058,6 +5058,16 @@ cultureInfo pt-BR
 			            "State": "Generated",
 			            "Weight": 0.99
 			          }
+			        },
+			        {
+			          "Mês Anterior (%)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ],
 			      "Units": [
@@ -5136,6 +5146,397 @@ cultureInfo pt-BR
 			        },
 			        {
 			          "ValorViagensRealizado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.receita_bruta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaBruta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "receita bruta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ReceitaBruta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.custos_viagem": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "CustosViagem"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custos viagem": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CustosViagem": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Custos (Viagem)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.pareto_ranking": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ParetoRanking"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pareto ranking": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ParetoRanking": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ranking": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "pareto status": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "pareto classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "status": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pareto position": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "pareto place": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "pareto grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "pareto standing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "pareto level": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "pareto rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.pareto_acumulado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ParetoAcumulado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pareto acumulado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ParetoAcumulado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.paretoacumulado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "Pareto%Acumulado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pareto%acumulado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pareto percentage acumulado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pareto pct acumulado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.pareto_ABC": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ParetoABC"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pareto ABC": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ParetoABC": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ABC": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.pareto_ABC_cor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ParetoABCCor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pareto ABC cor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ParetoABCCor": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.percentual_resultado_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "PercentualResultadoVeiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "percentual resultado veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PercentualResultadoVeiculo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Receita x Custo %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.custos_frota": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "CustosFrota"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custos frota": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CustosFrota": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.PercentualResultadoVeiculo_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "PercentualResultadoVeiculo 2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "PercentualResultadoVeiculo 2": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.receita_liquida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaLiquida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "receita liquida": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ReceitaLiquida": {
 			            "Type": "Noun",
 			            "State": "Generated",
 			            "Weight": 0.99
@@ -7782,6 +8183,897 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "d_calendarios_have_f_realizados"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_receita_liquida": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.receita_liquida": {
+			          "Target": {
+			            "Entity": "d_medida.receita_liquida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_liquida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_receita_liquida"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_receita_liquida": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.receita_liquida": {
+			          "Target": {
+			            "Entity": "d_medida.receita_liquida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_liquida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_receita_liquida"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_receita_liquida": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.receita_liquida": {
+			          "Target": {
+			            "Entity": "d_medida.receita_liquida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_liquida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_receita_liquida"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_PercentualResultadoVeiculo_2": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.PercentualResultadoVeiculo_2": {
+			          "Target": {
+			            "Entity": "d_medida.PercentualResultadoVeiculo_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.PercentualResultadoVeiculo_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_PercentualResultadoVeiculo_2"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_PercentualResultadoVeiculo_2": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.PercentualResultadoVeiculo_2": {
+			          "Target": {
+			            "Entity": "d_medida.PercentualResultadoVeiculo_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.PercentualResultadoVeiculo_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_PercentualResultadoVeiculo_2"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_PercentualResultadoVeiculo_2": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.PercentualResultadoVeiculo_2": {
+			          "Target": {
+			            "Entity": "d_medida.PercentualResultadoVeiculo_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.PercentualResultadoVeiculo_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_PercentualResultadoVeiculo_2"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_custos_frota": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.custos_frota": {
+			          "Target": {
+			            "Entity": "d_medida.custos_frota"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custos_frota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_custos_frota"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_custos_frota": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.custos_frota": {
+			          "Target": {
+			            "Entity": "d_medida.custos_frota"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custos_frota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_custos_frota"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_custos_frota": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.custos_frota": {
+			          "Target": {
+			            "Entity": "d_medida.custos_frota"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custos_frota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_custos_frota"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_percentual_resultado_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.percentual_resultado_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.percentual_resultado_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.percentual_resultado_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_percentual_resultado_veiculo"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_percentual_resultado_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.percentual_resultado_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.percentual_resultado_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.percentual_resultado_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_percentual_resultado_veiculo"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_percentual_resultado_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.percentual_resultado_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.percentual_resultado_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.percentual_resultado_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_percentual_resultado_veiculo"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_pareto_ABC_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.pareto_ABC_cor": {
+			          "Target": {
+			            "Entity": "d_medida.pareto_ABC_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.pareto_ABC_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_pareto_ABC_cor"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_pareto_ABC_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.pareto_ABC_cor": {
+			          "Target": {
+			            "Entity": "d_medida.pareto_ABC_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.pareto_ABC_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_pareto_ABC_cor"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_pareto_ABC": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.pareto_ABC": {
+			          "Target": {
+			            "Entity": "d_medida.pareto_ABC"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.pareto_ABC"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_pareto_ABC"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_pareto_ABC": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.pareto_ABC": {
+			          "Target": {
+			            "Entity": "d_medida.pareto_ABC"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.pareto_ABC"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_pareto_ABC"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_paretoacumulado": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.paretoacumulado": {
+			          "Target": {
+			            "Entity": "d_medida.paretoacumulado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.paretoacumulado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_paretoacumulado"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_paretoacumulado": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.paretoacumulado": {
+			          "Target": {
+			            "Entity": "d_medida.paretoacumulado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.paretoacumulado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_paretoacumulado"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_pareto_acumulado": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.pareto_acumulado": {
+			          "Target": {
+			            "Entity": "d_medida.pareto_acumulado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.pareto_acumulado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_pareto_acumulado"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_pareto_acumulado": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.pareto_acumulado": {
+			          "Target": {
+			            "Entity": "d_medida.pareto_acumulado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.pareto_acumulado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_pareto_acumulado"
+			        }
+			      ]
+			    },
+			    "d_medida_has_pareto_ranking": {
+			      "Binding": {
+			        "ConceptualEntity": "dMedidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_medida": {
+			          "Target": {
+			            "Entity": "d_medida"
+			          }
+			        },
+			        "d_medida.pareto_ranking": {
+			          "Target": {
+			            "Entity": "d_medida.pareto_ranking"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_medida"
+			            },
+			            "Object": {
+			              "Role": "d_medida.pareto_ranking"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_medidas_have_pareto_ranking"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_custos_viagem": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.custos_viagem": {
+			          "Target": {
+			            "Entity": "d_medida.custos_viagem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custos_viagem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_custos_viagem"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_custos_viagem": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.custos_viagem": {
+			          "Target": {
+			            "Entity": "d_medida.custos_viagem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custos_viagem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_custos_viagem"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_custos_viagem": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.custos_viagem": {
+			          "Target": {
+			            "Entity": "d_medida.custos_viagem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custos_viagem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_custos_viagem"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_receita_bruta": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.receita_bruta": {
+			          "Target": {
+			            "Entity": "d_medida.receita_bruta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_bruta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_receita_bruta"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_receita_bruta": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.receita_bruta": {
+			          "Target": {
+			            "Entity": "d_medida.receita_bruta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_bruta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_receita_bruta"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_receita_bruta": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.receita_bruta": {
+			          "Target": {
+			            "Entity": "d_medida.receita_bruta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_bruta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_receita_bruta"
 			        }
 			      ]
 			    },

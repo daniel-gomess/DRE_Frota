@@ -73,6 +73,19 @@ table fRealizados
 
 		annotation SummarizationSetBy = Automatic
 
+	column Foto =
+			
+			LOOKUPVALUE(
+			    dFotos[Foto],
+			    dFotos[placa],
+			    fRealizados[placa]
+			)
+		lineageTag: 060f9ea2-3c8a-4911-a684-1b16f7e4f06d
+		dataCategory: ImageUrl
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
 	partition fRealizados = m
 		mode: import
 		queryGroup: Fatos

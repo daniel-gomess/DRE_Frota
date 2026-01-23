@@ -63,3 +63,9 @@ relationship AutoDetected_a13fad6c-f684-4798-abff-1ecf7791e18e
 	fromColumn: fRealizados.ID_SM
 	toColumn: dContas.ID_SM
 
+relationship AutoDetected_7f3fcf5a-7756-41cb-857f-a5ee0f95f081
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: dFotos.placa
+	toColumn: dVeiculos.placa
+

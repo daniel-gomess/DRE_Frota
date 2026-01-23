@@ -65,6 +65,79 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "ac3d62d65a72582c0979",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fRealizados"
+              }
+            },
+            "Property": "TP_VEICULO"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "f",
+              "Entity": "fRealizados",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "f"
+                              }
+                            },
+                            "Property": "TP_VEICULO"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'PASSEIO'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
       }
     ]
   },
@@ -96,6 +169,9 @@
       }
     ]
   },
+  "publicCustomVisuals": [
+    "ImageGrid_FC5183B9_926C_45E0_B5F7_0CE9EAF1DA9B"
+  ],
   "resourcePackages": [
     {
       "name": "SharedResources",
@@ -105,6 +181,32 @@
           "name": "CY25SU12",
           "path": "BaseThemes/CY25SU12.json",
           "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "DRE5470691959870695.svg",
+          "path": "DRE5470691959870695.svg",
+          "type": "Image"
+        },
+        {
+          "name": "DRE26317036375671078.svg",
+          "path": "DRE26317036375671078.svg",
+          "type": "Image"
+        },
+        {
+          "name": "GT501613500466661.png",
+          "path": "GT501613500466661.png",
+          "type": "Image"
+        },
+        {
+          "name": "DRE2037994859689453264.svg",
+          "path": "DRE2037994859689453264.svg",
+          "type": "Image"
         }
       ]
     }

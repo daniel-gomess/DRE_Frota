@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "8d549101361251003bc3",
   "position": {
-    "x": 126.34191176470588,
-    "y": 641.875,
+    "x": 183.11258278145695,
+    "y": 633.04635761589407,
     "z": 0,
-    "height": 309.31985294117646,
-    "width": 1407.1875,
+    "height": 262.89735099337747,
+    "width": 1215.0827814569536,
     "tabOrder": 0
   },
   "visual": {
@@ -143,7 +143,8 @@
                 }
               },
               "queryRef": "dMedidas.VariaçãoMesAnterior (%)",
-              "nativeQueryRef": "VariaçãoMesAnterior (%)"
+              "nativeQueryRef": "Mês Anterior (%)",
+              "displayName": "Mês Anterior (%)"
             }
           ]
         }
@@ -232,7 +233,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
+                      "ColorId": 0,
                       "Percent": 0
                     }
                   }
@@ -244,7 +245,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
+                      "ColorId": 0,
                       "Percent": 0
                     }
                   }
@@ -255,8 +256,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#F2F4BA'"
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": -0.25
                     }
                   }
                 }
@@ -266,8 +268,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#F2F4BA'"
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": -0.25
                     }
                   }
                 }
@@ -462,11 +465,43 @@
           "selector": {
             "metadata": "dGrupos.Grupo"
           }
+        },
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "Row"
+          }
         }
       ],
       "rowTotal": [
         {
-          "properties": {}
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
         }
       ],
       "columnHeaders": [
@@ -523,9 +558,8 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 8,
-                      "Percent": 0.6
+                    "Literal": {
+                      "Value": "'#CAB3EB'"
                     }
                   }
                 }
@@ -563,7 +597,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
+                      "ColorId": 0,
                       "Percent": 0
                     }
                   }
@@ -575,7 +609,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 4,
+                      "ColorId": 7,
                       "Percent": 0.2
                     }
                   }
@@ -607,6 +641,38 @@
               "expr": {
                 "Literal": {
                   "Value": "'None'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": 0.4
+                    }
+                  }
                 }
               }
             }

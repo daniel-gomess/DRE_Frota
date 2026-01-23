@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "f6bad5c29e6bb0a97a45",
   "position": {
-    "x": 596.42384105960264,
-    "y": 100.71192052980133,
-    "z": 4005,
+    "x": 816.158940397351,
+    "y": 154.33774834437088,
+    "z": 9000,
     "height": 108.55960264900662,
     "width": 227.58278145695365,
-    "tabOrder": 4005
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "card",

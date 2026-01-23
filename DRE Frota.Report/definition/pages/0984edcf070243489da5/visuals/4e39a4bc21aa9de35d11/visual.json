@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "4e39a4bc21aa9de35d11",
   "position": {
-    "x": 790.77526987242391,
-    "y": 173.66045142296369,
+    "x": 816.962457337884,
+    "y": 319.50511945392492,
     "z": 3000,
-    "height": 308.55740922473012,
-    "width": 734.95583905789988,
+    "height": 242.66211604095565,
+    "width": 585.08532423208192,
     "tabOrder": 3000
   },
   "visual": {
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dVeiculos.placa",
-              "nativeQueryRef": "placa",
-              "active": true
+              "nativeQueryRef": "Placa",
+              "active": true,
+              "displayName": "Placa"
             }
           ]
         },
@@ -46,7 +47,8 @@
                 }
               },
               "queryRef": "dMedidas.ReceitaBruta",
-              "nativeQueryRef": "ReceitaBruta"
+              "nativeQueryRef": "Receita Bruta",
+              "displayName": "Receita Bruta"
             },
             {
               "field": {
@@ -60,7 +62,8 @@
                 }
               },
               "queryRef": "dMedidas.CustosFrota",
-              "nativeQueryRef": "CustosFrota"
+              "nativeQueryRef": "Custos Frota",
+              "displayName": "Custos Frota"
             },
             {
               "field": {
@@ -74,21 +77,8 @@
                 }
               },
               "queryRef": "dMedidas.PercentualResultadoVeiculo",
-              "nativeQueryRef": "PercentualResultadoVeiculo"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dMedidas"
-                    }
-                  },
-                  "Property": "PercentualResultadoVeiculo 2"
-                }
-              },
-              "queryRef": "dMedidas.PercentualResultadoVeiculo 2",
-              "nativeQueryRef": "PercentualResultadoVeiculo 2"
+              "nativeQueryRef": "Receita x Custo % ",
+              "displayName": "Receita x Custo % "
             }
           ]
         }
@@ -115,17 +105,24 @@
       "values": [
         {
           "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "11D"
-                }
-              }
-            },
             "valuesOnRow": {
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "bandedRowHeaders": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
                 }
               }
             },
@@ -134,19 +131,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "fontColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
+                      "ColorId": 0,
                       "Percent": 0
                     }
                   }
@@ -158,7 +143,19 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F4BA'"
+                      "Value": "'#CAB3EB'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontColorSecondary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
                     }
                   }
                 }
@@ -169,19 +166,132 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2F4BA'"
+                      "Value": "'#CAB3EB'"
                     }
                   }
                 }
               }
-            },
-            "bandedRowHeaders": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+            }
+          }
+        },
+        {
+          "properties": {
+            "icon": {
+              "kind": "Icon",
+              "layout": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'After'"
+                  }
+                }
+              },
+              "verticalAlignment": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Middle'"
+                  }
+                }
+              },
+              "value": {
+                "expr": {
+                  "Conditional": {
+                    "Cases": [
+                      {
+                        "Condition": {
+                          "Comparison": {
+                            "ComparisonKind": 1,
+                            "Left": {
+                              "Measure": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "dMedidas"
+                                  }
+                                },
+                                "Property": "VariaçãoMesAnterior (%)"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "0D"
+                              }
+                            }
+                          }
+                        },
+                        "Value": {
+                          "Literal": {
+                            "Value": "'TriangleHigh'"
+                          }
+                        }
+                      },
+                      {
+                        "Condition": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Measure": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "dMedidas"
+                                  }
+                                },
+                                "Property": "VariaçãoMesAnterior (%)"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "0D"
+                              }
+                            }
+                          }
+                        },
+                        "Value": {
+                          "Literal": {
+                            "Value": "'TriangleMedium'"
+                          }
+                        }
+                      },
+                      {
+                        "Condition": {
+                          "Comparison": {
+                            "ComparisonKind": 3,
+                            "Left": {
+                              "Measure": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Entity": "dMedidas"
+                                  }
+                                },
+                                "Property": "VariaçãoMesAnterior (%)"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "0D"
+                              }
+                            }
+                          }
+                        },
+                        "Value": {
+                          "Literal": {
+                            "Value": "'TriangleLow'"
+                          }
+                        }
+                      }
+                    ]
+                  }
                 }
               }
             }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "dMedidas.VariaçãoMesAnterior (%)"
           }
         }
       ],
@@ -191,7 +301,7 @@
             "rowSubtotals": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -210,30 +320,30 @@
               }
             }
           }
-        }
-      ],
-      "rowTotal": [
+        },
         {
-          "properties": {}
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "Row"
+          }
         }
       ],
       "columnHeaders": [
         {
           "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "11D"
-                }
-              }
-            },
-            "wordWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
             "autoSizeColumnWidth": {
               "expr": {
                 "Literal": {
@@ -241,10 +351,10 @@
                 }
               }
             },
-            "columnAdjustment": {
+            "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "'fitToContent'"
+                  "Value": "13D"
                 }
               }
             },
@@ -260,6 +370,18 @@
                 }
               }
             },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": 0.2
+                    }
+                  }
+                }
+              }
+            },
             "alignment": {
               "expr": {
                 "Literal": {
@@ -267,15 +389,24 @@
                 }
               }
             },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 8,
-                      "Percent": 0.6
-                    }
-                  }
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'fitToContent'"
+                }
+              }
+            },
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "titleAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Center'"
                 }
               }
             }
@@ -288,7 +419,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "14D"
                 }
               }
             },
@@ -323,8 +454,8 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 4,
-                      "Percent": 0.2
+                      "ColorId": 7,
+                      "Percent": 0.4
                     }
                   }
                 }
@@ -336,13 +467,45 @@
       "columnFormatting": [
         {
           "properties": {
+            "styleValues": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#CAB3EB'"
+                    }
+                  }
+                }
+              }
+            },
+            "styleSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
             "dataBars": {
               "positiveColor": {
                 "solid": {
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'maxColor'"
+                        "Value": "'#744EC2'"
                       }
                     }
                   }
@@ -353,7 +516,7 @@
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'minColor'"
+                        "Value": "'#ac95da'"
                       }
                     }
                   }
@@ -397,6 +560,40 @@
             "metadata": "dMedidas.PercentualResultadoVeiculo"
           }
         }
+      ],
+      "rowTotal": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "197.57679973987254D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "dMedidas.PercentualResultadoVeiculo"
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -407,6 +604,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }
@@ -425,82 +629,60 @@
             }
           }
         }
+      ],
+      "title": [
+        {
+          "properties": {
+            "titleWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 7,
+                      "Percent": 0.4
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "b8d1e54f68c30a0e605b",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dVeiculos"
-              }
-            },
-            "Property": "placa"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "30cc82b27cae0335c197",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "PercentualResultadoVeiculo"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "1812028305742e0beb13",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "ReceitaBruta"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "a186669a7c22a890974a",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "CustosFrota"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "84369d1600916b0d73bb",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "PercentualResultadoVeiculo 2"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
