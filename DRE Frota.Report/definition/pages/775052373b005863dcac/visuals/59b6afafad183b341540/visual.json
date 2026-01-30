@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "59b6afafad183b341540",
   "position": {
-    "x": 938.60349127181928,
-    "y": 54.6882793017456,
+    "x": 1009.4067067927773,
+    "y": 116.83576956147893,
     "z": 5000,
-    "height": 73.765586034912715,
-    "width": 170.42394014962593,
+    "height": 70.64488392089423,
+    "width": 169.8194325021496,
     "tabOrder": 5000
   },
   "visual": {
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "fRealizados.placa",
-              "nativeQueryRef": "placa",
-              "active": true
+              "nativeQueryRef": "Placa",
+              "active": true,
+              "displayName": "Placa"
             }
           ]
         }
@@ -46,6 +47,47 @@
               }
             }
           }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "items": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
         }
       ]
     },

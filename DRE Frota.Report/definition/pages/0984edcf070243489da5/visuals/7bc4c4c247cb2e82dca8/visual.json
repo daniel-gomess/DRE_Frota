@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "7bc4c4c247cb2e82dca8",
   "position": {
-    "x": 180.64846416382252,
-    "y": 597.21843003412971,
+    "x": 179.32668329177056,
+    "y": 490.92269326683294,
     "z": 0,
-    "height": 299.28327645051195,
-    "width": 1221.3993174061434,
+    "height": 394.2643391521197,
+    "width": 1240.0249376558604,
     "tabOrder": 0
   },
   "visual": {
@@ -387,6 +387,27 @@
                   }
                 }
               }
+            },
+            "enableBackground": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "backgroundTransparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "85D"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
             }
           },
           "selector": {
@@ -420,6 +441,25 @@
                   "Value": "1D"
                 }
               }
+            },
+            "backgroundColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backgroundTransparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "90D"
+                }
+              }
             }
           },
           "selector": {
@@ -448,7 +488,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Análise de Pareto - Top 10 Veículos Com Mais Receita Bruta'"
+                  "Value": "'Análise de Pareto - Veículos Com Mais Receita Bruta'"
                 }
               }
             },

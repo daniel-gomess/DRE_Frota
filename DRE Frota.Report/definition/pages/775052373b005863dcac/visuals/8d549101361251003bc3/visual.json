@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "8d549101361251003bc3",
   "position": {
-    "x": 183.11258278145695,
-    "y": 633.04635761589407,
+    "x": 169.8194325021496,
+    "y": 586.895958727429,
     "z": 0,
-    "height": 262.89735099337747,
-    "width": 1215.0827814569536,
+    "height": 292.08942390369731,
+    "width": 1253.9466895958726,
     "tabOrder": 0
   },
   "visual": {
@@ -233,7 +233,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 0,
+                      "ColorId": 1,
                       "Percent": 0
                     }
                   }
@@ -245,7 +245,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 0,
+                      "ColorId": 1,
                       "Percent": 0
                     }
                   }
@@ -257,8 +257,8 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 7,
-                      "Percent": -0.25
+                      "ColorId": 2,
+                      "Percent": 0.6
                     }
                   }
                 }
@@ -269,8 +269,8 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 7,
-                      "Percent": -0.25
+                      "ColorId": 2,
+                      "Percent": 0.6
                     }
                   }
                 }
@@ -494,7 +494,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 0,
+                      "ColorId": 1,
                       "Percent": 0
                     }
                   }
@@ -540,7 +540,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
+                      "ColorId": 0,
                       "Percent": 0
                     }
                   }
@@ -558,8 +558,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#CAB3EB'"
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.4
                     }
                   }
                 }
@@ -574,7 +575,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "12D"
                 }
               }
             },
@@ -609,8 +610,8 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 7,
-                      "Percent": 0.2
+                      "ColorId": 2,
+                      "Percent": 0.4
                     }
                   }
                 }

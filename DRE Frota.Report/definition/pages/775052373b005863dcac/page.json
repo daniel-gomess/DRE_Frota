@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
   "name": "775052373b005863dcac",
-  "displayName": "Página 1",
+  "displayName": "DRE",
   "displayOption": "FitToPage",
   "height": 1020,
   "width": 1580,
@@ -71,7 +71,7 @@
               "name": {
                 "expr": {
                   "Literal": {
-                    "Value": "'DRE.svg'"
+                    "Value": "'Slide 16_9 - 1 (1).svg'"
                   }
                 }
               },
@@ -80,7 +80,7 @@
                   "ResourcePackageItem": {
                     "PackageName": "RegisteredResources",
                     "PackageType": 1,
-                    "ItemName": "DRE5470691959870695.svg"
+                    "ItemName": "Slide_16_9_-_1_(1)3942797157940474.svg"
                   }
                 }
               },

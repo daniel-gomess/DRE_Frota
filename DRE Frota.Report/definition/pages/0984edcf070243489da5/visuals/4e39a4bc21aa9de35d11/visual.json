@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "4e39a4bc21aa9de35d11",
   "position": {
-    "x": 816.962457337884,
-    "y": 319.50511945392492,
-    "z": 3000,
-    "height": 242.66211604095565,
-    "width": 585.08532423208192,
-    "tabOrder": 3000
+    "x": 816.5087281795511,
+    "y": 202.21945137157107,
+    "z": 1000,
+    "height": 227.65586034912718,
+    "width": 602.84289276807976,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -122,7 +122,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "11D"
                 }
               }
             },
@@ -142,8 +142,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#CAB3EB'"
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
                     }
                   }
                 }
@@ -165,8 +166,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#CAB3EB'"
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
                     }
                   }
                 }
@@ -354,7 +356,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "13D"
+                  "Value": "12D"
                 }
               }
             },
@@ -375,8 +377,8 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 7,
-                      "Percent": 0.2
+                      "ColorId": 2,
+                      "Percent": 0.6
                     }
                   }
                 }
@@ -419,7 +421,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "12D"
                 }
               }
             },
@@ -454,8 +456,8 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 7,
-                      "Percent": 0.4
+                      "ColorId": 2,
+                      "Percent": 0.6
                     }
                   }
                 }
@@ -505,7 +507,7 @@
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'#744EC2'"
+                        "Value": "'#094780'"
                       }
                     }
                   }
@@ -516,7 +518,7 @@
                   "color": {
                     "expr": {
                       "Literal": {
-                        "Value": "'#ac95da'"
+                        "Value": "'#a0d1ff'"
                       }
                     }
                   }
@@ -593,6 +595,48 @@
           "selector": {
             "metadata": "dMedidas.PercentualResultadoVeiculo"
           }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "137.66122345189D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "dMedidas.ReceitaBruta"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "144.6053130733113D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "dMedidas.CustosFrota"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "100.3026645831462D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "dVeiculos.placa"
+          }
         }
       ]
     },
@@ -649,7 +693,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },

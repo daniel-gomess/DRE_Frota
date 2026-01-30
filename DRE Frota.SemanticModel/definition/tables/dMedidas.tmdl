@@ -559,6 +559,186 @@ table dMedidas
 
 		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
 
+	measure ReceitaBrutaMOM% = ```
+			
+			VAR MesAtual =
+			    [ReceitaBruta]
+			
+			VAR MesAnterior =
+			    CALCULATE(
+			        [ReceitaBruta],
+			        DATEADD(dcalendario[Data], -1, MONTH)
+			    )
+			
+			RETURN
+			    DIVIDE(
+			        MesAtual - MesAnterior,
+			        MesAnterior
+			    )
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: 1794651a-ce3d-429c-a5ae-084d24eafd08
+
+	measure ReceitaLiquidaMOM% = ```
+			
+			VAR MesAtual =
+			    [ReceitaLiquida]
+			
+			VAR MesAnterior =
+			    CALCULATE(
+			        [ReceitaLiquida],
+			        DATEADD(dcalendario[Data], -1, MONTH)
+			    )
+			
+			RETURN
+			    DIVIDE(
+			        MesAtual - MesAnterior,
+			        MesAnterior
+			    )
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: d8aff264-a947-439b-862b-1114b8a6b7d5
+
+	measure ReceitaBrutaMOMTexto = ```
+			
+			VAR Variacao = [ReceitaBrutaMOM%]
+			VAR Sinal =
+			    IF(Variacao >= 0, "▲ ", "▼ ")
+			
+			RETURN
+			    Sinal & FORMAT(Variacao, "0.0%") & " vs mês anterior"
+			
+			```
+		lineageTag: 85d2b036-3a42-407e-b0f3-80db9e435129
+
+	measure ReceitaLiquidaMOMTexto = ```
+			
+			VAR Variacao = [ReceitaLiquidaMOM%]
+			VAR Sinal =
+			    IF(Variacao >= 0, "▲ ", "▼ ")
+			
+			RETURN
+			    Sinal & FORMAT(Variacao, "0.0%") & " vs mês anterior"
+			
+			```
+		lineageTag: 76e09f4f-6e38-4776-8b9a-fc418e4717cd
+
+	measure ReceitaBrutaMOMCor =
+			
+			VAR Variacao = [ReceitaBrutaMOM%]
+			
+			RETURN
+			IF(
+			    Variacao >= 0,
+			    "#148030",
+			    "#DA5555"
+			)
+		lineageTag: f0fb97cb-37de-4459-b46a-00aeec945bbc
+
+	measure ReceitaLiquidaMOMCor =
+			
+			VAR Variacao = [ReceitaLiquidaMOM%]
+			
+			RETURN
+			IF(
+			    Variacao >= 0,
+			    "#148030",
+			    "#DA5555"
+			)
+		lineageTag: 8d9bae4d-ddfc-486c-a66b-961ac1d6a0cb
+
+	measure PercentualResultadoVeiculoMOM% = ```
+			
+			VAR MesAtual =
+			    [PercentualResultadoVeiculo]
+			
+			VAR MesAnterior =
+			    CALCULATE(
+			        [PercentualResultadoVeiculo],
+			        DATEADD(dcalendario[Data], -1, MONTH)
+			    )
+			
+			RETURN
+			    DIVIDE(
+			        MesAtual - MesAnterior,
+			        MesAnterior
+			    )
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: ca3bb806-e87a-42d0-963a-bdd1487d2b80
+
+	measure CustosViagemMOM% = ```
+			
+			VAR MesAtual =
+			    [CustosViagem]
+			
+			VAR MesAnterior =
+			    CALCULATE(
+			        [CustosViagem],
+			        DATEADD(dcalendario[Data], -1, MONTH)
+			    )
+			
+			RETURN
+			    DIVIDE(
+			        MesAtual - MesAnterior,
+			        MesAnterior
+			    )
+			
+			```
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		lineageTag: 64d3f7e3-fdd2-40a8-b732-c22f04b599db
+
+	measure CustosViagemTexto = ```
+			
+			VAR Variacao = [CustosViagemMOM%]
+			VAR Sinal =
+			    IF(Variacao >= 0, "▲ ", "▼ ")
+			
+			RETURN
+			    Sinal & FORMAT(Variacao, "0.0%") & " vs mês anterior"
+			
+			```
+		lineageTag: c909cfe6-bb25-49cd-9131-11dc90b96454
+
+	measure PercentualResultadoVeiculoTexto = ```
+			
+			VAR Variacao = [PercentualResultadoVeiculoMOM%]
+			VAR Sinal =
+			    IF(Variacao >= 0, "▲ ", "▼ ")
+			
+			RETURN
+			    Sinal & FORMAT(Variacao, "0.0%") & " vs mês anterior"
+			
+			```
+		lineageTag: 3568fdff-b945-47eb-a74f-f245365ab022
+
+	measure CustosViagemMOMCor =
+			
+			VAR Variacao = [CustosViagemMOM%]
+			
+			RETURN
+			IF(
+			    Variacao >= 0,
+			    "#148030",
+			    "#DA5555"
+			)
+		lineageTag: 6a4d68be-25f9-41e4-8d04-34cd1c9d9cbf
+
+	measure PercentualResultadoVeiculoMOMCor =
+			
+			VAR Variacao = [PercentualResultadoVeiculoMOM%]
+			
+			RETURN
+			IF(
+			    Variacao >= 0,
+			    "#148030",
+			    "#DA5555"
+			)
+		lineageTag: 3c534d71-2920-43f3-8de8-773760db8ef0
+
 	partition dMedidas = m
 		mode: import
 		source =

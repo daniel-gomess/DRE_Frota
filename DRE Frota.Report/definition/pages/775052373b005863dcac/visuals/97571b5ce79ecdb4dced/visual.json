@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "97571b5ce79ecdb4dced",
   "position": {
-    "x": 261.53583617747444,
-    "y": 219.74402730375428,
-    "z": 10002,
-    "height": 67.4061433447099,
-    "width": 227.83276450511946,
-    "tabOrder": 10002
+    "x": 194.58852867830424,
+    "y": 228.92768079800499,
+    "z": 12000,
+    "height": 67.4064837905237,
+    "width": 227.65586034912718,
+    "tabOrder": 12000
   },
   "visual": {
     "visualType": "card",
@@ -74,7 +74,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "12D"
                 }
               }
             },
@@ -177,23 +177,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "f74bc264c05c9a241c75",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dMedidas"
-              }
-            },
-            "Property": "DRERealizadoTexto"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

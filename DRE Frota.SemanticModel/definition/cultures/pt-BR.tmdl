@@ -193,6 +193,16 @@ cultureInfo pt-BR
 			            "State": "Generated",
 			            "Weight": 0.99
 			          }
+			        },
+			        {
+			          "Tipo Veículo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -5543,6 +5553,1084 @@ cultureInfo pt-BR
 			          }
 			        }
 			      ]
+			    },
+			    "f_realizado.foto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fRealizados",
+			          "ConceptualProperty": "Foto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "foto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.top_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "Top Veiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "best veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "first veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "leading veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "maximum veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "peak veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "upper veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.ReceitaBruta_top_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaBruta Top Veiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ReceitaBruta top veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "receitabruta best veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "receitabruta first veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "receitabruta leading veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "receitabruta maximum veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "receitabruta peak veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "receitabruta upper veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.custo_top_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "Custo Top Veiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo top veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "custo best veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "custo first veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "custo leading veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "custo maximum veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "custo peak veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "custo upper veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.percentual_top_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "Percentual Top Veiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "percentual top veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentual best veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "percentual first veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "percentual leading veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "percentual maximum veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "percentual peak veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "percentual upper veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.top__veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "Top - Veiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top - veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "best - veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "first - veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "leading - veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "maximum - veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "peak - veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "upper - veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.custo__top_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "Custo - Top Veiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo - top veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "custo - best veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "custo - first veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "custo - leading veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "custo - maximum veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "custo - peak veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "custo - upper veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.percentual__top_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "Percentual - Top Veiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "percentual - top veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentual - best veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "percentual - first veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "percentual - leading veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "percentual - maximum veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "percentual - peak veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "percentual - upper veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.ReceitaBruta__top_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaBruta - Top Veiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ReceitaBruta - top veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "receitabruta - best veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "receitabruta - first veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "receitabruta - leading veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "receitabruta - maximum veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "receitabruta - peak veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "receitabruta - upper veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.custos_frota_real": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "CustosFrotaReal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custos frota real": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CustosFrotaReal": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.DRERealizadoMOM": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "DRERealizadoMOM%"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DRERealizadoMOM%": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drerealizadomom percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "drerealizadomom pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.DRE_realizado_texto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "DRERealizadoTexto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DRE realizado texto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DRERealizadoTexto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.DRE_realizado_cor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "DRERealizadoCor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DRE realizado cor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DRERealizadoCor": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.CustoFrotaMOM": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "CustoFrotaMOM%"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CustoFrotaMOM%": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "custofrotamom percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "custofrotamom pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.custo_frota_MOM_texto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "CustoFrotaMOMTexto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo frota MOM texto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CustoFrotaMOMTexto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.custo_frota_MOM_cor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "CustoFrotaMOMCor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo frota MOM cor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CustoFrotaMOMCor": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.DRE_realizado_ABS": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "DRE Realizado ABS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "DRE realizado ABS": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.ReceitaBrutaMOM": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaBrutaMOM%"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ReceitaBrutaMOM%": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "receitabrutamom percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "receitabrutamom pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.ReceitaLiquidaMOM": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaLiquidaMOM%"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ReceitaLiquidaMOM%": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "receitaliquidamom percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "receitaliquidamom pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.receita_bruta_MOM_texto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaBrutaMOMTexto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "receita bruta MOM texto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ReceitaBrutaMOMTexto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.receita_liquida_MOM_texto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaLiquidaMOMTexto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "receita liquida MOM texto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ReceitaLiquidaMOMTexto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.receita_bruta_MOM_cor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaBrutaMOMCor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "receita bruta MOM cor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ReceitaBrutaMOMCor": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_medida.receita_liquida_MOM_cor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dMedidas",
+			          "ConceptualProperty": "ReceitaLiquidaMOMCor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "receita liquida MOM cor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ReceitaLiquidaMOMCor": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_foto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFotos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "d foto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dFotos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_foto.placa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFotos",
+			          "ConceptualProperty": "placa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "placa": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_foto.desc_tp_veiculo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFotos",
+			          "ConceptualProperty": "desc_tp_veiculo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "desc tp veiculo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "desc_tp_veiculo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "description tp veiculo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        }
+			      ]
+			    },
+			    "d_foto.foto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFotos",
+			          "ConceptualProperty": "Foto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "foto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
@@ -7955,6 +9043,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_foto_has_d_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dFotos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_foto": {
+			          "Target": {
+			            "Entity": "d_foto"
+			          }
+			        },
+			        "d_veiculo": {
+			          "Target": {
+			            "Entity": "d_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_foto"
+			            },
+			            "Object": {
+			              "Role": "d_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_fotos_have_d_veiculos"
+			        }
+			      ]
+			    },
 			    "d_calendario_has_f_viagen": {
 			      "Binding": {
 			        "ConceptualEntity": "dCalendario"
@@ -8080,6 +9201,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_veiculo_has_d_foto": {
+			      "Binding": {
+			        "ConceptualEntity": "dVeiculos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_veiculo": {
+			          "Target": {
+			            "Entity": "d_veiculo"
+			          }
+			        },
+			        "d_foto": {
+			          "Target": {
+			            "Entity": "d_foto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_veiculo"
+			            },
+			            "Object": {
+			              "Role": "d_foto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_veiculos_have_d_fotos"
+			        }
+			      ]
+			    },
 			    "f_realizado_has_d_conta": {
 			      "Binding": {
 			        "ConceptualEntity": "fRealizados"
@@ -8183,6 +9337,2184 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "d_calendarios_have_f_realizados"
+			        }
+			      ]
+			    },
+			    "d_foto_has_foto": {
+			      "Binding": {
+			        "ConceptualEntity": "dFotos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_foto": {
+			          "Target": {
+			            "Entity": "d_foto"
+			          }
+			        },
+			        "d_foto.foto": {
+			          "Target": {
+			            "Entity": "d_foto.foto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_foto"
+			            },
+			            "Object": {
+			              "Role": "d_foto.foto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_fotos_have_fotos"
+			        }
+			      ]
+			    },
+			    "d_foto_has_desc_tp_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dFotos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_foto": {
+			          "Target": {
+			            "Entity": "d_foto"
+			          }
+			        },
+			        "d_foto.desc_tp_veiculo": {
+			          "Target": {
+			            "Entity": "d_foto.desc_tp_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_foto"
+			            },
+			            "Object": {
+			              "Role": "d_foto.desc_tp_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_fotos_have_desc_tp_veiculos"
+			        }
+			      ]
+			    },
+			    "d_foto_has_placa": {
+			      "Binding": {
+			        "ConceptualEntity": "dFotos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_foto": {
+			          "Target": {
+			            "Entity": "d_foto"
+			          }
+			        },
+			        "d_foto.placa": {
+			          "Target": {
+			            "Entity": "d_foto.placa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_foto"
+			            },
+			            "Object": {
+			              "Role": "d_foto.placa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_fotos_have_placas"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_receita_liquida_MOM_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.receita_liquida_MOM_cor": {
+			          "Target": {
+			            "Entity": "d_medida.receita_liquida_MOM_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_liquida_MOM_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_receita_liquida_MOM_cor"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_receita_liquida_MOM_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.receita_liquida_MOM_cor": {
+			          "Target": {
+			            "Entity": "d_medida.receita_liquida_MOM_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_liquida_MOM_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_receita_liquida_MOM_cor"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_receita_liquida_MOM_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.receita_liquida_MOM_cor": {
+			          "Target": {
+			            "Entity": "d_medida.receita_liquida_MOM_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_liquida_MOM_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_receita_liquida_MOM_cor"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_receita_bruta_MOM_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.receita_bruta_MOM_cor": {
+			          "Target": {
+			            "Entity": "d_medida.receita_bruta_MOM_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_bruta_MOM_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_receita_bruta_MOM_cor"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_receita_bruta_MOM_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.receita_bruta_MOM_cor": {
+			          "Target": {
+			            "Entity": "d_medida.receita_bruta_MOM_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_bruta_MOM_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_receita_bruta_MOM_cor"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_receita_bruta_MOM_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.receita_bruta_MOM_cor": {
+			          "Target": {
+			            "Entity": "d_medida.receita_bruta_MOM_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_bruta_MOM_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_receita_bruta_MOM_cor"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_receita_liquida_MOM_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.receita_liquida_MOM_texto": {
+			          "Target": {
+			            "Entity": "d_medida.receita_liquida_MOM_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_liquida_MOM_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_receita_liquida_MOM_texto"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_receita_liquida_MOM_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.receita_liquida_MOM_texto": {
+			          "Target": {
+			            "Entity": "d_medida.receita_liquida_MOM_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_liquida_MOM_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_receita_liquida_MOM_texto"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_receita_liquida_MOM_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.receita_liquida_MOM_texto": {
+			          "Target": {
+			            "Entity": "d_medida.receita_liquida_MOM_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_liquida_MOM_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_receita_liquida_MOM_texto"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_receita_bruta_MOM_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.receita_bruta_MOM_texto": {
+			          "Target": {
+			            "Entity": "d_medida.receita_bruta_MOM_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_bruta_MOM_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_receita_bruta_MOM_texto"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_receita_bruta_MOM_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.receita_bruta_MOM_texto": {
+			          "Target": {
+			            "Entity": "d_medida.receita_bruta_MOM_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_bruta_MOM_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_receita_bruta_MOM_texto"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_receita_bruta_MOM_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.receita_bruta_MOM_texto": {
+			          "Target": {
+			            "Entity": "d_medida.receita_bruta_MOM_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.receita_bruta_MOM_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_receita_bruta_MOM_texto"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_ReceitaLiquidaMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.ReceitaLiquidaMOM": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaLiquidaMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaLiquidaMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_ReceitaLiquidaMOM"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_ReceitaLiquidaMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.ReceitaLiquidaMOM": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaLiquidaMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaLiquidaMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_ReceitaLiquidaMOM"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_ReceitaLiquidaMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.ReceitaLiquidaMOM": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaLiquidaMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaLiquidaMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_ReceitaLiquidaMOM"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_ReceitaBrutaMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.ReceitaBrutaMOM": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaBrutaMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaBrutaMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_ReceitaBrutaMOM"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_ReceitaBrutaMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.ReceitaBrutaMOM": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaBrutaMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaBrutaMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_ReceitaBrutaMOM"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_ReceitaBrutaMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.ReceitaBrutaMOM": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaBrutaMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaBrutaMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_ReceitaBrutaMOM"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_DRE_realizado_ABS": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.DRE_realizado_ABS": {
+			          "Target": {
+			            "Entity": "d_medida.DRE_realizado_ABS"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRE_realizado_ABS"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_DRE_realizado_ABS"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_DRE_realizado_ABS": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.DRE_realizado_ABS": {
+			          "Target": {
+			            "Entity": "d_medida.DRE_realizado_ABS"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRE_realizado_ABS"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_DRE_realizado_ABS"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_DRE_realizado_ABS": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.DRE_realizado_ABS": {
+			          "Target": {
+			            "Entity": "d_medida.DRE_realizado_ABS"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRE_realizado_ABS"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_DRE_realizado_ABS"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_custo_frota_MOM_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.custo_frota_MOM_cor": {
+			          "Target": {
+			            "Entity": "d_medida.custo_frota_MOM_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo_frota_MOM_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_custo_frota_MOM_cor"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_custo_frota_MOM_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.custo_frota_MOM_cor": {
+			          "Target": {
+			            "Entity": "d_medida.custo_frota_MOM_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo_frota_MOM_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_custo_frota_MOM_cor"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_custo_frota_MOM_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.custo_frota_MOM_cor": {
+			          "Target": {
+			            "Entity": "d_medida.custo_frota_MOM_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo_frota_MOM_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_custo_frota_MOM_cor"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_custo_frota_MOM_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.custo_frota_MOM_texto": {
+			          "Target": {
+			            "Entity": "d_medida.custo_frota_MOM_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo_frota_MOM_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_custo_frota_MOM_texto"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_custo_frota_MOM_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.custo_frota_MOM_texto": {
+			          "Target": {
+			            "Entity": "d_medida.custo_frota_MOM_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo_frota_MOM_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_custo_frota_MOM_texto"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_custo_frota_MOM_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.custo_frota_MOM_texto": {
+			          "Target": {
+			            "Entity": "d_medida.custo_frota_MOM_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo_frota_MOM_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_custo_frota_MOM_texto"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_CustoFrotaMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.CustoFrotaMOM": {
+			          "Target": {
+			            "Entity": "d_medida.CustoFrotaMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.CustoFrotaMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_CustoFrotaMOM"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_CustoFrotaMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.CustoFrotaMOM": {
+			          "Target": {
+			            "Entity": "d_medida.CustoFrotaMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.CustoFrotaMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_CustoFrotaMOM"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_CustoFrotaMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.CustoFrotaMOM": {
+			          "Target": {
+			            "Entity": "d_medida.CustoFrotaMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.CustoFrotaMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_CustoFrotaMOM"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_DRE_realizado_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.DRE_realizado_cor": {
+			          "Target": {
+			            "Entity": "d_medida.DRE_realizado_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRE_realizado_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_DRE_realizado_cor"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_DRE_realizado_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.DRE_realizado_cor": {
+			          "Target": {
+			            "Entity": "d_medida.DRE_realizado_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRE_realizado_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_DRE_realizado_cor"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_DRE_realizado_cor": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.DRE_realizado_cor": {
+			          "Target": {
+			            "Entity": "d_medida.DRE_realizado_cor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRE_realizado_cor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_DRE_realizado_cor"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_DRE_realizado_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.DRE_realizado_texto": {
+			          "Target": {
+			            "Entity": "d_medida.DRE_realizado_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRE_realizado_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_DRE_realizado_texto"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_DRE_realizado_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.DRE_realizado_texto": {
+			          "Target": {
+			            "Entity": "d_medida.DRE_realizado_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRE_realizado_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_DRE_realizado_texto"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_DRE_realizado_texto": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.DRE_realizado_texto": {
+			          "Target": {
+			            "Entity": "d_medida.DRE_realizado_texto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRE_realizado_texto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_DRE_realizado_texto"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_DRERealizadoMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.DRERealizadoMOM": {
+			          "Target": {
+			            "Entity": "d_medida.DRERealizadoMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRERealizadoMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_DRERealizadoMOM"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_DRERealizadoMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.DRERealizadoMOM": {
+			          "Target": {
+			            "Entity": "d_medida.DRERealizadoMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRERealizadoMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_DRERealizadoMOM"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_DRERealizadoMOM": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.DRERealizadoMOM": {
+			          "Target": {
+			            "Entity": "d_medida.DRERealizadoMOM"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.DRERealizadoMOM"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_DRERealizadoMOM"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_custos_frota_real": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.custos_frota_real": {
+			          "Target": {
+			            "Entity": "d_medida.custos_frota_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custos_frota_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_custos_frota_real"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_custos_frota_real": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.custos_frota_real": {
+			          "Target": {
+			            "Entity": "d_medida.custos_frota_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custos_frota_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_custos_frota_real"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_custos_frota_real": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.custos_frota_real": {
+			          "Target": {
+			            "Entity": "d_medida.custos_frota_real"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custos_frota_real"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_custos_frota_real"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_ReceitaBruta__top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.ReceitaBruta__top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaBruta__top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaBruta__top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_ReceitaBruta__top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_ReceitaBruta__top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.ReceitaBruta__top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaBruta__top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaBruta__top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_ReceitaBruta__top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_ReceitaBruta__top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.ReceitaBruta__top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaBruta__top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaBruta__top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_ReceitaBruta__top_veiculo"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_percentual__top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.percentual__top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.percentual__top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.percentual__top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_percentual__top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_percentual__top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.percentual__top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.percentual__top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.percentual__top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_percentual__top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_percentual__top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.percentual__top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.percentual__top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.percentual__top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_percentual__top_veiculo"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_custo__top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.custo__top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.custo__top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo__top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_custo__top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_custo__top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.custo__top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.custo__top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo__top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_custo__top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_custo__top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.custo__top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.custo__top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo__top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_custo__top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_medida_has_top__veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dMedidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_medida": {
+			          "Target": {
+			            "Entity": "d_medida"
+			          }
+			        },
+			        "d_medida.top__veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.top__veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_medida"
+			            },
+			            "Object": {
+			              "Role": "d_medida.top__veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_medidas_have_top__veiculo"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_percentual_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.percentual_top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.percentual_top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.percentual_top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_percentual_top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_percentual_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.percentual_top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.percentual_top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.percentual_top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_percentual_top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_percentual_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.percentual_top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.percentual_top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.percentual_top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_percentual_top_veiculo"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_custo_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.custo_top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.custo_top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo_top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_custo_top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_custo_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.custo_top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.custo_top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo_top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_custo_top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_custo_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.custo_top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.custo_top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.custo_top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_custo_top_veiculo"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_d_medida_ReceitaBruta_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "d_medida.ReceitaBruta_top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaBruta_top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaBruta_top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_ReceitaBruta_top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_grupo_has_d_medida_ReceitaBruta_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dGrupos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_grupo": {
+			          "Target": {
+			            "Entity": "d_grupo"
+			          }
+			        },
+			        "d_medida.ReceitaBruta_top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaBruta_top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_grupo"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaBruta_top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_grupos_have_ReceitaBruta_top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_conta_has_d_medida_ReceitaBruta_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dContas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_conta": {
+			          "Target": {
+			            "Entity": "d_conta"
+			          }
+			        },
+			        "d_medida.ReceitaBruta_top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.ReceitaBruta_top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_conta"
+			            },
+			            "Object": {
+			              "Role": "d_medida.ReceitaBruta_top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_contas_have_ReceitaBruta_top_veiculo"
+			        }
+			      ]
+			    },
+			    "d_medida_has_top_veiculo": {
+			      "Binding": {
+			        "ConceptualEntity": "dMedidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_medida": {
+			          "Target": {
+			            "Entity": "d_medida"
+			          }
+			        },
+			        "d_medida.top_veiculo": {
+			          "Target": {
+			            "Entity": "d_medida.top_veiculo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_medida"
+			            },
+			            "Object": {
+			              "Role": "d_medida.top_veiculo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_medidas_have_top_veiculo"
+			        }
+			      ]
+			    },
+			    "f_realizado_has_foto": {
+			      "Binding": {
+			        "ConceptualEntity": "fRealizados"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_realizado": {
+			          "Target": {
+			            "Entity": "f_realizado"
+			          }
+			        },
+			        "f_realizado.foto": {
+			          "Target": {
+			            "Entity": "f_realizado.foto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_realizado"
+			            },
+			            "Object": {
+			              "Role": "f_realizado.foto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_realizados_have_fotos"
 			        }
 			      ]
 			    },

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "571720e48a12c06b5d75",
   "position": {
-    "x": 1149.725685785535,
-    "y": 54.6882793017456,
+    "x": 1253.9466895958726,
+    "y": 116.83576956147893,
     "z": 6000,
-    "height": 73.765586034912715,
-    "width": 169.15211970074813,
+    "height": 70.64488392089423,
+    "width": 169.8194325021496,
     "tabOrder": 6000
   },
   "visual": {
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "fRealizados.TP_VEICULO",
-              "nativeQueryRef": "TP_VEICULO",
-              "active": true
+              "nativeQueryRef": "Tipo Veículo",
+              "active": true,
+              "displayName": "Tipo Veículo"
             }
           ]
         }
@@ -46,6 +47,47 @@
               }
             }
           }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "items": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
         }
       ]
     },

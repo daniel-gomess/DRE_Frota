@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "6ce5ae75b6292b80949b",
   "position": {
-    "x": 536.55290102389085,
-    "y": 219.74402730375428,
-    "z": 10003,
-    "height": 67.4061433447099,
-    "width": 227.83276450511946,
-    "tabOrder": 10003
+    "x": 523.9900249376559,
+    "y": 228.92768079800499,
+    "z": 13000,
+    "height": 67.4064837905237,
+    "width": 227.65586034912718,
+    "tabOrder": 13000
   },
   "visual": {
     "visualType": "card",
@@ -55,6 +55,13 @@
       "labels": [
         {
           "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
             "color": {
               "solid": {
                 "color": {
@@ -65,16 +72,9 @@
                           "Entity": "dMedidas"
                         }
                       },
-                      "Property": "CustoFrotaMOMCor"
+                      "Property": "DRERealizadoCor"
                     }
                   }
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "14D"
                 }
               }
             },
@@ -106,13 +106,6 @@
       "title": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
             "text": {
               "expr": {
                 "Literal": {
@@ -120,10 +113,17 @@
                 }
               }
             },
-            "fontSize": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "false"
+                }
+              }
+            },
+            "titleWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             },
@@ -143,6 +143,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'center'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
                 }
               }
             }
@@ -169,6 +176,26 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }
